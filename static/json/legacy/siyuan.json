@@ -9,7 +9,7 @@
     "request": "https://github.com/sjtug/mirror-requests/issues",
     "email": "sjtug-mirror-maintainers@googlegroups.com",
     "group": "https://t.me/sjtug_mirrors_news",
-    "disk": "31.01TiB/54.35TiB",
+    "disk": "31.23TiB/54.35TiB",
     "note": "",
     "tag": "siyuan"
   },
@@ -981,52 +981,52 @@
       "cname": "alpine",
       "desc": "",
       "url": "/alpine",
-      "status": "S1797876563",
+      "status": "S1798294258",
       "help": "",
       "upstream": "rsync://mirrors.xtom.hk/alpine/",
-      "size": "2.90TiB"
+      "size": "2.92TiB"
     },
     {
       "cname": "anthon",
       "desc": "",
       "url": "/anthon",
-      "status": "S1797873901",
+      "status": "S1798306171",
       "help": "",
       "upstream": "rsync://repo-us.aosc.io/anthon",
-      "size": "1.95TiB"
+      "size": "1.94TiB"
     },
     {
       "cname": "archlinuxarm",
       "desc": "",
       "url": "/archlinuxarm",
-      "status": "S1797877687",
+      "status": "S1798295300",
       "help": "",
       "upstream": "rsync://mirrors.dotsrc.org/archlinuxarm/",
-      "size": "123.81GiB"
+      "size": "123.95GiB"
     },
     {
       "cname": "archlinuxcn",
       "desc": "",
       "url": "/archlinux-cn",
-      "status": "S1797886486",
+      "status": "S1798297020",
       "help": "",
       "upstream": "rsync://sync.repo.archlinuxcn.org/repo/",
-      "size": "162.52GiB"
+      "size": "164.11GiB"
     },
     {
       "cname": "armbian",
       "desc": "",
       "url": "/armbian",
-      "status": "S1797862712",
+      "status": "S1798294737",
       "help": "",
       "upstream": "rsync://mirror.aarnet.edu.au/armbian-apt/",
-      "size": "123.34GiB"
+      "size": "127.55GiB"
     },
     {
       "cname": "blackarch",
       "desc": "",
       "url": "/blackarch",
-      "status": "S1797876099",
+      "status": "S1798264947",
       "help": "",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/blackarch/",
       "size": "43.11GiB"
@@ -1035,16 +1035,16 @@
       "cname": "crates.io-index",
       "desc": "",
       "url": "/crates.io-index",
-      "status": "S1797888394",
+      "status": "S1798306868",
       "help": "",
       "upstream": "https://github.com/rust-lang/crates.io-index.git",
-      "size": "6.99GiB"
+      "size": "7.11GiB"
     },
     {
       "cname": "dart-pub",
       "desc": "",
       "url": "/dart-pub",
-      "status": "S1797878022",
+      "status": "S1798299338",
       "help": "",
       "upstream": "https://pub.dev",
       "size": "1.44TiB"
@@ -1053,7 +1053,7 @@
       "cname": "debian-ports",
       "desc": "",
       "url": "/debian-ports",
-      "status": "Y1797888717O1797876601",
+      "status": "Y1798300512O1798284034",
       "help": "",
       "upstream": "rsync://ftp.de.debian.org/debian-ports/",
       "size": "1.31TiB"
@@ -1062,7 +1062,7 @@
       "cname": "doom-emacs.git",
       "desc": "",
       "url": "/git/doom-emacs.git",
-      "status": "S1797883189",
+      "status": "S1798301103",
       "help": "",
       "upstream": "https://github.com/hlissner/doom-emacs.git"
     },
@@ -1070,7 +1070,7 @@
       "cname": "dpdk.git",
       "desc": "",
       "url": "/git/dpdk.git",
-      "status": "S1797883161",
+      "status": "S1798300796",
       "help": "",
       "upstream": "http://dpdk.org/git/dpdk"
     },
@@ -1078,7 +1078,7 @@
       "cname": "dragonflybsd-dports",
       "desc": "",
       "url": "/dragonflybsd/dports",
-      "status": "Y1797886687O1797843497",
+      "status": "S1798275520",
       "help": "",
       "upstream": "rsync://avalon.dragonflybsd.org/dports/"
     },
@@ -1086,7 +1086,7 @@
       "cname": "dragonflybsd-iso-images",
       "desc": "",
       "url": "/dragonflybsd/iso-images",
-      "status": "S1797828897",
+      "status": "S1798260923",
       "help": "",
       "upstream": "rsync://avalon.dragonflybsd.org/iso-images/"
     },
@@ -1094,16 +1094,16 @@
       "cname": "fedora-altarch",
       "desc": "",
       "url": "/fedora-secondary",
-      "status": "S1797874449",
+      "status": "S1798306485",
       "help": "",
       "upstream": "rsync://mirror.aarnet.edu.au/fedora-secondary/",
-      "size": "823.71GiB"
+      "size": "828.04GiB"
     },
     {
       "cname": "flutter-sdk.git",
       "desc": "",
       "url": "/git/flutter-sdk.git",
-      "status": "S1797878065",
+      "status": "S1798299510",
       "help": "",
       "upstream": "https://github.com/flutter/flutter.git"
     },
@@ -1111,7 +1111,7 @@
       "cname": "git/lean4-packages/aesop",
       "desc": "",
       "url": "/git/lean4-packages/aesop",
-      "status": "S1797879731",
+      "status": "S1798301003",
       "help": "",
       "upstream": "https://github.com/JLimperg/aesop.git"
     },
@@ -1119,7 +1119,7 @@
       "cname": "git/lean4-packages/batteries",
       "desc": "",
       "url": "/git/lean4-packages/batteries",
-      "status": "S1797879737",
+      "status": "S1798301005",
       "help": "",
       "upstream": "https://github.com/leanprover-community/batteries.git"
     },
@@ -1127,7 +1127,7 @@
       "cname": "git/lean4-packages/doc-gen4",
       "desc": "",
       "url": "/git/lean4-packages/doc-gen4",
-      "status": "S1797879743",
+      "status": "S1798301031",
       "help": "",
       "upstream": "https://github.com/leanprover/doc-gen4.git"
     },
@@ -1135,7 +1135,7 @@
       "cname": "git/lean4-packages/import-graph",
       "desc": "",
       "url": "/git/lean4-packages/import-graph",
-      "status": "S1797879748",
+      "status": "S1798301018",
       "help": "",
       "upstream": "https://github.com/leanprover-community/import-graph.git"
     },
@@ -1143,7 +1143,7 @@
       "cname": "git/lean4-packages/lean4-cli",
       "desc": "",
       "url": "/git/lean4-packages/lean4-cli",
-      "status": "S1797879760",
+      "status": "S1798301020",
       "help": "",
       "upstream": "https://github.com/leanprover/lean4-cli.git"
     },
@@ -1151,7 +1151,7 @@
       "cname": "git/lean4-packages/mathematics_in_lean",
       "desc": "",
       "url": "/git/lean4-packages/mathematics_in_lean",
-      "status": "S1797879791",
+      "status": "S1798301061",
       "help": "",
       "upstream": "https://github.com/leanprover-community/mathematics_in_lean.git"
     },
@@ -1159,7 +1159,7 @@
       "cname": "git/lean4-packages/mathematics_in_lean_source",
       "desc": "",
       "url": "/git/lean4-packages/mathematics_in_lean_source",
-      "status": "S1797879797",
+      "status": "S1798301082",
       "help": "",
       "upstream": "https://github.com/avigad/mathematics_in_lean_source.git"
     },
@@ -1167,7 +1167,7 @@
       "cname": "git/lean4-packages/mathlib4",
       "desc": "",
       "url": "/git/lean4-packages/mathlib4",
-      "status": "S1797879803",
+      "status": "S1798301100",
       "help": "",
       "upstream": "https://github.com/leanprover-community/mathlib4.git"
     },
@@ -1175,7 +1175,7 @@
       "cname": "git/lean4-packages/ProofWidgets4",
       "desc": "",
       "url": "/git/lean4-packages/ProofWidgets4",
-      "status": "S1797879821",
+      "status": "S1798301079",
       "help": "",
       "upstream": "https://github.com/EdAyers/ProofWidgets4.git"
     },
@@ -1183,7 +1183,7 @@
       "cname": "git/lean4-packages/quote4",
       "desc": "",
       "url": "/git/lean4-packages/quote4",
-      "status": "S1797879820",
+      "status": "S1798301086",
       "help": "",
       "upstream": "https://github.com/gebner/quote4.git"
     },
@@ -1191,7 +1191,7 @@
       "cname": "git/lean4-packages/std4",
       "desc": "",
       "url": "/git/lean4-packages/std4",
-      "status": "S1797879826",
+      "status": "S1798301096",
       "help": "",
       "upstream": "https://github.com/leanprover/std4.git"
     },
@@ -1199,7 +1199,7 @@
       "cname": "git/modern-sjtu-thesis.git",
       "desc": "",
       "url": "/git/modern-sjtu-thesis.git",
-      "status": "S1797887099",
+      "status": "S1798304766",
       "help": "",
       "upstream": "https://github.com/sjtug/modern-sjtu-thesis"
     },
@@ -1207,7 +1207,7 @@
       "cname": "git/nix-flakes/edolstra/flake-compat.git",
       "desc": "",
       "url": "/git/nix-flakes/edolstra/flake-compat.git",
-      "status": "S1797875990",
+      "status": "S1798279291",
       "help": "",
       "upstream": "https://github.com/edolstra/flake-compat.git"
     },
@@ -1215,7 +1215,7 @@
       "cname": "git/nix-flakes/hercules-ci/flake-parts.git",
       "desc": "",
       "url": "/git/nix-flakes/hercules-ci/flake-parts.git",
-      "status": "S1797876016",
+      "status": "S1798279302",
       "help": "",
       "upstream": "https://github.com/hercules-ci/flake-parts.git"
     },
@@ -1223,7 +1223,7 @@
       "cname": "git/nix-flakes/nix-community/nixpkgs.lib.git",
       "desc": "",
       "url": "/git/nix-flakes/nix-community/nixpkgs.lib.git",
-      "status": "S1797876015",
+      "status": "S1798279311",
       "help": "",
       "upstream": "https://github.com/nix-community/nixpkgs.lib.git"
     },
@@ -1231,7 +1231,7 @@
       "cname": "git/nix-flakes/nix-systems/default.git",
       "desc": "",
       "url": "/git/nix-flakes/nix-systems/default.git",
-      "status": "S1797876014",
+      "status": "S1798279312",
       "help": "",
       "upstream": "https://github.com/nix-systems/default.git"
     },
@@ -1239,7 +1239,7 @@
       "cname": "git/nix-flakes/numtide/flake-utils.git",
       "desc": "",
       "url": "/git/nix-flakes/numtide/flake-utils.git",
-      "status": "S1797876025",
+      "status": "S1798279321",
       "help": "",
       "upstream": "https://github.com/numtide/flake-utils.git"
     },
@@ -1247,7 +1247,7 @@
       "cname": "git/touying-sjtu.git",
       "desc": "",
       "url": "/git/touying-sjtu.git",
-      "status": "S1797883233",
+      "status": "S1798301050",
       "help": "",
       "upstream": "https://github.com/sjtug/touying-sjtu"
     },
@@ -1255,7 +1255,7 @@
       "cname": "guix.git",
       "desc": "",
       "url": "/git/guix.git",
-      "status": "F1797879992O1797858169",
+      "status": "S1798300996",
       "help": "",
       "upstream": "https://codeberg.org/guix/guix.git"
     },
@@ -1263,7 +1263,7 @@
       "cname": "homebrew-bundle.git",
       "desc": "",
       "url": "/git/homebrew-bundle.git",
-      "status": "S1797883232",
+      "status": "S1798301042",
       "help": "",
       "upstream": "https://github.com/Homebrew/homebrew-bundle.git"
     },
@@ -1271,7 +1271,7 @@
       "cname": "homebrew-install.git",
       "desc": "",
       "url": "/git/homebrew-install.git",
-      "status": "S1797883162",
+      "status": "S1798300838",
       "help": "",
       "upstream": "https://github.com/Homebrew/install.git"
     },
@@ -1279,7 +1279,7 @@
       "cname": "homebrew-services.git",
       "desc": "",
       "url": "/git/homebrew-services.git",
-      "status": "S1797883169",
+      "status": "S1798300804",
       "help": "",
       "upstream": "https://github.com/Homebrew/homebrew-services.git"
     },
@@ -1287,7 +1287,7 @@
       "cname": "linux.git",
       "desc": "",
       "url": "/git/linux.git",
-      "status": "F1797884037O1797868772",
+      "status": "S1798300840",
       "help": "",
       "upstream": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
     },
@@ -1295,7 +1295,7 @@
       "cname": "llvm-project.git",
       "desc": "",
       "url": "/git/llvm-project.git",
-      "status": "F1797883506O1797854684",
+      "status": "F1798301211O1798229094",
       "help": "",
       "upstream": "https://github.com/llvm/llvm-project.git"
     },
@@ -1303,33 +1303,41 @@
       "cname": "macports",
       "desc": "",
       "url": "/macports",
-      "status": "S1797875945",
+      "status": "S1798221663",
       "help": "",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/macports/",
-      "size": "2.71TiB"
+      "size": "2.70TiB"
     },
     {
       "cname": "manjaro",
       "desc": "",
       "url": "/manjaro",
-      "status": "S1797880538",
+      "status": "S1798298101",
       "help": "",
       "upstream": "rsync://mirrors.xtom.hk/manjaro/",
-      "size": "226.29GiB"
+      "size": "233.99GiB"
     },
     {
       "cname": "ohmyzsh.git",
       "desc": "",
       "url": "/git/ohmyzsh.git",
-      "status": "S1797887110",
+      "status": "S1798304818",
       "help": "",
       "upstream": "https://github.com/ohmyzsh/ohmyzsh.git"
+    },
+    {
+      "cname": "opencloudos",
+      "desc": "",
+      "url": "/opencloudos",
+      "status": "F1798306280O1766755590",
+      "help": "",
+      "upstream": "rsync://106.55.200.193/opencloudos"
     },
     {
       "cname": "openwrt",
       "desc": "",
       "url": "/openwrt",
-      "status": "Y1797883568O1797218466",
+      "status": "S1798306478",
       "help": "",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/openwrt-default/",
       "size": "1.51TiB"
@@ -1338,16 +1346,16 @@
       "cname": "pop-os",
       "desc": "",
       "url": "/pop-os",
-      "status": "Y1797888377O1797870059",
+      "status": "S1798298820",
       "help": "",
       "upstream": "https://apt.pop-os.org",
-      "size": "117.14GiB"
+      "size": "117.69GiB"
     },
     {
       "cname": "qt",
       "desc": "",
       "url": "/qt",
-      "status": "S1797860725",
+      "status": "S1798292727",
       "help": "",
       "upstream": "rsync://mirror.aarnet.edu.au/qtproject/",
       "size": "2.25TiB"
@@ -1356,16 +1364,16 @@
       "cname": "rocky",
       "desc": "",
       "url": "/rocky",
-      "status": "S1797874812",
+      "status": "S1798306835",
       "help": "",
       "upstream": "rsync://mirrors.xtom.hk/rocky/",
-      "size": "1.81TiB"
+      "size": "1.83TiB"
     },
     {
       "cname": "ros",
       "desc": "",
       "url": "/ros",
-      "status": "S1797874806",
+      "status": "S1798306884",
       "help": "",
       "upstream": "rsync.osuosl.org::ros-main",
       "size": "119.67GiB"
@@ -1374,16 +1382,16 @@
       "cname": "ros2",
       "desc": "",
       "url": "/ros2",
-      "status": "S1797865873",
+      "status": "S1798297888",
       "help": "",
       "upstream": "rsync://packages.ros.org/ros2-main",
-      "size": "135.75GiB"
+      "size": "137.33GiB"
     },
     {
       "cname": "SJTUBeamer.git",
       "desc": "",
       "url": "/git/SJTUBeamer.git",
-      "status": "S1797886900",
+      "status": "S1798304626",
       "help": "",
       "upstream": "https://github.com/sjtug/SJTUBeamer"
     },
@@ -1391,7 +1399,7 @@
       "cname": "SJTUTex.git",
       "desc": "",
       "url": "/git/SJTUTeX.git",
-      "status": "S1797887881",
+      "status": "S1798305845",
       "help": "",
       "upstream": "https://github.com/sjtug/SJTUTeX"
     },
@@ -1399,7 +1407,7 @@
       "cname": "SJTUThesis.git",
       "desc": "",
       "url": "/git/SJTUThesis.git",
-      "status": "S1797887890",
+      "status": "S1798305847",
       "help": "",
       "upstream": "https://github.com/sjtug/SJTUThesis"
     },
@@ -1407,7 +1415,7 @@
       "cname": "spacemacs.git",
       "desc": "",
       "url": "/git/spacemacs.git",
-      "status": "S1797887892",
+      "status": "S1798305992",
       "help": "",
       "upstream": "https://github.com/syl20bnr/spacemacs.git"
     },
@@ -1415,7 +1423,7 @@
       "cname": "spdk.git",
       "desc": "",
       "url": "/git/spdk.git",
-      "status": "S1797883191",
+      "status": "S1798301039",
       "help": "",
       "upstream": "https://github.com/spdk/spdk"
     },
@@ -1423,52 +1431,52 @@
       "cname": "sury",
       "desc": "",
       "url": "/sury",
-      "status": "S1797875934",
+      "status": "S1798286481",
       "help": "",
       "upstream": "rsync://mirrors.xtom.hk/sury/",
-      "size": "30.07GiB"
+      "size": "25.71GiB"
     },
     {
       "cname": "termux",
       "desc": "",
       "url": "/termux",
-      "status": "S1797884537",
+      "status": "S1798295075",
       "help": "",
       "upstream": "rsync://mirror.csclub.uwaterloo.ca/termux/",
-      "size": "46.36GiB"
+      "size": "46.02GiB"
     },
     {
       "cname": "ubuntu-cdimage",
       "desc": "",
       "url": "/ubuntu-cdimage",
-      "status": "S1797874684",
+      "status": "S1798306676",
       "help": "",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/",
-      "size": "491.90GiB"
+      "size": "492.49GiB"
     },
     {
       "cname": "ubuntu-ports",
       "desc": "",
       "url": "/ubuntu-ports",
-      "status": "S1797877324",
+      "status": "S1798297590",
       "help": "",
       "upstream": "rsync://rsync.ports.ubuntu.com/ubuntu-ports/",
-      "size": "6.21TiB"
+      "size": "6.26TiB"
     },
     {
       "cname": "voidlinux",
       "desc": "",
       "url": "/voidlinux",
-      "status": "S1797880849",
+      "status": "S1798298784",
       "help": "",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/voidlinux/",
-      "size": "589.81GiB"
+      "size": "587.66GiB"
     },
     {
       "cname": "zorinos-isos",
       "desc": "",
       "url": "/zorinos-isos",
-      "status": "S1797823034",
+      "status": "S1798255053",
       "help": "",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/zorinos/",
       "size": "201.80GiB"
