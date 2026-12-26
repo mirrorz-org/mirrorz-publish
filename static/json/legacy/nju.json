@@ -14699,16 +14699,16 @@
       "category": "os",
       "urls": [
         {
-          "name": "2026-12-24 (lite, trixie-arm64)",
-          "url": "/raspberry-pi-os-images/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64-lite.img.xz"
+          "name": "2026-12-25 (lite, trixie-armhf)",
+          "url": "/raspberry-pi-os-images/raspios_lite_armhf/images/raspios_lite_armhf-2026-12-25/2026-12-25-raspios-trixie-armhf-lite.img.xz"
         },
         {
-          "name": "2026-12-24 (arm64, trixie)",
-          "url": "/raspberry-pi-os-images/raspios_arm64/images/raspios_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64.img.xz"
+          "name": "2026-12-25 (armhf, trixie)",
+          "url": "/raspberry-pi-os-images/raspios_armhf/images/raspios_armhf-2026-12-25/2026-12-25-raspios-trixie-armhf.img.xz"
         },
         {
-          "name": "2026-12-24 (full, trixie-arm64)",
-          "url": "/raspberry-pi-os-images/raspios_full_arm64/images/raspios_full_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64-full.img.xz"
+          "name": "2026-12-25 (full, trixie-armhf)",
+          "url": "/raspberry-pi-os-images/raspios_full_armhf/images/raspios_full_armhf-2026-12-25/2026-12-25-raspios-trixie-armhf-full.img.xz"
         }
       ]
     },
@@ -16319,10 +16319,18 @@
   ],
   "mirrors": [
     {
+      "cname": "3fs.git",
+      "options_name": "3fs.git",
+      "url": "/3fs.git",
+      "status": "S1798265032X1798351432",
+      "upstream": "https://github.com/deepseek-ai/3FS.git",
+      "size": "17M"
+    },
+    {
       "cname": "7-zip",
       "options_name": "7-zip",
       "url": "/github-release/ip7z/7zip",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "adobe-fonts",
@@ -16336,7 +16344,7 @@
       "cname": "Adoptium",
       "options_name": "adoptium",
       "url": "/adoptium",
-      "status": "S1798216518X1798302918",
+      "status": "S1798241464X1798327864",
       "upstream": "https://packages.adoptium.net/artifactory",
       "size": "285G",
       "help": "https://help.mirror.nju.edu.cn/Adoptium/?mirror=NJU"
@@ -16345,7 +16353,7 @@
       "cname": "afrinic",
       "options_name": "afrinic",
       "url": "/afrinic",
-      "status": "S1798145841X1798232241",
+      "status": "S1798236066X1798322466",
       "upstream": "ftp://ftp.afrinic.net/",
       "size": "15.3G"
     },
@@ -16353,7 +16361,7 @@
       "cname": "alhp",
       "options_name": "alhp",
       "url": "/alhp",
-      "status": "S1798144700X1798231100",
+      "status": "S1798231338X1798317738",
       "upstream": "rsync://alhp.dev/alhp/",
       "size": "154G"
     },
@@ -16361,7 +16369,7 @@
       "cname": "almalinux",
       "options_name": "almalinux",
       "url": "/almalinux",
-      "status": "S1798216056X1798226856",
+      "status": "S1798302721X1798313521",
       "upstream": "rsync://rsync.repo.almalinux.org/almalinux/",
       "size": "2.31T"
     },
@@ -16369,7 +16377,7 @@
       "cname": "almalinux-elevate",
       "options_name": "almalinux-elevate",
       "url": "/almalinux-elevate",
-      "status": "S1798225292X1798236092",
+      "status": "S1798301118X1798311918",
       "upstream": "rsync://rsync.repo.almalinux.org/almalinux-elevate/",
       "size": "1.21G"
     },
@@ -16377,7 +16385,7 @@
       "cname": "almalinux-kitten",
       "options_name": "almalinux-kitten",
       "url": "/almalinux-kitten",
-      "status": "S1798225572X1798236372",
+      "status": "S1798301487X1798312287",
       "upstream": "rsync://rsync.kitten.repo.almalinux.org/almalinux-kitten/",
       "size": "973G"
     },
@@ -16385,7 +16393,7 @@
       "cname": "almalinux-vault",
       "options_name": "almalinux-vault",
       "url": "/almalinux-vault",
-      "status": "S1798215508X1798226308",
+      "status": "S1798304479X1798315279",
       "upstream": "rsync://rsync.vault.almalinux.org/vault/",
       "size": "28.9T"
     },
@@ -16399,7 +16407,7 @@
       "cname": "alpine",
       "options_name": "alpine",
       "url": "/alpine",
-      "status": "S1798143352X1798229752",
+      "status": "S1798231659X1798318059",
       "upstream": "rsync://rsync.alpinelinux.org/alpine/",
       "size": "6.81T",
       "help": "https://help.mirror.nju.edu.cn/alpine/?mirror=NJU"
@@ -16408,7 +16416,7 @@
       "cname": "anaconda",
       "options_name": "anaconda",
       "url": "/anaconda",
-      "status": "S1798188887X1798232087",
+      "status": "S1798283342X1798326542",
       "upstream": "https://repo.continuum.io/",
       "size": "32.3T",
       "help": "https://help.mirror.nju.edu.cn/anaconda/?mirror=NJU"
@@ -16417,24 +16425,24 @@
       "cname": "anolis",
       "options_name": "anolis",
       "url": "/anolis",
-      "status": "S1798172684X1798259084",
+      "status": "S1798261385X1798347785",
       "upstream": "rsync://rsync_user@rsync.openanolis.cn/anolis/",
-      "size": "84.6T"
+      "size": "84.7T"
     },
     {
       "cname": "anthon",
       "options_name": "anthon",
       "url": "/anthon",
-      "status": "Y1798226079O1798225456",
+      "status": "S1798307737X1798394137",
       "upstream": "rsync://mirror.anthonos.org/anthon/",
-      "size": "2.15T",
+      "size": "2.18T",
       "help": "https://help.mirror.nju.edu.cn/anthon/?mirror=NJU"
     },
     {
       "cname": "AOSP",
       "options_name": "aosp",
       "url": "/git/aosp",
-      "status": "S1798201605X1798244805",
+      "status": "Y1798244809O1798201605",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/AOSP/mirror/manifest",
       "size": "1.7T",
       "help": "https://help.mirror.nju.edu.cn/AOSP/?mirror=NJU"
@@ -16452,7 +16460,7 @@
       "cname": "apache",
       "options_name": "apache",
       "url": "/apache",
-      "status": "Y1798209687O1798166483",
+      "status": "S1798272378X1798315578",
       "upstream": "rsync://rsync.apache.org/apache-dist/",
       "size": "427G"
     },
@@ -16468,7 +16476,7 @@
       "cname": "apptainer",
       "options_name": "apptainer",
       "url": "/github-release/apptainer/apptainer",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "arch4edu",
@@ -16483,16 +16491,16 @@
       "cname": "archlinux",
       "options_name": "archlinux",
       "url": "/archlinux",
-      "status": "S1798222204X1798229404",
+      "status": "S1798302154X1798309354",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/archlinux/",
-      "size": "134G",
+      "size": "131G",
       "help": "https://help.mirror.nju.edu.cn/archlinux/?mirror=NJU"
     },
     {
       "cname": "archlinuxarm",
       "options_name": "archlinuxarm",
       "url": "/archlinuxarm",
-      "status": "S1798147601X1798234001",
+      "status": "S1798234976X1798321376",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/archlinux-arm/",
       "size": "133G",
       "help": "https://help.mirror.nju.edu.cn/archlinuxarm/?mirror=NJU"
@@ -16501,7 +16509,7 @@
       "cname": "archlinuxcn",
       "options_name": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "S1798219868X1798306268",
+      "status": "S1798306107X1798392507",
       "upstream": "rsync://nju@sync.repo.archlinuxcn.org/repo/",
       "size": "171G",
       "help": "https://help.mirror.nju.edu.cn/archlinuxcn/?mirror=NJU"
@@ -16510,7 +16518,7 @@
       "cname": "archriscv",
       "options_name": "archriscv",
       "url": "/archriscv",
-      "status": "S1798166273X1798252673",
+      "status": "S1798253000X1798339400",
       "upstream": "rsync://archriscv.felixc.at/archriscv/",
       "size": "114G",
       "help": "https://help.mirror.nju.edu.cn/archriscv/?mirror=NJU"
@@ -16519,7 +16527,7 @@
       "cname": "archzfs",
       "options_name": "archzfs",
       "url": "/github-release/archzfs/archzfs",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "arin",
@@ -16533,7 +16541,7 @@
       "cname": "armbian",
       "options_name": "armbian",
       "url": "/armbian",
-      "status": "S1798142928X1798229328",
+      "status": "S1798229480X1798315880",
       "upstream": "rsync://rsync.armbian.com/apt/",
       "size": "137G",
       "help": "https://help.mirror.nju.edu.cn/armbian/?mirror=NJU"
@@ -16542,23 +16550,23 @@
       "cname": "armbian-releases",
       "options_name": "armbian-releases",
       "url": "/armbian-releases",
-      "status": "Y1798115677O1797942856",
+      "status": "S1798283275X1798369675",
       "upstream": "rsync://rsync.armbian.com/dl/",
-      "size": "865G"
+      "size": "918G"
     },
     {
       "cname": "artixlinux",
       "options_name": "artixlinux",
       "url": "/artixlinux",
-      "status": "S1798173763X1798260163",
+      "status": "S1798260336X1798346736",
       "upstream": "rsync://mirror1.artixlinux.org/artix-linux/",
-      "size": "56.1G"
+      "size": "56.9G"
     },
     {
       "cname": "artixlinux-iso",
       "options_name": "artixlinux-iso",
       "url": "/artixlinux-iso",
-      "status": "S1798143868X1798230268",
+      "status": "S1798239453X1798325853",
       "upstream": "rsync://download.artixlinux.org/iso/",
       "size": "42.1G"
     },
@@ -16566,13 +16574,13 @@
       "cname": "astroterm",
       "options_name": "astroterm",
       "url": "/github-release/da-luce/astroterm",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "atom",
       "options_name": "atom",
       "url": "/github-release/atom/atom",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "autoupdate-oh-my-zsh-plugins.git",
@@ -16596,7 +16604,7 @@
       "cname": "bclinux",
       "options_name": "bclinux",
       "url": "/bclinux",
-      "status": "S1798154638X1798241038",
+      "status": "S1798242829X1798329229",
       "upstream": "rsync://njuuser@mirrors.cmecloud.cn/bclinux/",
       "size": "3.87T"
     },
@@ -16604,13 +16612,13 @@
       "cname": "be5invis",
       "options_name": "be5invis",
       "url": "/github-release/be5invis",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "bianbu",
       "options_name": "bianbu",
       "url": "/bianbu",
-      "status": "S1798167514X1798253914",
+      "status": "S1798257083X1798343483",
       "upstream": "https://fast-mirror.isrc.ac.cn/bianbu/",
       "size": "698G"
     },
@@ -16627,15 +16635,15 @@
       "cname": "bioarchlinux",
       "options_name": "bioarchlinux",
       "url": "/bioarchlinux",
-      "status": "S1798156849X1798243249",
+      "status": "S1798243268X1798329668",
       "upstream": "rsync://bio@bioarchlinux.org/sync/",
-      "size": "39.6G"
+      "size": "39.4G"
     },
     {
       "cname": "bioconductor",
       "options_name": "bioconductor",
       "url": "/bioconductor",
-      "status": "S1798159780X1798246180",
+      "status": "S1798247198X1798333598",
       "upstream": "master.bioconductor.org:./",
       "size": "542G",
       "help": "https://help.mirror.nju.edu.cn/bioconductor/?mirror=NJU"
@@ -16652,7 +16660,7 @@
       "cname": "bitwarden",
       "options_name": "bitwarden",
       "url": "/github-release/bitwarden",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "bjlx",
@@ -16666,7 +16674,7 @@
       "cname": "blackarch",
       "options_name": "blackarch",
       "url": "/blackarch",
-      "status": "S1798160434X1798246834",
+      "status": "S1798246932X1798333332",
       "upstream": "rsync://www.blackarch.org/blackarch/",
       "size": "46.3G",
       "help": "https://help.mirror.nju.edu.cn/blackarch/?mirror=NJU"
@@ -16675,7 +16683,7 @@
       "cname": "blender",
       "options_name": "blender",
       "url": "/blender",
-      "status": "S1798140713X1798227113",
+      "status": "S1798227402X1798313802",
       "upstream": "rsync://mirrors.dotsrc.org/blender/",
       "size": "474G"
     },
@@ -16683,7 +16691,7 @@
       "cname": "bmclapi",
       "options_name": "bmclapi",
       "url": "/bmclapi",
-      "status": "S1798168466X1798254866",
+      "status": "S1798254924X1798341324",
       "upstream": "rsync://bmclapi@s3p.933.moe/bmclapi-pwd/maven/",
       "size": "132G"
     },
@@ -16691,7 +16699,7 @@
       "cname": "Bob",
       "options_name": "Bob",
       "url": "/github-release/ripperhe/Bob",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "boost.git",
@@ -16713,7 +16721,7 @@
       "cname": "cachyos",
       "options_name": "cachyos",
       "url": "/cachyos",
-      "status": "Y1798225912O1798222308",
+      "status": "S1798305190X1798308790",
       "upstream": "rsync://cachyos-upstream/cachy/",
       "size": "203G"
     },
@@ -16721,7 +16729,7 @@
       "cname": "calculate",
       "options_name": "calculate",
       "url": "/calculate",
-      "status": "S1798154687X1798241087",
+      "status": "S1798241100X1798327500",
       "upstream": "rsync://mirror.calculate-linux.org/calculate-all/",
       "size": "206G"
     },
@@ -16729,7 +16737,7 @@
       "cname": "calculate-testing",
       "options_name": "calculate-testing",
       "url": "/calculate-testing",
-      "status": "S1798163343X1798249743",
+      "status": "S1798249890X1798336290",
       "upstream": "rsync://mirror.calculate-linux.org/testing/",
       "size": "65.0G"
     },
@@ -16746,14 +16754,14 @@
       "cname": "centos-altarch",
       "options_name": "centos-altarch",
       "url": "/centos-vault/altarch",
-      "status": "S1798162511X1798248911",
+      "status": "S1798250597X1798336997",
       "help": "https://help.mirror.nju.edu.cn/centos-altarch/?mirror=NJU"
     },
     {
       "cname": "centos-cloud",
       "options_name": "centos-cloud",
       "url": "/centos-cloud",
-      "status": "S1798215256X1798301656",
+      "status": "S1798301693X1798388093",
       "upstream": "https://cloud.centos.org/",
       "size": "1.70T"
     },
@@ -16761,7 +16769,7 @@
       "cname": "centos-riscv",
       "options_name": "centos-riscv",
       "url": "/centos-riscv",
-      "status": "S1798140478X1798226878",
+      "status": "S1798226901X1798313301",
       "upstream": "https://fast-mirror.isrc.ac.cn/centos-riscv/",
       "size": "38.1G"
     },
@@ -16769,7 +16777,7 @@
       "cname": "centos-stream",
       "options_name": "centos-stream",
       "url": "/centos-stream",
-      "status": "F1798215846O1798200657X1798230246",
+      "status": "S1798302764X1798317164",
       "upstream": "rsync://rsync.stream.centos.org/CentOS-Stream-All/",
       "size": "2.96T",
       "help": "https://help.mirror.nju.edu.cn/centos-stream/?mirror=NJU"
@@ -16778,7 +16786,7 @@
       "cname": "centos-vault",
       "options_name": "centos-vault",
       "url": "/centos-vault",
-      "status": "S1798162511X1798248911",
+      "status": "S1798250597X1798336997",
       "upstream": "rsync://rsync-linuxsoft.cern.ch/centos-vault/",
       "size": "7.15T",
       "help": "https://help.mirror.nju.edu.cn/centos-vault/?mirror=NJU"
@@ -16787,16 +16795,16 @@
       "cname": "ceph",
       "options_name": "ceph",
       "url": "/ceph",
-      "status": "Y1798003752O1797201274",
+      "status": "Y1798239269O1797201274",
       "upstream": "rsync://download.ceph.com/ceph/",
-      "size": "3.61T",
+      "size": "3.67T",
       "help": "https://help.mirror.nju.edu.cn/ceph/?mirror=NJU"
     },
     {
       "cname": "chef",
       "options_name": "chef",
       "url": "/chef",
-      "status": "S1798153252X1798239652",
+      "status": "S1798239887X1798326287",
       "upstream": "https://packages.chef.io/repos",
       "size": "352G",
       "help": "https://help.mirror.nju.edu.cn/chef/?mirror=NJU"
@@ -16805,7 +16813,7 @@
       "cname": "circle",
       "options_name": "circle",
       "url": "/circle",
-      "status": "S1798167743X1798254143",
+      "status": "S1798256842X1798343242",
       "upstream": "rsync://msync.cclinux.org/circle/pub/circle/",
       "size": "12.5T"
     },
@@ -16813,7 +16821,7 @@
       "cname": "ClassIsland",
       "options_name": "ClassIsland",
       "url": "/github-release/ClassIsland/ClassIsland",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "clfs",
@@ -16827,7 +16835,7 @@
       "cname": "clojars",
       "options_name": "clojars",
       "url": "/clojars",
-      "status": "S1798169944X1798256344",
+      "status": "S1798259154X1798345554",
       "upstream": "s3://clojars-repo-production/",
       "size": "205G",
       "help": "https://help.mirror.nju.edu.cn/clojars/?mirror=NJU"
@@ -16844,13 +16852,13 @@
       "cname": "cmder",
       "options_name": "cmder",
       "url": "/github-release/cmderdev/cmder",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "CocoaPods",
       "options_name": "CocoaPods",
       "url": "/git/CocoaPods",
-      "status": "S1798168400X1798254800",
+      "status": "S1798255345X1798341745",
       "upstream": "https://github.com/CocoaPods",
       "size": "1.6G",
       "help": "https://help.mirror.nju.edu.cn/CocoaPods/?mirror=NJU"
@@ -16859,16 +16867,16 @@
       "cname": "CPAN",
       "options_name": "CPAN",
       "url": "/CPAN",
-      "status": "S1798160132X1798246532",
+      "status": "S1798246713X1798333113",
       "upstream": "rsync://cpan-rsync.perl.org/CPAN/",
-      "size": "40.0G",
+      "size": "40.1G",
       "help": "https://help.mirror.nju.edu.cn/CPAN/?mirror=NJU"
     },
     {
       "cname": "CRAN",
       "options_name": "CRAN",
       "url": "/CRAN",
-      "status": "S1798186923X1798230123",
+      "status": "S1798297881X1798341081",
       "upstream": "cran.r-project.org:./",
       "size": "702G",
       "help": "https://help.mirror.nju.edu.cn/CRAN/?mirror=NJU"
@@ -16877,24 +16885,24 @@
       "cname": "crates.io",
       "options_name": "crates.io",
       "url": "/crates.io",
-      "status": "Y1797537094O1797442595",
+      "status": "Y1798239274O1797442595",
       "upstream": "https://static.crates.io/crates",
-      "size": "961G"
+      "size": "974G"
     },
     {
       "cname": "crates.io-index",
       "options_name": "crates.io-index",
       "url": "/crates.io-index",
-      "status": "S1798157228X1798243628",
+      "status": "S1798245199X1798331599",
       "upstream": "https://github.com/rust-lang/crates.io-index",
-      "size": "9.7G",
+      "size": "9.8G",
       "help": "https://help.mirror.nju.edu.cn/crates.io-index/?mirror=NJU"
     },
     {
       "cname": "CTAN",
       "options_name": "CTAN",
       "url": "/CTAN",
-      "status": "S1798161253X1798247653",
+      "status": "S1798247892X1798334292",
       "upstream": "rsync://rsync.dante.ctan.org/CTAN/",
       "size": "70.4G",
       "help": "https://help.mirror.nju.edu.cn/CTAN/?mirror=NJU"
@@ -16911,13 +16919,13 @@
       "cname": "CuteTranslation",
       "options_name": "CuteTranslation",
       "url": "/github-release/jiangzc/CuteTranslation",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "cvmfs",
       "options_name": "cvmfs",
       "url": "/cvmfs",
-      "status": "S1798157059X1798243459",
+      "status": "S1798244667X1798331067",
       "upstream": "https://cvmrepo.s3-website.cern.ch/cvmrepo",
       "size": "9.9G"
     },
@@ -16925,7 +16933,7 @@
       "cname": "cygwin",
       "options_name": "cygwin",
       "url": "/cygwin",
-      "status": "S1798157246X1798243646",
+      "status": "S1798243813X1798330213",
       "upstream": "rsync://sourceware.org/cygwin-ftp/",
       "size": "136G",
       "help": "https://help.mirror.nju.edu.cn/cygwin/?mirror=NJU"
@@ -16934,13 +16942,13 @@
       "cname": "darktable",
       "options_name": "darktable",
       "url": "/github-release/darktable-org/darktable",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "dart-pub",
       "options_name": "dart-pub",
       "url": "/dart-pub",
-      "status": "Y1798174308O1798172504",
+      "status": "Y1798239304O1798172504",
       "upstream": "https://pub.dev",
       "size": "1.51T",
       "help": "https://help.mirror.nju.edu.cn/dart-pub/?mirror=NJU"
@@ -16949,22 +16957,22 @@
       "cname": "dbeaver",
       "options_name": "dbeaver",
       "url": "/github-release/dbeaver/dbeaver",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "deb-multimedia",
       "options_name": "deb-multimedia",
       "url": "/deb-multimedia",
-      "status": "S1798141332X1798227732",
+      "status": "S1798227771X1798314171",
       "upstream": "rsync://www.deb-multimedia.org/deb/",
-      "size": "21.2G",
+      "size": "21.0G",
       "help": "https://help.mirror.nju.edu.cn/deb-multimedia/?mirror=NJU"
     },
     {
       "cname": "debian",
       "options_name": "debian",
       "url": "/debian",
-      "status": "S1798216231X1798230631",
+      "status": "S1798295436X1798309836",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/debian/",
       "size": "2.2T",
       "help": "https://help.mirror.nju.edu.cn/debian/?mirror=NJU"
@@ -16973,7 +16981,7 @@
       "cname": "debian-archive",
       "options_name": "debian-archive",
       "url": "/debian-archive",
-      "status": "S1798218796X1798305196",
+      "status": "S1798305523X1798391923",
       "upstream": "rsync://rsync.archive.debian.org/debian-archive/",
       "size": "5.06T"
     },
@@ -16981,7 +16989,7 @@
       "cname": "debian-cd",
       "options_name": "debian-cd",
       "url": "/debian-cd",
-      "status": "S1798165533X1798251933",
+      "status": "S1798251963X1798338363",
       "upstream": "rsync://cdimage.debian.org/debian-cd/",
       "size": "256G",
       "help": "https://help.mirror.nju.edu.cn/debian-cd/?mirror=NJU"
@@ -16990,7 +16998,7 @@
       "cname": "debian-cdimage",
       "options_name": "debian-cdimage",
       "url": "/debian-cdimage",
-      "status": "S1798204050X1798290450",
+      "status": "S1798290539X1798376939",
       "upstream": "rsync://cdimage.debian.org/cdimage/",
       "size": "11.0T",
       "help": "https://help.mirror.nju.edu.cn/debian-cdimage/?mirror=NJU"
@@ -16999,22 +17007,22 @@
       "cname": "debian-elts",
       "options_name": "debian-elts",
       "url": "/debian-elts",
-      "status": "Y1797507287O1797023572",
-      "upstream": "https://deb.freexian.com/extended-lts",
-      "size": "1.42T",
+      "status": "S1798271807X1798358207",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian-elts/",
+      "size": "2.02T",
       "help": "https://help.mirror.nju.edu.cn/debian-elts/?mirror=NJU"
     },
     {
       "cname": "debian-nonfree",
       "options_name": "debian-nonfree",
       "url": "/debian-cdimage/unofficial/non-free",
-      "status": "S1798204050X1798290450"
+      "status": "S1798290539X1798376939"
     },
     {
       "cname": "debian-ports",
       "options_name": "debian-ports",
       "url": "/debian-ports",
-      "status": "S1798206065X1798292465",
+      "status": "Y1798292469O1798206065",
       "upstream": "rsync://ftp.de.debian.org/debian-ports/",
       "size": "1.44T"
     },
@@ -17022,7 +17030,7 @@
       "cname": "debian-security",
       "options_name": "debian-security",
       "url": "/debian-security",
-      "status": "S1798207602X1798229202",
+      "status": "S1798294055X1798315655",
       "upstream": "rsync://rsync.security.debian.org/debian-security/",
       "size": "176G",
       "help": "https://help.mirror.nju.edu.cn/debian-security/?mirror=NJU"
@@ -17031,16 +17039,16 @@
       "cname": "debiancn",
       "options_name": "debiancn",
       "url": "/debiancn",
-      "status": "S1798140269X1798226669",
+      "status": "S1798226887X1798313287",
       "upstream": "rsync://repo.debiancn.org/debiancn/",
-      "size": "6.51G",
+      "size": "2.63G",
       "help": "https://help.mirror.nju.edu.cn/debiancn/?mirror=NJU"
     },
     {
       "cname": "deepin",
       "options_name": "deepin",
       "url": "/deepin",
-      "status": "S1798167421X1798253821",
+      "status": "S1798253887X1798340287",
       "upstream": "rsync://rsync.deepin.com/deepin/",
       "size": "1.31T"
     },
@@ -17048,7 +17056,7 @@
       "cname": "deepin-cd",
       "options_name": "deepin-cd",
       "url": "/deepin-cd",
-      "status": "S1798140623X1798227023",
+      "status": "S1798227301X1798313701",
       "upstream": "rsync://rsync.deepin.com/releases/",
       "size": "127G"
     },
@@ -17056,13 +17064,13 @@
       "cname": "deepmodeling",
       "options_name": "deepmodeling",
       "url": "/github-release/deepmodeling",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "deepseek",
       "options_name": "deepseek",
       "url": "/deepseek",
-      "status": "S1798203195X1798289595",
+      "status": "S1798289603X1798376003",
       "upstream": "https://huggingface.co/",
       "size": "475.26G"
     },
@@ -17070,7 +17078,7 @@
       "cname": "dell",
       "options_name": "dell",
       "url": "/dell",
-      "status": "S1798147503X1798233903",
+      "status": "S1798236178X1798322578",
       "upstream": "rsync://ftp.gwdg.de/pub/linux/dell/repo/",
       "size": "3.88T"
     },
@@ -17078,9 +17086,9 @@
       "cname": "devuan",
       "options_name": "devuan",
       "url": "/devuan",
-      "status": "S1798225512X1798247112",
+      "status": "S1798293097X1798314697",
       "upstream": "rsync://ftp.uni-erlangen.de/devuan/",
-      "size": "35.4G"
+      "size": "35.5G"
     },
     {
       "cname": "devuan-cd",
@@ -17094,13 +17102,13 @@
       "cname": "Ditto",
       "options_name": "Ditto",
       "url": "/github-release/sabrogden/Ditto",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "docker-ce",
       "options_name": "docker-ce",
       "url": "/docker-ce",
-      "status": "S1798141145X1798227545",
+      "status": "S1798256494X1798342894",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/docker-ce/",
       "size": "1.96T",
       "help": "https://help.mirror.nju.edu.cn/docker-ce/?mirror=NJU"
@@ -17133,7 +17141,7 @@
       "cname": "dragonflybsd",
       "options_name": "dragonflybsd",
       "url": "/dragonflybsd",
-      "status": "S1798155996X1798242396",
+      "status": "S1798242494X1798328894",
       "upstream": "rsync://ftp.kr.freebsd.org/dragonflybsd/",
       "size": "367G"
     },
@@ -17141,7 +17149,7 @@
       "cname": "eclipse",
       "options_name": "eclipse",
       "url": "/eclipse",
-      "status": "S1798189044X1798275444",
+      "status": "S1798278167X1798364567",
       "upstream": "rsync://rsync2.osuosl.org/eclipse/",
       "size": "3.80T",
       "help": "https://help.mirror.nju.edu.cn/eclipse/?mirror=NJU"
@@ -17150,7 +17158,7 @@
       "cname": "elasticstack",
       "options_name": "elasticstack",
       "url": "/elasticstack",
-      "status": "Y1798215747O1798129342",
+      "status": "S1798226601X1798313001",
       "upstream": "https://artifacts.elastic.co/",
       "size": "1.6T",
       "help": "https://help.mirror.nju.edu.cn/elasticstack/?mirror=NJU"
@@ -17159,7 +17167,7 @@
       "cname": "elpa",
       "options_name": "elpa",
       "url": "/elpa",
-      "status": "S1798172300X1798258700",
+      "status": "S1798259397X1798345797",
       "upstream": "rsync://elpa.gnu.org/elpa/",
       "size": "8.30G",
       "help": "https://help.mirror.nju.edu.cn/elpa/?mirror=NJU"
@@ -17177,7 +17185,7 @@
       "cname": "emacs.git",
       "options_name": "emacs.git",
       "url": "/git/emacs.git",
-      "status": "S1798143290X1798229690",
+      "status": "S1798229739X1798316139",
       "upstream": "git://git.savannah.gnu.org/emacs.git",
       "size": "537M"
     },
@@ -17185,7 +17193,7 @@
       "cname": "endeavouros",
       "options_name": "endeavouros",
       "url": "/endeavouros",
-      "status": "S1798140135X1798226535",
+      "status": "S1798227247X1798313647",
       "upstream": "rsync://mirror.alpix.eu/endeavouros/",
       "size": "92.7G"
     },
@@ -17193,7 +17201,7 @@
       "cname": "entware",
       "options_name": "entware",
       "url": "/entware",
-      "status": "S1798185997X1798272397",
+      "status": "S1798272505X1798358905",
       "upstream": "https://bin.entware.net/",
       "size": "196G",
       "help": "https://help.mirror.nju.edu.cn/entware/?mirror=NJU"
@@ -17202,16 +17210,16 @@
       "cname": "epel",
       "options_name": "epel",
       "url": "/epel",
-      "status": "S1798158323X1798244723",
+      "status": "S1798245450X1798331850",
       "upstream": "rsync://download-ib01.fedoraproject.org/fedora-epel/",
-      "size": "956G",
+      "size": "947G",
       "help": "https://help.mirror.nju.edu.cn/epel/?mirror=NJU"
     },
     {
       "cname": "erlang-solutions",
       "options_name": "erlang-solutions",
       "url": "/erlang-solutions",
-      "status": "S1798151416X1798237816",
+      "status": "S1798238311X1798324711",
       "upstream": "https://binaries2.erlang-solutions.com",
       "size": "4.2G",
       "help": "https://help.mirror.nju.edu.cn/erlang-solutions/?mirror=NJU"
@@ -17220,7 +17228,7 @@
       "cname": "etcher",
       "options_name": "etcher",
       "url": "/github-release/balena-io/etcher",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "eweos",
@@ -17234,7 +17242,7 @@
       "cname": "eweos-images",
       "options_name": "eweos-images",
       "url": "/eweos-images",
-      "status": "S1798183133X1798269533",
+      "status": "S1798269543X1798355943",
       "upstream": "rsync://os-repo-rsync.ewe.moe/eweos-images/",
       "size": "12.8G"
     },
@@ -17250,22 +17258,22 @@
       "cname": "fcitx5-pinyin-zhwiki",
       "options_name": "fcitx5-pinyin-zhwiki",
       "url": "/github-release/felixonmars/fcitx5-pinyin-zhwiki",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "fdroid",
       "options_name": "fdroid",
       "url": "/fdroid",
-      "status": "Y1798121342O1798034942",
+      "status": "S1798267284X1798353684",
       "upstream": "rsync://ftp.fau.de/fdroid/",
-      "size": "8.54T",
+      "size": "8.61T",
       "help": "https://help.mirror.nju.edu.cn/fdroid/?mirror=NJU"
     },
     {
       "cname": "fedora",
       "options_name": "fedora",
       "url": "/fedora",
-      "status": "S1798220223X1798306623",
+      "status": "Y1798306624O1798220223",
       "upstream": "rsync://download-ib01.fedoraproject.org/fedora-enchilada/linux/",
       "size": "6.61T",
       "help": "https://help.mirror.nju.edu.cn/fedora/?mirror=NJU"
@@ -17274,7 +17282,7 @@
       "cname": "fedora-altarch",
       "options_name": "fedora-secondary",
       "url": "/fedora-secondary",
-      "status": "S1798217734X1798304134",
+      "status": "S1798305650X1798392050",
       "upstream": "rsync://download-ib01.fedoraproject.org/fedora-secondary/",
       "size": "3.38T"
     },
@@ -17282,7 +17290,7 @@
       "cname": "fedora-archive",
       "options_name": "fedora-archive",
       "url": "/fedora-archive",
-      "status": "Y1798221797O1798043857",
+      "status": "S1798258669X1798345069",
       "upstream": "rsync://archives.fedoraproject.org/fedora-archive/",
       "size": "46.9T"
     },
@@ -17290,7 +17298,7 @@
       "cname": "fedora-riscv",
       "options_name": "fedora-riscv",
       "url": "/fedora-riscv",
-      "status": "S1798151459X1798237859",
+      "status": "S1798250204X1798336604",
       "upstream": "https://fast-mirror.isrc.ac.cn/fedora-riscv/",
       "size": "3.16T"
     },
@@ -17298,7 +17306,7 @@
       "cname": "fink",
       "options_name": "fink",
       "url": "/fink",
-      "status": "S1798148008X1798234408",
+      "status": "S1798234820X1798321220",
       "upstream": "rsync://hnd.jp.asi.finkmirrors.net/distfiles/",
       "size": "191G"
     },
@@ -17306,7 +17314,7 @@
       "cname": "finkinfo",
       "options_name": "finkinfo",
       "url": "/finkinfo",
-      "status": "S1798148983X1798235383",
+      "status": "S1798235456X1798321856",
       "upstream": "rsync://hnd.jp.asi.finkmirrors.net/finkinfo/",
       "size": "262M"
     },
@@ -17322,7 +17330,7 @@
       "cname": "flutter",
       "options_name": "flutter",
       "url": "/flutter",
-      "status": "S1798152815X1798239215",
+      "status": "S1798267463X1798353863",
       "upstream": "https://storage.googleapis.com/flutter_infra/",
       "size": "32.2T",
       "help": "https://help.mirror.nju.edu.cn/flutter/?mirror=NJU"
@@ -17331,7 +17339,7 @@
       "cname": "flutter-sdk.git",
       "options_name": "flutter-sdk.git",
       "url": "/git/flutter-sdk.git",
-      "status": "S1798160160X1798246560",
+      "status": "S1798246724X1798333124",
       "upstream": "https://github.com/flutter/flutter.git",
       "size": "2.9G",
       "help": "https://help.mirror.nju.edu.cn/flutter-sdk.git/?mirror=NJU"
@@ -17340,7 +17348,7 @@
       "cname": "FreeBSD",
       "options_name": "freebsd",
       "url": "/freebsd",
-      "status": "S1798148414X1798234814",
+      "status": "Y1798239379O1798148414",
       "upstream": "rsync://ftp.jaist.ac.jp/pub/FreeBSD/",
       "size": "844G",
       "help": "https://help.mirror.nju.edu.cn/FreeBSD/?mirror=NJU"
@@ -17349,22 +17357,22 @@
       "cname": "FreeBSD-ports",
       "options_name": "freebsd-ports",
       "url": "/freebsd-ports",
-      "status": "S1798153440X1798239840",
+      "status": "S1798239960X1798326360",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/freebsd-ports/",
-      "size": "692G",
+      "size": "691G",
       "help": "https://help.mirror.nju.edu.cn/FreeBSD-ports/?mirror=NJU"
     },
     {
       "cname": "FreeCAD",
       "options_name": "FreeCAD",
       "url": "/github-release/FreeCAD/FreeCAD",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "frp",
       "options_name": "frp",
       "url": "/github-release/fatedier/frp",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "fzug",
@@ -17378,7 +17386,7 @@
       "cname": "gcc.git",
       "options_name": "gcc.git",
       "url": "/git/gcc.git",
-      "status": "S1798162337X1798248737",
+      "status": "S1798248767X1798335167",
       "upstream": "git://gcc.gnu.org/git/gcc.git",
       "size": "2.4G",
       "help": "https://help.mirror.nju.edu.cn/gcc.git/?mirror=NJU"
@@ -17394,25 +17402,25 @@
       "cname": "gentoo",
       "options_name": "gentoo",
       "url": "/gentoo",
-      "status": "S1798193044X1798279444",
+      "status": "S1798279919X1798366319",
       "upstream": "rsync://masterdistfiles.gentoo.org/gentoo/",
-      "size": "1.66T",
+      "size": "1.65T",
       "help": "https://help.mirror.nju.edu.cn/gentoo/?mirror=NJU"
     },
     {
       "cname": "gentoo-portage",
       "options_name": "gentoo-portage",
       "url": "/gentoo-portage",
-      "status": "S1798212401X1798298801",
+      "status": "S1798298851X1798385251",
       "upstream": "rsync://rsync.us.gentoo.org/gentoo-portage/",
-      "size": "248M",
+      "size": "249M",
       "help": "https://help.mirror.nju.edu.cn/gentoo-portage/?mirror=NJU"
     },
     {
       "cname": "gentoo-portage-prefix",
       "options_name": "gentoo-portage-prefix",
       "url": "/gentoo-portage-prefix",
-      "status": "S1798185024X1798271424",
+      "status": "S1798272853X1798359253",
       "upstream": "rsync://rsync.prefix.bitzolder.nl/gentoo-portage-prefix/",
       "size": "245M",
       "help": "https://help.mirror.nju.edu.cn/gentoo-portage-prefix/?mirror=NJU"
@@ -17421,7 +17429,7 @@
       "cname": "gentoo-portage.git",
       "options_name": "gentoo-portage.git",
       "url": "/git/gentoo-portage.git",
-      "status": "S1798145833X1798232233",
+      "status": "S1798232871X1798319271",
       "upstream": "https://github.com/gentoo-mirror/gentoo.git",
       "size": "11G",
       "help": "https://help.mirror.nju.edu.cn/gentoo-portage.git/?mirror=NJU"
@@ -17430,15 +17438,15 @@
       "cname": "gentoo-zh",
       "options_name": "gentoo-zh",
       "url": "/gentoo-zh",
-      "status": "S1798165747X1798252147",
+      "status": "S1798252232X1798338632",
       "upstream": "rsync://distfiles.gentoozh.org/gentoo-zh/",
-      "size": "99.4G"
+      "size": "95.1G"
     },
     {
       "cname": "gentoo-zh.git",
       "options_name": "gentoo-zh.git",
       "url": "/git/gentoo-zh.git",
-      "status": "S1798199423X1798285823",
+      "status": "S1798285844X1798372244",
       "upstream": "https://github.com/gentoo-zh/overlay.git",
       "size": "99M"
     },
@@ -17446,7 +17454,7 @@
       "cname": "gentoo.git",
       "options_name": "gentoo.git",
       "url": "/git/gentoo.git",
-      "status": "S1798146578X1798232978",
+      "status": "S1798233684X1798320084",
       "upstream": "https://github.com/gentoo-mirror/gentoo.git",
       "size": "11G"
     },
@@ -17454,7 +17462,7 @@
       "cname": "gephi",
       "options_name": "gephi",
       "url": "/github-release/gephi/gephi",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "ghcr",
@@ -17476,7 +17484,7 @@
       "cname": "ghettoforge",
       "options_name": "ghettoforge",
       "url": "/ghettoforge",
-      "status": "S1798143208X1798229608",
+      "status": "S1798229691X1798316091",
       "upstream": "https://mirror.ghettoforge.net/distributions/gf/",
       "size": "22.7G"
     },
@@ -17484,7 +17492,7 @@
       "cname": "gimp",
       "options_name": "gimp",
       "url": "/gimp",
-      "status": "S1798218488X1798304888",
+      "status": "S1798305093X1798391493",
       "upstream": "rsync://nju-edu-cn@master.gimp.org/gimp/pub/",
       "size": "94.2G"
     },
@@ -17492,13 +17500,13 @@
       "cname": "git-for-windows",
       "options_name": "git-for-windows",
       "url": "/github-release/git-for-windows/git",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "git-repo",
       "options_name": "git-repo",
       "url": "/git/git-repo",
-      "status": "F1798225070O1798138650X1798311470",
+      "status": "S1798239356X1798325756",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/git-repo",
       "size": "24M",
       "help": "https://help.mirror.nju.edu.cn/git-repo/?mirror=NJU"
@@ -17524,7 +17532,7 @@
       "cname": "github-release",
       "options_name": "github-release",
       "url": "/github-release",
-      "status": "S1798186340X1798272740",
+      "status": "S1798272972X1798359372",
       "upstream": "https://api.github.com/repos/",
       "size": "1.22T",
       "help": "https://help.mirror.nju.edu.cn/github-release/?mirror=NJU"
@@ -17533,7 +17541,7 @@
       "cname": "gitlab-ce",
       "options_name": "gitlab-ce",
       "url": "/gitlab-ce",
-      "status": "Y1798217157O1798130757",
+      "status": "S1798229853X1798316253",
       "upstream": "https://packages.gitlab.com/gitlab/gitlab-ce/",
       "size": "3.4T",
       "help": "https://help.mirror.nju.edu.cn/gitlab-ce/?mirror=NJU"
@@ -17542,7 +17550,7 @@
       "cname": "gitlab-ee",
       "options_name": "gitlab-ee",
       "url": "/gitlab-ee",
-      "status": "S1798191819X1798278219",
+      "status": "S1798284368X1798370768",
       "upstream": "https://packages.gitlab.com/gitlab/gitlab-ee/",
       "size": "3.7T"
     },
@@ -17550,7 +17558,7 @@
       "cname": "gitlab-runner",
       "options_name": "gitlab-runner",
       "url": "/gitlab-runner",
-      "status": "S1798191918X1798278318",
+      "status": "S1798281164X1798367564",
       "upstream": "https://packages.gitlab.com/runner/gitlab-runner",
       "size": "684G",
       "help": "https://help.mirror.nju.edu.cn/gitlab-runner/?mirror=NJU"
@@ -17575,7 +17583,7 @@
       "cname": "gmt",
       "options_name": "gmt",
       "url": "/gmt",
-      "status": "S1798148041X1798234441",
+      "status": "S1798236444X1798322844",
       "upstream": "https://www.earthbyte.org/webdav/gmt_mirror/gmt/",
       "size": "24.7G"
     },
@@ -17583,7 +17591,7 @@
       "cname": "gmtdata",
       "options_name": "gmtdata",
       "url": "/gmtdata",
-      "status": "S1798149194X1798235594",
+      "status": "S1798235642X1798322042",
       "upstream": "rsync://oceania.generic-mapping-tools.org/gmtdata/",
       "size": "84.9G"
     },
@@ -17591,7 +17599,7 @@
       "cname": "gnome",
       "options_name": "gnome",
       "url": "/gnome",
-      "status": "S1798166170X1798252570",
+      "status": "S1798256883X1798343283",
       "upstream": "https://download.gnome.org/",
       "size": "676G"
     },
@@ -17599,7 +17607,7 @@
       "cname": "GNS3",
       "options_name": "GNS3",
       "url": "/github-release/GNS3/gns3-gui",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "gnu",
@@ -17628,7 +17636,7 @@
       "cname": "golang",
       "options_name": "golang",
       "url": "/golang",
-      "status": "S1798147496X1798233896",
+      "status": "S1798235926X1798322326",
       "upstream": "https://dl.google.com/go/",
       "size": "709G"
     },
@@ -17636,19 +17644,19 @@
       "cname": "googlefonts",
       "options_name": "googlefonts",
       "url": "/github-release/googlefonts",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "graalvm",
       "options_name": "graalvm",
       "url": "/github-release/graalvm/graalvm-ce-builds",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "gradle",
       "options_name": "gradle",
       "url": "/gradle",
-      "status": "S1798189835X1798276235",
+      "status": "S1798276805X1798363205",
       "upstream": "https://services.gradle.org/distributions/",
       "size": "164G"
     },
@@ -17656,7 +17664,7 @@
       "cname": "grafana",
       "options_name": "grafana",
       "url": "/grafana",
-      "status": "S1798156480X1798242880",
+      "status": "S1798247585X1798333985",
       "upstream": "https://apt.grafana.com",
       "size": "882G",
       "help": "https://help.mirror.nju.edu.cn/grafana/?mirror=NJU"
@@ -17665,9 +17673,9 @@
       "cname": "guix.git",
       "options_name": "guix.git",
       "url": "/git/guix.git",
-      "status": "S1798140637X1798227037",
+      "status": "S1798227692X1798314092",
       "upstream": "https://codeberg.org/guix/guix.git",
-      "size": "830M",
+      "size": "831M",
       "help": "https://help.mirror.nju.edu.cn/guix.git/?mirror=NJU"
     },
     {
@@ -17691,19 +17699,19 @@
       "cname": "HandBrake",
       "options_name": "HandBrake",
       "url": "/github-release/HandBrake/HandBrake",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "harbor",
       "options_name": "harbor",
       "url": "/github-release/goharbor/harbor",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "harmonyos",
       "options_name": "harmonyos",
       "url": "/harmonyos",
-      "status": "S1798216276X1798302676",
+      "status": "S1798302936X1798389336",
       "upstream": "https://repo.huaweicloud.com/harmonyos/",
       "size": "2.64T"
     },
@@ -17711,7 +17719,7 @@
       "cname": "hbcd",
       "options_name": "hbcd",
       "url": "/hbcd",
-      "status": "S1798141475X1798227875",
+      "status": "S1798227897X1798314297",
       "upstream": "rsync://rsync.hirensbootcd.org/mirror/",
       "size": "4.56G"
     },
@@ -17727,7 +17735,7 @@
       "cname": "hhvm",
       "options_name": "hhvm",
       "url": "/hhvm",
-      "status": "S1798143216X1798229616",
+      "status": "S1798229701X1798316101",
       "upstream": "s3://hhvm-downloads/",
       "size": "10.2T"
     },
@@ -17735,7 +17743,7 @@
       "cname": "homebrew",
       "options_name": "homebrew",
       "url": "/git/homebrew",
-      "status": "Y1798225757O1798218554",
+      "status": "S1798302150X1798309350",
       "upstream": "https://github.com/Homebrew",
       "size": "3.4G",
       "help": "https://help.mirror.nju.edu.cn/homebrew/?mirror=NJU"
@@ -17768,28 +17776,28 @@
       "cname": "homebrew-bottles",
       "options_name": "homebrew-bottles",
       "url": "/homebrew-bottles",
-      "status": "S1798218657X1798305057",
+      "status": "S1798302239X1798388639",
       "upstream": "https://api.github.com/repos/Homebrew/formulae.brew.sh/actions/artifacts?name=github-pages-1",
-      "size": "551G",
+      "size": "547G",
       "help": "https://help.mirror.nju.edu.cn/homebrew-bottles/?mirror=NJU"
     },
     {
       "cname": "homebrew-cask.git",
       "options_name": "homebrew-cask.git",
       "url": "/git/homebrew/homebrew-cask.git",
-      "status": "Y1798225757O1798218554"
+      "status": "S1798302150X1798309350"
     },
     {
       "cname": "homebrew-core.git",
       "options_name": "homebrew-core.git",
       "url": "/git/homebrew/homebrew-core.git",
-      "status": "Y1798225757O1798218554"
+      "status": "S1798302150X1798309350"
     },
     {
       "cname": "homebrew-install.git",
       "options_name": "homebrew-install.git",
       "url": "/git/homebrew/install.git",
-      "status": "Y1798225757O1798218554"
+      "status": "S1798302150X1798309350"
     },
     {
       "cname": "homebrew-num.git",
@@ -17803,19 +17811,19 @@
       "cname": "homebrew.git",
       "options_name": "homebrew.git",
       "url": "/git/homebrew/brew.git",
-      "status": "Y1798225757O1798218554"
+      "status": "S1798302150X1798309350"
     },
     {
       "cname": "hyperspy",
       "options_name": "hyperspy",
       "url": "/github-release/hyperspy/hyperspy-bundle",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "iina",
       "options_name": "iina",
       "url": "/iina",
-      "status": "S1798143100X1798229500",
+      "status": "S1798239570X1798325970",
       "upstream": "rsync://link-start.iina.io/iina/",
       "size": "8.26G"
     },
@@ -17823,7 +17831,7 @@
       "cname": "immortalwrt",
       "options_name": "immortalwrt",
       "url": "/immortalwrt",
-      "status": "S1798206616X1798293016",
+      "status": "Y1798293020O1798206616",
       "upstream": "rsync://firmwaremirror@rsync-mirror-china.infra.immortalwrt.org/firmware-mirror/",
       "size": "3.30T",
       "help": "https://help.mirror.nju.edu.cn/immortalwrt/?mirror=NJU"
@@ -17832,7 +17840,7 @@
       "cname": "immortalwrt-snapshots",
       "options_name": "immortalwrt-snapshots",
       "url": "/immortalwrt/snapshots",
-      "status": "S1798147000X1798233400",
+      "status": "S1798233524X1798319924",
       "upstream": "rsync://firmwaremirror@rsync-mirror-china.infra.immortalwrt.org/firmware-mirror/snapshots/",
       "size": "332G"
     },
@@ -17840,7 +17848,7 @@
       "cname": "influxdata",
       "options_name": "influxdata",
       "url": "/influxdata",
-      "status": "S1798210515X1798296915",
+      "status": "S1798297429X1798383829",
       "upstream": "https://repos.influxdata.com",
       "size": "83.4G",
       "help": "https://help.mirror.nju.edu.cn/influxdata/?mirror=NJU"
@@ -17849,7 +17857,7 @@
       "cname": "inkscape",
       "options_name": "inkscape",
       "url": "/inkscape",
-      "status": "S1798170497X1798256897",
+      "status": "S1798257894X1798344294",
       "upstream": "https://inkscape.org/release/",
       "size": "14.8G"
     },
@@ -17857,15 +17865,15 @@
       "cname": "internic",
       "options_name": "internic",
       "url": "/internic",
-      "status": "S1798142836X1798229236",
+      "status": "S1798229678X1798316078",
       "upstream": "ftp://ftp.internic.net/",
-      "size": "4.90M"
+      "size": "3.90M"
     },
     {
       "cname": "jellyfin",
       "options_name": "jellyfin",
       "url": "/jellyfin",
-      "status": "S1798177763X1798264163",
+      "status": "S1798264173X1798350573",
       "upstream": "rsync://lon1.mirror.jellyfin.org/mirror/",
       "size": "116G"
     },
@@ -17873,7 +17881,7 @@
       "cname": "jenkins",
       "options_name": "jenkins",
       "url": "/jenkins",
-      "status": "S1798142355X1798228755",
+      "status": "S1798228972X1798315372",
       "upstream": "rsync://rsync.osuosl.org/jenkins/",
       "size": "188G"
     },
@@ -17881,7 +17889,7 @@
       "cname": "jetson-pypi",
       "options_name": "jetson-pypi",
       "url": "/jetson-pypi",
-      "status": "S1798153597X1798239997",
+      "status": "S1798240193X1798326593",
       "upstream": "https://pypi.jetson-ai-lab.io",
       "size": "45.4G"
     },
@@ -17889,13 +17897,13 @@
       "cname": "joplin",
       "options_name": "joplin",
       "url": "/github-release/laurent22",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "julia",
       "options_name": "julia",
       "url": "/julia",
-      "status": "S1798155908X1798242308",
+      "status": "Y1798242309O1798155908",
       "upstream": "https://us-east.storage.juliahub.com,https://kr.storage.juliahub.com",
       "size": "20.4T",
       "help": "https://help.mirror.nju.edu.cn/julia/?mirror=NJU"
@@ -17904,7 +17912,7 @@
       "cname": "julia-releases",
       "options_name": "julia-releases",
       "url": "/julia-releases",
-      "status": "S1798141115X1798227515",
+      "status": "S1798227531X1798313931",
       "upstream": "s3://julialang2/",
       "size": "464G",
       "help": "https://help.mirror.nju.edu.cn/julia-releases/?mirror=NJU"
@@ -17913,7 +17921,7 @@
       "cname": "k3s",
       "options_name": "k3s",
       "url": "/github-release/k3s-io/k3s",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "k8s",
@@ -17926,7 +17934,7 @@
       "cname": "kali",
       "options_name": "kali",
       "url": "/kali",
-      "status": "S1798224344X1798310744",
+      "status": "S1798288092X1798374492",
       "upstream": "rsync://archive.kali.org/kali/",
       "size": "646G",
       "help": "https://help.mirror.nju.edu.cn/kali/?mirror=NJU"
@@ -17935,7 +17943,7 @@
       "cname": "kali-images",
       "options_name": "kali-images",
       "url": "/kali-images",
-      "status": "S1798170297X1798256697",
+      "status": "S1798256714X1798343114",
       "upstream": "rsync://archive.kali.org/kali-images/",
       "size": "123G"
     },
@@ -17943,21 +17951,21 @@
       "cname": "KaOS",
       "options_name": "kaos",
       "url": "/kaos",
-      "status": "S1798154443X1798240843",
+      "status": "S1798240895X1798327295",
       "upstream": "rsync://kaosx.org/kaos/",
-      "size": "20.8G"
+      "size": "21.2G"
     },
     {
       "cname": "KataGo",
       "options_name": "KataGo",
       "url": "/github-release/lightvector/KataGo",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "kde",
       "options_name": "kde",
       "url": "/kde",
-      "status": "S1798161703X1798248103",
+      "status": "S1798248133X1798334533",
       "upstream": "rsync://rsync.kde.org/kdeftp/",
       "size": "1.14T"
     },
@@ -17965,15 +17973,15 @@
       "cname": "kde-application",
       "options_name": "kde-application",
       "url": "/kde-application",
-      "status": "S1798150058X1798236458",
+      "status": "S1798238040X1798324440",
       "upstream": "rsync://rsync.kde.org/applicationdata/",
-      "size": "631G"
+      "size": "632G"
     },
     {
       "cname": "kde-neon",
       "options_name": "kde-neon",
       "url": "/kde-neon",
-      "status": "S1798166906X1798253306",
+      "status": "S1798253325X1798339725",
       "upstream": "rsync://mirrors.bfsu.edu.cn/kde-neon/",
       "size": "1.04T"
     },
@@ -17981,7 +17989,7 @@
       "cname": "kernel",
       "options_name": "kernel",
       "url": "/kernel.org/linux/kernel",
-      "status": "S1798218231X1798304631"
+      "status": "S1798304677X1798391077"
     },
     {
       "cname": "kernel-doc-zh.git",
@@ -17995,7 +18003,7 @@
       "cname": "kernel.org",
       "options_name": "kernel.org",
       "url": "/kernel.org",
-      "status": "S1798218231X1798304631",
+      "status": "S1798304677X1798391077",
       "upstream": "rsync://rsync.kernel.org/pub/",
       "size": "2.02T"
     },
@@ -18003,9 +18011,9 @@
       "cname": "kicad",
       "options_name": "kicad",
       "url": "/kicad",
-      "status": "S1798142879X1798229279",
+      "status": "S1798229341X1798315741",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/kicad/",
-      "size": "720G",
+      "size": "727G",
       "help": "https://help.mirror.nju.edu.cn/kicad/?mirror=NJU"
     },
     {
@@ -18044,16 +18052,16 @@
       "cname": "kodi",
       "options_name": "kodi",
       "url": "/kodi",
-      "status": "S1798173217X1798259617",
+      "status": "S1798261507X1798347907",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/xbmc/",
-      "size": "323G",
+      "size": "321G",
       "help": "https://help.mirror.nju.edu.cn/kodi/?mirror=NJU"
     },
     {
       "cname": "kubernetes",
       "options_name": "kubernetes",
       "url": "/kubernetes",
-      "status": "S1798145123X1798231523",
+      "status": "S1798231548X1798317948",
       "upstream": "rsync://stage.opensuse.org/buildservice-repos-main/isv:/kubernetes:/",
       "size": "112G",
       "help": "https://help.mirror.nju.edu.cn/kubernetes/?mirror=NJU"
@@ -18062,7 +18070,7 @@
       "cname": "kunpeng",
       "options_name": "kunpeng",
       "url": "/kunpeng",
-      "status": "S1798175984X1798262384",
+      "status": "S1798265745X1798352145",
       "upstream": "https://repo.huaweicloud.com/kunpeng/",
       "size": "550G"
     },
@@ -18070,7 +18078,7 @@
       "cname": "lacnic",
       "options_name": "lacnic",
       "url": "/lacnic",
-      "status": "S1798140055X1798226455",
+      "status": "S1798267191X1798353591",
       "upstream": "ftp://ftp.lacnic.net/",
       "size": "410G"
     },
@@ -18078,13 +18086,13 @@
       "cname": "LANDrop",
       "options_name": "LANDrop",
       "url": "/github-release/LANDrop/LANDrop",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "leopard.sh",
       "options_name": "leopard.sh",
       "url": "/leopard.sh",
-      "status": "S1798148706X1798235106",
+      "status": "S1798235116X1798321516",
       "upstream": "rsync://leopard.sh/html/",
       "size": "22.0G"
     },
@@ -18108,7 +18116,7 @@
       "cname": "libreelec",
       "options_name": "libreelec",
       "url": "/libreelec",
-      "status": "S1798141069X1798227469",
+      "status": "S1798227631X1798314031",
       "upstream": "rsync://releases.libreelec.tv/releases/",
       "size": "90.6G"
     },
@@ -18116,7 +18124,7 @@
       "cname": "libreoffice",
       "options_name": "tdf",
       "url": "/tdf",
-      "status": "S1798200870X1798229670",
+      "status": "S1798287342X1798316142",
       "upstream": "rsync://rsync.documentfoundation.org/tdf-pub/",
       "size": "167G"
     },
@@ -18124,13 +18132,13 @@
       "cname": "librespeed-cli",
       "options_name": "librespeed-cli",
       "url": "/github-release/librespeed/speedtest-cli",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "librewolf",
       "options_name": "librewolf",
       "url": "/librewolf",
-      "status": "S1798142025X1798228425",
+      "status": "S1798228468X1798314868",
       "upstream": "https://repo.librewolf.net/",
       "size": "1.14G"
     },
@@ -18138,7 +18146,7 @@
       "cname": "lineage-rom",
       "options_name": "lineageos",
       "url": "/lineageos",
-      "status": "S1798182271X1798268671",
+      "status": "S1798269873X1798356273",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/lineage-rom/",
       "size": "1.74T",
       "help": "https://help.mirror.nju.edu.cn/lineage-rom/?mirror=NJU"
@@ -18156,7 +18164,7 @@
       "cname": "linux-next.git",
       "options_name": "linux-next.git",
       "url": "/git/linux-next.git",
-      "status": "S1798205935X1798292335",
+      "status": "S1798292728X1798379128",
       "upstream": "git://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git",
       "size": "3.5G",
       "help": "https://help.mirror.nju.edu.cn/linux-next.git/?mirror=NJU"
@@ -18165,7 +18173,7 @@
       "cname": "linux-stable.git",
       "options_name": "linux-stable.git",
       "url": "/git/linux-stable.git",
-      "status": "S1798171629X1798258029",
+      "status": "S1798258040X1798344440",
       "upstream": "git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git",
       "size": "4.9G",
       "help": "https://help.mirror.nju.edu.cn/linux-stable.git/?mirror=NJU"
@@ -18174,7 +18182,7 @@
       "cname": "linux.git",
       "options_name": "linux.git",
       "url": "/git/linux.git",
-      "status": "S1798163468X1798249868",
+      "status": "S1798249876X1798336276",
       "upstream": "git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git",
       "size": "3.3G",
       "help": "https://help.mirror.nju.edu.cn/linux.git/?mirror=NJU"
@@ -18183,7 +18191,7 @@
       "cname": "linuxliteos",
       "options_name": "linuxliteos",
       "url": "/linuxliteos",
-      "status": "S1798154794X1798241194",
+      "status": "S1798241199X1798327599",
       "upstream": "rsync://repo.linuxliteos.com/repo/",
       "size": "117G",
       "help": "https://help.mirror.nju.edu.cn/linuxliteos/?mirror=NJU"
@@ -18192,7 +18200,7 @@
       "cname": "linuxmint",
       "options_name": "linuxmint",
       "url": "/linuxmint",
-      "status": "S1798158180X1798244580",
+      "status": "S1798244775X1798331175",
       "upstream": "rsync://rsync-packages.linuxmint.com/packages/",
       "size": "45.0G",
       "help": "https://help.mirror.nju.edu.cn/linuxmint/?mirror=NJU"
@@ -18201,7 +18209,7 @@
       "cname": "linuxmint-cd",
       "options_name": "linuxmint-cd",
       "url": "/linuxmint-cd",
-      "status": "S1798141334X1798227734",
+      "status": "S1798227758X1798314158",
       "upstream": "rsync://pub.linuxmint.com/pub/",
       "size": "176G"
     },
@@ -18209,7 +18217,7 @@
       "cname": "llvm-apt",
       "options_name": "llvm-apt",
       "url": "/llvm-apt",
-      "status": "S1798214822X1798301222",
+      "status": "F1798301243O1798214822X1798387643",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/llvm-apt",
       "size": "50.9G",
       "help": "https://help.mirror.nju.edu.cn/llvm-apt/?mirror=NJU"
@@ -18218,13 +18226,13 @@
       "cname": "llvm-binary",
       "options_name": "llvm-binary",
       "url": "/github-release/llvm/llvm-project",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "llvm-project.git",
       "options_name": "llvm-project.git",
       "url": "/git/llvm-project.git",
-      "status": "S1798195439X1798281839",
+      "status": "S1798283799X1798370199",
       "upstream": "https://github.com/llvm/llvm-project.git",
       "size": "10G",
       "help": "https://help.mirror.nju.edu.cn/llvm-project.git/?mirror=NJU"
@@ -18233,13 +18241,13 @@
       "cname": "localsend",
       "options_name": "localsend",
       "url": "/github-release/localsend/localsend",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "loongarch",
       "options_name": "loongarch",
       "url": "/loongarch",
-      "status": "S1798166046X1798252446",
+      "status": "S1798252616X1798339016",
       "upstream": "rsync://mirrors.wsyu.edu.cn/loongarch/",
       "size": "101G",
       "help": "https://help.mirror.nju.edu.cn/loongarch/?mirror=NJU"
@@ -18248,7 +18256,7 @@
       "cname": "loongnix",
       "options_name": "loongnix",
       "url": "/loongnix",
-      "status": "S1798151259X1798237659",
+      "status": "S1798237716X1798324116",
       "upstream": "rsync://pkg.loongnix.cn/loongnix/",
       "size": "979G"
     },
@@ -18272,22 +18280,22 @@
       "cname": "lossless-cut",
       "options_name": "lossless-cut",
       "url": "/github-release/mifi/lossless-cut",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "lxc-images",
       "options_name": "lxc-images",
       "url": "/lxc-images",
-      "status": "S1798170813X1798257213",
+      "status": "S1798263637X1798350037",
       "upstream": "rsync://rsync.images.linuxcontainers.org/lxc-images/",
-      "size": "812G",
+      "size": "806G",
       "help": "https://help.mirror.nju.edu.cn/lxc-images/?mirror=NJU"
     },
     {
       "cname": "lyx",
       "options_name": "lyx",
       "url": "/lyx",
-      "status": "S1798142205X1798228605",
+      "status": "S1798229241X1798315641",
       "upstream": "ftp://ftp.lyx.org/pub/lyx/",
       "size": "31.0G"
     },
@@ -18303,33 +18311,33 @@
       "cname": "macports",
       "options_name": "macports",
       "url": "/macports",
-      "status": "S1798147739X1798234139",
+      "status": "S1798251460X1798337860",
       "upstream": "rsync://rsync-origin.macports.org/macports/",
-      "size": "2.97T"
+      "size": "2.98T"
     },
     {
       "cname": "mageia",
       "options_name": "mageia",
       "url": "/mageia",
-      "status": "S1798141283X1798227683",
+      "status": "S1798228186X1798314586",
       "upstream": "rsync://mirrors.kernel.org/mageia/",
-      "size": "1.81T",
+      "size": "1.80T",
       "help": "https://help.mirror.nju.edu.cn/mageia/?mirror=NJU"
     },
     {
       "cname": "manjaro",
       "options_name": "manjaro",
       "url": "/manjaro",
-      "status": "S1798220949X1798307349",
+      "status": "S1798307762X1798394162",
       "upstream": "rsync://mirrors.ocf.berkeley.edu/manjaro/",
-      "size": "253G",
+      "size": "255G",
       "help": "https://help.mirror.nju.edu.cn/manjaro/?mirror=NJU"
     },
     {
       "cname": "mariadb",
       "options_name": "mariadb",
       "url": "/mariadb",
-      "status": "S1798142540X1798228940",
+      "status": "S1798229233X1798315633",
       "upstream": "rsync://mirror.netcologne.de/mariadb/",
       "size": "770G",
       "help": "https://help.mirror.nju.edu.cn/mariadb/?mirror=NJU"
@@ -18345,14 +18353,14 @@
       "cname": "miniforge",
       "options_name": "miniforge",
       "url": "/github-release/conda-forge/miniforge",
-      "status": "S1798186340X1798272740",
+      "status": "S1798272972X1798359372",
       "help": "/help/miniforge"
     },
     {
       "cname": "minikube",
       "options_name": "minikube",
       "url": "/github-release/kubernetes/minikube",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "mongodb",
@@ -18375,22 +18383,22 @@
       "cname": "motrix-next",
       "options_name": "motrix-next",
       "url": "/github-release/AnInsomniacy/motrix-next",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "mozilla",
       "options_name": "mozilla",
       "url": "/mozilla",
-      "status": "S1798139955X1798226355",
+      "status": "S1798226839X1798313239",
       "upstream": "https://packages.mozilla.org/",
-      "size": "22.0G",
+      "size": "21.3G",
       "help": "https://help.mirror.nju.edu.cn/mozilla/?mirror=NJU"
     },
     {
       "cname": "msys2",
       "options_name": "msys2",
       "url": "/msys2",
-      "status": "S1798149525X1798235925",
+      "status": "S1798235986X1798322386",
       "upstream": "rsync://repo.msys2.org/builds/",
       "size": "1.82T",
       "help": "https://help.mirror.nju.edu.cn/msys2/?mirror=NJU"
@@ -18399,13 +18407,13 @@
       "cname": "mw2fcitx",
       "options_name": "mw2fcitx",
       "url": "/github-release/outloudvi/mw2fcitx",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "mxlinux",
       "options_name": "mxlinux",
       "url": "/mxlinux",
-      "status": "S1798166133X1798252533",
+      "status": "S1798252673X1798339073",
       "upstream": "rsync://iso.mxrepo.com/workspace/",
       "size": "216G"
     },
@@ -18413,28 +18421,28 @@
       "cname": "mysql",
       "options_name": "mysql",
       "url": "/mysql",
-      "status": "S1798178900X1798265300",
+      "status": "S1798266797X1798353197",
       "upstream": "https://repo.mysql.com/",
-      "size": "3.77T",
+      "size": "3.60T",
       "help": "https://help.mirror.nju.edu.cn/mysql/?mirror=NJU"
     },
     {
       "cname": "NanaZip",
       "options_name": "NanaZip",
       "url": "/github-release/M2Team/NanaZip",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "neovim",
       "options_name": "neovim",
       "url": "/github-release/neovim/neovim",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "NetBSD",
       "options_name": "NetBSD",
       "url": "/NetBSD",
-      "status": "S1798202014X1798288414",
+      "status": "Y1798288415O1798202014",
       "upstream": "rsync://rsync.NetBSD.org/NetBSD/",
       "size": "641G",
       "help": "https://help.mirror.nju.edu.cn/NetBSD/?mirror=NJU"
@@ -18443,7 +18451,7 @@
       "cname": "neurodebian",
       "options_name": "neurodebian",
       "url": "/neurodebian",
-      "status": "Y1798225982O1798139577",
+      "status": "S1798226530X1798312930",
       "upstream": "rsync://neuro.debian.net/neurodebian/",
       "size": "84.9G"
     },
@@ -18458,7 +18466,7 @@
       "cname": "nginx",
       "options_name": "nginx",
       "url": "/nginx",
-      "status": "S1798161765X1798248165",
+      "status": "S1798248338X1798334738",
       "upstream": "http://nginx.org/packages/",
       "size": "223G"
     },
@@ -18466,7 +18474,7 @@
       "cname": "nix",
       "options_name": "nix",
       "url": "/nix",
-      "status": "S1798142883X1798229283",
+      "status": "S1798229418X1798315818",
       "upstream": "s3://nix-releases/nix/",
       "size": "88.5G",
       "help": "https://help.mirror.nju.edu.cn/nix/?mirror=NJU"
@@ -18475,7 +18483,7 @@
       "cname": "nix-channels",
       "options_name": "nix-channels",
       "url": "/nix-channels",
-      "status": "Y1798189912O1798103508",
+      "status": "S1798242329X1798328729",
       "upstream": "https://nixos.org/channels",
       "size": "9.95T",
       "help": "https://help.mirror.nju.edu.cn/nix-channels/?mirror=NJU"
@@ -18484,15 +18492,15 @@
       "cname": "nix4loong",
       "options_name": "nix4loong",
       "url": "/nix4loong",
-      "status": "S1798225741X1798312141",
+      "status": "S1798307974X1798394374",
       "upstream": "https://nix4loong.cn/",
-      "size": "1.88T"
+      "size": "1.91T"
     },
     {
       "cname": "nixos-images",
       "options_name": "nixos-images",
       "url": "/nixos-images",
-      "status": "S1798143178X1798229578",
+      "status": "S1798229848X1798316248",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/nixos-images/",
       "size": "172G",
       "help": "https://help.mirror.nju.edu.cn/nixos-images/?mirror=NJU"
@@ -18501,7 +18509,7 @@
       "cname": "nixpkgs.git",
       "options_name": "nixpkgs.git",
       "url": "/git/nixpkgs.git",
-      "status": "S1798171073X1798257473",
+      "status": "S1798260713X1798347113",
       "upstream": "https://github.com/NixOS/nixpkgs.git",
       "size": "6.9G",
       "help": "https://help.mirror.nju.edu.cn/nixpkgs.git/?mirror=NJU"
@@ -18510,19 +18518,19 @@
       "cname": "NJU-Class-Shedule-Flutter",
       "options_name": "NJU-Class-Shedule-Flutter",
       "url": "/github-release/WheretoSleepinNJU/NJU-Class-Shedule-Flutter/LatestRelease",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "nju-cli",
       "options_name": "nju-cli",
       "url": "/github-release/nju-cli/nju-cli",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "nju-cli-claude-marketplace.git",
       "options_name": "nju-cli-claude-marketplace.git",
       "url": "/git/nju-cli-claude-marketplace.git",
-      "status": "S1798188593X1798274993",
+      "status": "S1798275004X1798361404",
       "upstream": "https://tangled.org/superkenvery.tngl.sh/claude-marketplace",
       "size": "62K"
     },
@@ -18530,7 +18538,7 @@
       "cname": "nju-cli-codex-marketplace.git",
       "options_name": "nju-cli-codex-marketplace.git",
       "url": "/git/nju-cli-codex-marketplace.git",
-      "status": "S1798188589X1798274989",
+      "status": "S1798274998X1798361398",
       "upstream": "https://tangled.org/superkenvery.tngl.sh/codex-marketplace",
       "size": "74K"
     },
@@ -18538,7 +18546,7 @@
       "cname": "nju-cli-opencode.git",
       "options_name": "nju-cli-opencode.git",
       "url": "/git/nju-cli-opencode.git",
-      "status": "S1798188585X1798274985",
+      "status": "S1798274997X1798361397",
       "upstream": "https://tangled.org/superkenvery.tngl.sh/opencode-nju-cli",
       "size": "66K"
     },
@@ -18546,7 +18554,7 @@
       "cname": "nju-cli.git",
       "options_name": "nju-cli.git",
       "url": "/nju-cli.git",
-      "status": "S1798191874X1798278274",
+      "status": "S1798278279X1798364679",
       "upstream": "https://tangled.org/superkenvery.tngl.sh/nju-cli",
       "size": "53M"
     },
@@ -18554,19 +18562,19 @@
       "cname": "NJUThesis",
       "options_name": "NJUThesis",
       "url": "/github-release/nju-lug/NJUThesis/LatestRelease",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "NJUVisual",
       "options_name": "NJUVisual",
       "url": "/github-release/nju-lug/NJUVisual/LatestRelease",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "nodejs-release",
       "options_name": "nodejs-release",
       "url": "/nodejs-release",
-      "status": "S1798215213X1798301613",
+      "status": "S1798302533X1798388933",
       "upstream": "https://nodejs.org/dist/",
       "size": "673G",
       "help": "https://help.mirror.nju.edu.cn/nodejs-release/?mirror=NJU"
@@ -18575,7 +18583,7 @@
       "cname": "notepad4-zufuliu",
       "options_name": "notepad4-zufuliu",
       "url": "/github-release/zufuliu/notepad4",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "npm",
@@ -18588,7 +18596,7 @@
       "cname": "nspawn",
       "options_name": "nspawn",
       "url": "/nspawn",
-      "status": "S1798140603X1798227003",
+      "status": "S1798227518X1798313918",
       "upstream": "rsync://rsync.opensuse.org/buildservice-repos/system:/systemd:/nspawn/",
       "size": "459M"
     },
@@ -18603,13 +18611,13 @@
       "cname": "obs-studio",
       "options_name": "obs-studio",
       "url": "/github-release/obsproject/obs-studio",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "Office-Tool",
       "options_name": "Office-Tool",
       "url": "/github-release/YerongAI/Office-Tool",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "ohmyzsh.git",
@@ -18624,7 +18632,7 @@
       "cname": "ondemand",
       "options_name": "ondemand",
       "url": "/ondemand",
-      "status": "S1798155309X1798241709",
+      "status": "S1798241766X1798328166",
       "upstream": "rsync://yum.osc.edu/ood/",
       "size": "352G"
     },
@@ -18632,9 +18640,9 @@
       "cname": "opam-repository.git",
       "options_name": "opam-repository.git",
       "url": "/git/opam-repository.git",
-      "status": "S1798140602X1798227002",
+      "status": "S1798227058X1798313458",
       "upstream": "https://github.com/ocaml/opam-repository.git",
-      "size": "218M"
+      "size": "216M"
     },
     {
       "cname": "open-mpi.git",
@@ -18648,7 +18656,7 @@
       "cname": "OpenBSD",
       "options_name": "OpenBSD",
       "url": "/OpenBSD",
-      "status": "F1798207727O1798119965X1798294127",
+      "status": "S1798240170X1798326570",
       "upstream": "rsync://ftp.spline.de/OpenBSD/",
       "size": "2.24T",
       "help": "https://help.mirror.nju.edu.cn/OpenBSD/?mirror=NJU"
@@ -18657,7 +18665,7 @@
       "cname": "OpenBSD-snapshots",
       "options_name": "OpenBSD-snapshots",
       "url": "/OpenBSD/snapshots",
-      "status": "S1798195772X1798282172",
+      "status": "S1798294688X1798381088",
       "upstream": "rsync://ftp.spline.de/OpenBSD/snapshots/",
       "size": "492G"
     },
@@ -18665,7 +18673,7 @@
       "cname": "opencloudos",
       "options_name": "opencloudos",
       "url": "/opencloudos",
-      "status": "S1798144993X1798231393",
+      "status": "S1798231443X1798317843",
       "upstream": "rsync://106.55.200.193/opencloudos/",
       "size": "3.77T"
     },
@@ -18673,7 +18681,7 @@
       "cname": "openeuler",
       "options_name": "openeuler",
       "url": "/openeuler",
-      "status": "Y1798215702O1798129301",
+      "status": "S1798242713X1798329113",
       "upstream": "rsync://repo.openeuler.openatom.cn/openeuler/",
       "size": "14.3T"
     },
@@ -18681,7 +18689,7 @@
       "cname": "openeuler-archive",
       "options_name": "openeuler-archive",
       "url": "/openeuler-archive",
-      "status": "S1798139993X1798226393",
+      "status": "S1798226406X1798312806",
       "upstream": "rsync://archives.openeuler.openatom.cn/openeuler/",
       "size": "859G"
     },
@@ -18705,7 +18713,7 @@
       "cname": "openkylin-cdimage",
       "options_name": "openkylin-cdimage",
       "url": "/openkylin-cdimage",
-      "status": "S1798142324X1798228724",
+      "status": "S1798228729X1798315129",
       "upstream": "rsync://openkylin@ftp.factory.openkylin.top/releases/",
       "size": "327G"
     },
@@ -18722,7 +18730,7 @@
       "cname": "openresty",
       "options_name": "openresty",
       "url": "/openresty",
-      "status": "S1798142900X1798229300",
+      "status": "S1798229396X1798315796",
       "upstream": "http://openresty.org/package/",
       "size": "147G"
     },
@@ -18730,7 +18738,7 @@
       "cname": "opensuse",
       "options_name": "opensuse",
       "url": "/opensuse",
-      "status": "S1798158040X1798244440",
+      "status": "S1798249623X1798336023",
       "upstream": "rsync://ftp.gwdg.de/pub/opensuse/",
       "size": "1.96T",
       "help": "https://help.mirror.nju.edu.cn/opensuse/?mirror=NJU"
@@ -18747,15 +18755,15 @@
       "cname": "opensuse-ports",
       "options_name": "opensuse-ports",
       "url": "/opensuse/ports",
-      "status": "Y1798160087O1798073685",
+      "status": "S1798227488X1798313888",
       "upstream": "rsync://ftp.gwdg.de/pub/opensuse/",
-      "size": "2.57T"
+      "size": "2.58T"
     },
     {
       "cname": "opensuse-tumbleweed",
       "options_name": "opensuse-tumbleweed",
       "url": "/opensuse",
-      "status": "S1798164752X1798251152",
+      "status": "S1798253791X1798340191",
       "upstream": "rsync://ftp.gwdg.de/pub/opensuse/",
       "size": "1.42T"
     },
@@ -18763,7 +18771,7 @@
       "cname": "opensuse-update",
       "options_name": "opensuse-update",
       "url": "/opensuse/update",
-      "status": "S1798146386X1798232786",
+      "status": "S1798233242X1798319642",
       "upstream": "rsync://ftp.gwdg.de/pub/opensuse/update/",
       "size": "2.50T"
     },
@@ -18771,7 +18779,7 @@
       "cname": "openvz",
       "options_name": "openvz",
       "url": "/openvz",
-      "status": "S1798147812X1798234212",
+      "status": "S1798234221X1798320621",
       "upstream": "rsync://download.openvz.org/openvz-download/",
       "size": "423G"
     },
@@ -18779,7 +18787,7 @@
       "cname": "openwrt",
       "options_name": "openwrt",
       "url": "/openwrt",
-      "status": "S1798200736X1798287136",
+      "status": "S1798288266X1798374666",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/openwrt/",
       "size": "2.17T",
       "help": "https://help.mirror.nju.edu.cn/openwrt/?mirror=NJU"
@@ -18788,7 +18796,7 @@
       "cname": "opnsense",
       "options_name": "opnsense",
       "url": "/opnsense",
-      "status": "S1798143511X1798229911",
+      "status": "S1798229947X1798316347",
       "upstream": "rsync://rsync.opnsense.org/opnsense-dist/",
       "size": "264G"
     },
@@ -18796,13 +18804,13 @@
       "cname": "orchestrator",
       "options_name": "orchestrator",
       "url": "/github-release/openark/orchestrator",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "osgeo4w",
       "options_name": "osgeo4w",
       "url": "/osgeo4w",
-      "status": "S1798144289X1798230689",
+      "status": "S1798230867X1798317267",
       "upstream": "rsync://download.osgeo.org/download/osgeo4w/",
       "size": "709G"
     },
@@ -18810,7 +18818,7 @@
       "cname": "osmc",
       "options_name": "osmc",
       "url": "/osmc",
-      "status": "S1798218528X1798304928",
+      "status": "S1798305465X1798391865",
       "upstream": "rsync://rsync.samnazarko.co.uk/cdn/",
       "size": "178G"
     },
@@ -18818,7 +18826,7 @@
       "cname": "ovirt",
       "options_name": "ovirt",
       "url": "/ovirt",
-      "status": "S1798143436X1798229836",
+      "status": "S1798229857X1798316257",
       "upstream": "rsync://ftp.plusline.net/ovirt/",
       "size": "1.16T"
     },
@@ -18826,7 +18834,7 @@
       "cname": "packman",
       "options_name": "packman",
       "url": "/packman",
-      "status": "S1798165854X1798252254",
+      "status": "S1798252468X1798338868",
       "upstream": "rsync://mirror.karneval.cz/packman/",
       "size": "175G",
       "help": "https://help.mirror.nju.edu.cn/packman/?mirror=NJU"
@@ -18835,7 +18843,7 @@
       "cname": "pandoc",
       "options_name": "pandoc",
       "url": "/github-release/jgm/pandoc",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "parabola",
@@ -18849,15 +18857,15 @@
       "cname": "parrot",
       "options_name": "parrot",
       "url": "/parrot",
-      "status": "S1798148684X1798235084",
+      "status": "S1798237188X1798323588",
       "upstream": "rsync://rsync.parrot.sh/parrot/",
-      "size": "856G"
+      "size": "853G"
     },
     {
       "cname": "percona",
       "options_name": "percona",
       "url": "/percona",
-      "status": "S1798144743X1798231143",
+      "status": "S1798231767X1798318167",
       "upstream": "rsync://rsync.percona.com/rsync/",
       "size": "16.2T"
     },
@@ -18865,7 +18873,7 @@
       "cname": "php",
       "options_name": "php",
       "url": "/php",
-      "status": "S1798178669X1798265069",
+      "status": "S1798265187X1798351587",
       "upstream": "https://www.php.net/distributions/",
       "size": "20.0G"
     },
@@ -18881,7 +18889,7 @@
       "cname": "pkgsrc",
       "options_name": "pkgsrc",
       "url": "/pkgsrc",
-      "status": "Y1798200327O1798113924",
+      "status": "S1798242023X1798328423",
       "upstream": "rsync://ftp.fr.NetBSD.org/pkgsrc/",
       "size": "1.86T",
       "help": "https://help.mirror.nju.edu.cn/pkgsrc/?mirror=NJU"
@@ -18890,7 +18898,7 @@
       "cname": "pkgsrc-smartos",
       "options_name": "pkgsrc-smartos",
       "url": "/pkgsrc-smartos",
-      "status": "S1798170814X1798257214",
+      "status": "S1798257333X1798343733",
       "upstream": "rsync://pkgsrc.smartos.org/pkgsrc/packages/",
       "size": "901G"
     },
@@ -18898,7 +18906,7 @@
       "cname": "pkgsrc.git",
       "options_name": "pkgsrc.git",
       "url": "/git/pkgsrc.git",
-      "status": "S1798151966X1798238366",
+      "status": "S1798238975X1798325375",
       "upstream": "https://github.com/NetBSD/pkgsrc.git",
       "size": "1.9G",
       "help": "https://help.mirror.nju.edu.cn/pkgsrc.git/?mirror=NJU"
@@ -18907,7 +18915,7 @@
       "cname": "postgresql",
       "options_name": "postgresql",
       "url": "/postgresql",
-      "status": "S1798190347X1798276747",
+      "status": "S1798281414X1798367814",
       "upstream": "https://apt.postgresql.org/pub/",
       "size": "1.14T"
     },
@@ -18915,26 +18923,26 @@
       "cname": "postmarketOS",
       "options_name": "postmarketos",
       "url": "/postmarketos",
-      "status": "S1798156195X1798242595",
+      "status": "S1798242773X1798329173",
       "upstream": "rsync://mirror.postmarketos.org/postmarketos/",
-      "size": "73.3G",
+      "size": "73.4G",
       "help": "https://help.mirror.nju.edu.cn/postmarketos/?mirror=NJU"
     },
     {
       "cname": "postmarketOS-images",
       "options_name": "postmarketos-images",
       "url": "/postmarketos-images",
-      "status": "Y1798201642O1798115240",
+      "status": "Y1798249134O1798115240",
       "upstream": "rsync://mirror.postmarketos.org/images/",
-      "size": "1.30T"
+      "size": "1.18T"
     },
     {
       "cname": "powerdns",
       "options_name": "powerdns",
       "url": "/powerdns",
-      "status": "S1798140659X1798227059",
+      "status": "S1798227298X1798313698",
       "upstream": "rsync://mirrors.xtom.de/powerdns/",
-      "size": "253G"
+      "size": "254G"
     },
     {
       "cname": "powerlevel10k.git",
@@ -18948,25 +18956,25 @@
       "cname": "PowerShell",
       "options_name": "PowerShell",
       "url": "/github-release/PowerShell/PowerShell",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "PowerToys",
       "options_name": "PowerToys",
       "url": "/github-release/microsoft/PowerToys",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "prometheus",
       "options_name": "prometheus",
       "url": "/github-release/prometheus",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "proxmox",
       "options_name": "proxmox",
       "url": "/proxmox",
-      "status": "S1798215136X1798301536",
+      "status": "F1798301761O1798215136X1798388161",
       "upstream": "http://download.proxmox.com/",
       "size": "405G",
       "help": "https://help.mirror.nju.edu.cn/proxmox/?mirror=NJU"
@@ -18975,7 +18983,7 @@
       "cname": "proxmox-iso",
       "options_name": "proxmox-iso",
       "url": "/proxmox/iso",
-      "status": "S1798145870X1798232270",
+      "status": "S1798232573X1798318973",
       "upstream": "http://download.proxmox.com/",
       "size": "unknown"
     },
@@ -18983,7 +18991,7 @@
       "cname": "puppy",
       "options_name": "puppy",
       "url": "/puppy",
-      "status": "S1798141060X1798227460",
+      "status": "S1798227503X1798313903",
       "upstream": "rsync://rsync.ibiblio.org/puppylinux/",
       "size": "142G"
     },
@@ -18991,7 +18999,7 @@
       "cname": "putty",
       "options_name": "putty",
       "url": "/putty",
-      "status": "F1798224425O1798137338X1798310825",
+      "status": "S1798239559X1798325959",
       "upstream": "rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/",
       "size": "80.5M"
     },
@@ -18999,7 +19007,7 @@
       "cname": "pybombs",
       "options_name": "pybombs",
       "url": "/pybombs",
-      "status": "S1798205589X1798248789",
+      "status": "S1798297441X1798340641",
       "upstream": "https://github.com/scateu/pybombs-mirror/",
       "size": "4.05G",
       "help": "https://help.mirror.nju.edu.cn/pybombs/?mirror=NJU"
@@ -19008,16 +19016,16 @@
       "cname": "pypi",
       "options_name": "pypi",
       "url": "/pypi",
-      "status": "Y1798225772O1798225470",
+      "status": "Y1798307550O1798307249",
       "upstream": "https://pypi.org",
-      "size": "50.1T",
+      "size": "50.2T",
       "help": "https://help.mirror.nju.edu.cn/pypi/?mirror=NJU"
     },
     {
       "cname": "python",
       "options_name": "python",
       "url": "/python",
-      "status": "S1798201847X1798288247",
+      "status": "S1798288350X1798374750",
       "upstream": "https://www.python.org/ftp/python/",
       "size": "194G"
     },
@@ -19025,7 +19033,7 @@
       "cname": "python-build-standalone",
       "options_name": "python-build-standalone",
       "url": "/github-release/astral-sh/python-build-standalone",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "pythonxy",
@@ -19039,7 +19047,7 @@
       "cname": "pytorch",
       "options_name": "pytorch",
       "url": "/pytorch",
-      "status": "S1798185598X1798271998",
+      "status": "Y1798272000O1798185598",
       "upstream": "https://download.pytorch.org",
       "size": "5.12T"
     },
@@ -19047,7 +19055,7 @@
       "cname": "q-e",
       "options_name": "q-e",
       "url": "/github-release/QEF/q-e",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "q-e.git",
@@ -19070,7 +19078,7 @@
       "cname": "qgis",
       "options_name": "qgis",
       "url": "/qgis",
-      "status": "F1798221534O1798134453X1798307934",
+      "status": "S1798239461X1798325861",
       "upstream": "rsync://download.osgeo.org/download/qgis/",
       "size": "481G"
     },
@@ -19078,7 +19086,7 @@
       "cname": "qgis-deb",
       "options_name": "qgis-deb",
       "url": "/qgis",
-      "status": "S1798148108X1798234508",
+      "status": "S1798235535X1798321935",
       "upstream": "https://qgis.org/",
       "size": "698G"
     },
@@ -19086,7 +19094,7 @@
       "cname": "qgis.git",
       "options_name": "qgis.git",
       "url": "/git/qgis.git",
-      "status": "S1798143499X1798229899",
+      "status": "S1798230031X1798316431",
       "upstream": "https://github.com/qgis/QGIS.git",
       "size": "5.8G"
     },
@@ -19094,7 +19102,7 @@
       "cname": "qt",
       "options_name": "qt",
       "url": "/qt",
-      "status": "S1798155024X1798241424",
+      "status": "S1798241656X1798328056",
       "upstream": "rsync://ftp.acc.umu.se/mirror/qt.io/qtproject/",
       "size": "2.48T",
       "help": "https://help.mirror.nju.edu.cn/qt/?mirror=NJU"
@@ -19103,15 +19111,15 @@
       "cname": "qt-snapshots",
       "options_name": "qt-snapshots",
       "url": "/qt/snapshots",
-      "status": "S1798186189X1798272589",
+      "status": "S1798276477X1798362877",
       "upstream": "rsync://ftp.acc.umu.se/mirror/qt.io/qtproject/snapshots/",
-      "size": "649G"
+      "size": "656G"
     },
     {
       "cname": "quantum-mobile",
       "options_name": "quantum-mobile",
       "url": "/quantum-mobile",
-      "status": "S1798199197X1798285597",
+      "status": "S1798285606X1798372006",
       "upstream": "s3://matcloud:public-marvel-vms/",
       "size": "165G"
     },
@@ -19126,7 +19134,7 @@
       "cname": "qubesos",
       "options_name": "qubes",
       "url": "/qubes",
-      "status": "S1798159934X1798246334",
+      "status": "S1798246387X1798332787",
       "upstream": "rsync://rsync.qubes-os.org/qubes-mirror/",
       "size": "1.75T",
       "help": "https://help.mirror.nju.edu.cn/qubesos/?mirror=NJU"
@@ -19135,7 +19143,7 @@
       "cname": "qwen",
       "options_name": "qwen",
       "url": "/qwen",
-      "status": "S1798197741X1798284141",
+      "status": "S1798284150X1798370550",
       "upstream": "https://huggingface.co/",
       "size": "161.94G"
     },
@@ -19151,24 +19159,24 @@
       "cname": "radxa-deb",
       "options_name": "radxa-deb",
       "url": "/radxa-deb",
-      "status": "S1798142021X1798228421",
+      "status": "S1798228562X1798314962",
       "upstream": "rsync://rsync.radxa.com/radxa/radxa-deb/",
-      "size": "51.1G"
+      "size": "51.3G"
     },
     {
       "cname": "raspberry-pi-os-images",
       "options_name": "raspberry-pi-os-images",
       "url": "/raspberry-pi-os-images",
-      "status": "S1798157044X1798243444",
+      "status": "S1798245603X1798332003",
       "upstream": "https://downloads.raspberrypi.org/",
-      "size": "654G",
+      "size": "653G",
       "help": "https://help.mirror.nju.edu.cn/raspberry-pi-os-images/?mirror=NJU"
     },
     {
       "cname": "raspberrypi",
       "options_name": "raspberrypi",
       "url": "/raspberrypi",
-      "status": "S1798152414X1798238814",
+      "status": "S1798238875X1798325275",
       "upstream": "rsync://apt-repo.raspberrypi.org/archive/debian/",
       "size": "904G",
       "help": "https://help.mirror.nju.edu.cn/raspberrypi/?mirror=NJU"
@@ -19177,16 +19185,16 @@
       "cname": "raspbian",
       "options_name": "raspbian",
       "url": "/raspbian",
-      "status": "S1798186000X1798272400",
+      "status": "S1798274253X1798360653",
       "upstream": "rsync://archive.raspbian.org/archive/",
-      "size": "726G",
+      "size": "727G",
       "help": "https://help.mirror.nju.edu.cn/raspbian/?mirror=NJU"
     },
     {
       "cname": "raven",
       "options_name": "raven",
       "url": "/raven",
-      "status": "S1798147739X1798234139",
+      "status": "S1798234190X1798320590",
       "upstream": "https://pkgs.sysadmins.ws/",
       "size": "99.5G"
     },
@@ -19194,7 +19202,7 @@
       "cname": "rclone",
       "options_name": "rclone",
       "url": "/rclone",
-      "status": "Y1798225937O1798139536",
+      "status": "S1798226799X1798313199",
       "upstream": "https://downloads.rclone.org/",
       "size": "71.1G"
     },
@@ -19202,7 +19210,7 @@
       "cname": "redleafos",
       "options_name": "redleafos",
       "url": "/redleafos",
-      "status": "S1798163786X1798250186",
+      "status": "S1798251258X1798337658",
       "upstream": "https://fast-mirror.isrc.ac.cn/redleafos/",
       "size": "131G"
     },
@@ -19210,7 +19218,7 @@
       "cname": "remi",
       "options_name": "remi",
       "url": "/remi",
-      "status": "Y1798226097O1798139694",
+      "status": "S1798227967X1798314367",
       "upstream": "rsync://remi.mirror.karneval.cz/remi/",
       "size": "410G"
     },
@@ -19218,7 +19226,7 @@
       "cname": "revyos",
       "options_name": "revyos",
       "url": "/revyos",
-      "status": "S1798219237X1798305637",
+      "status": "Y1798305639O1798219237",
       "upstream": "https://fast-mirror.isrc.ac.cn/revyos/",
       "size": "1001G"
     },
@@ -19234,13 +19242,13 @@
       "cname": "rime-frost",
       "options_name": "rime-frost",
       "url": "/github-release/gaboolic/rime-frost",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rime-frost.git",
       "options_name": "rime-frost.git",
       "url": "/git/rime-frost.git",
-      "status": "S1798158184X1798244584",
+      "status": "S1798244605X1798331005",
       "upstream": "https://github.com/gaboolic/rime-frost.git",
       "size": "359M"
     },
@@ -19248,7 +19256,7 @@
       "cname": "rime-ice",
       "options_name": "rime-ice",
       "url": "/github-release/iDvel/rime-ice/nightly build",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rime-ice.git",
@@ -19262,19 +19270,19 @@
       "cname": "rime-squirrel",
       "options_name": "rime-squirrel",
       "url": "/github-release/rime/squirrel",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rime-weasel",
       "options_name": "rime-weasel",
       "url": "/github-release/rime/weasel",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "riscv-toolchains",
       "options_name": "riscv-toolchains",
       "url": "/riscv-toolchains",
-      "status": "S1798174784X1798261184",
+      "status": "Y1798261185O1798174784",
       "upstream": "https://fast-mirror.isrc.ac.cn/riscv-toolchains/",
       "size": "430G",
       "help": "https://help.mirror.nju.edu.cn/riscv-toolchains/?mirror=NJU"
@@ -19283,7 +19291,7 @@
       "cname": "rocky",
       "options_name": "rocky",
       "url": "/rocky",
-      "status": "S1798162291X1798248691",
+      "status": "S1798249147X1798335547",
       "upstream": "rsync://msync.rockylinux.org/rocky-linux/",
       "size": "7.03T",
       "help": "https://help.mirror.nju.edu.cn/rocky/?mirror=NJU"
@@ -19292,7 +19300,7 @@
       "cname": "rocky-sig",
       "options_name": "rocky-sig",
       "url": "/rocky-sig",
-      "status": "S1798159396X1798245796",
+      "status": "S1798245912X1798332312",
       "upstream": "rsync://msync.rockylinux.org/rocky-everything/pub/sig/",
       "size": "84.0G"
     },
@@ -19300,7 +19308,7 @@
       "cname": "rocky-vault",
       "options_name": "rocky-vault",
       "url": "/rocky-vault",
-      "status": "S1798162661X1798249061",
+      "status": "S1798254094X1798340494",
       "upstream": "rsync://msync.rockylinux.org/rocky-vault/",
       "size": "22.1T"
     },
@@ -19308,7 +19316,7 @@
       "cname": "rocm-pypi",
       "options_name": "rocm-pypi",
       "url": "/rocm-pypi",
-      "status": "S1798155346X1798241746",
+      "status": "S1798242219X1798328619",
       "upstream": "https://repo.amd.com/rocm/whl/",
       "size": "499G"
     },
@@ -19316,7 +19324,7 @@
       "cname": "ros",
       "options_name": "ros",
       "url": "/ros",
-      "status": "S1798218054X1798304454",
+      "status": "S1798305637X1798392037",
       "upstream": "rsync://mirror.umd.edu/packages.ros.org/ros/",
       "size": "128G",
       "help": "https://help.mirror.nju.edu.cn/ros/?mirror=NJU"
@@ -19333,7 +19341,7 @@
       "cname": "ros2",
       "options_name": "ros2",
       "url": "/ros2",
-      "status": "S1798170482X1798256882",
+      "status": "S1798257067X1798343467",
       "upstream": "http://packages.ros.org/ros2",
       "size": "143G",
       "help": "https://help.mirror.nju.edu.cn/ros2/?mirror=NJU"
@@ -19342,7 +19350,7 @@
       "cname": "ros2-rhel",
       "options_name": "ros2-rhel",
       "url": "/ros2-rhel",
-      "status": "S1798144817X1798231217",
+      "status": "S1798231232X1798317632",
       "upstream": "rsync://packages.ros.org/ros2-rhel-main/",
       "size": "42.4G"
     },
@@ -19365,31 +19373,31 @@
       "cname": "rpmfusion",
       "options_name": "rpmfusion",
       "url": "/rpmfusion",
-      "status": "S1798145416X1798231816",
+      "status": "S1798232678X1798319078",
       "upstream": "rsync://download1.rpmfusion.org/rpmfusion/",
-      "size": "175G",
+      "size": "171G",
       "help": "https://help.mirror.nju.edu.cn/rpmfusion/?mirror=NJU"
     },
     {
       "cname": "rubygems",
       "options_name": "rubygems",
       "url": "/rubygems",
-      "status": "S1798225280X1798228880",
+      "status": "S1798305452X1798309052",
       "upstream": "https://rubygems.org",
-      "size": "1.91T",
+      "size": "1.93T",
       "help": "https://help.mirror.nju.edu.cn/rubygems/?mirror=NJU"
     },
     {
       "cname": "rubyinstaller2",
       "options_name": "rubyinstaller2",
       "url": "/github-release/oneclick/rubyinstaller2",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rudder",
       "options_name": "rudder",
       "url": "/rudder",
-      "status": "S1798211731X1798298131",
+      "status": "S1798298214X1798384614",
       "upstream": "https://repository.rudder.io",
       "size": "12.3G",
       "help": "https://help.mirror.nju.edu.cn/rudder/?mirror=NJU"
@@ -19398,25 +19406,25 @@
       "cname": "rufus",
       "options_name": "rufus",
       "url": "/github-release/pbatard/rufus",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rust-analyzer",
       "options_name": "rust-analyzer",
       "url": "/github-release/rust-analyzer/rust-analyzer",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rustdesk",
       "options_name": "rustdesk",
       "url": "/github-release/rustdesk/rustdesk",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "rustup",
       "options_name": "rustup",
       "url": "/rustup",
-      "status": "S1798213398X1798299798",
+      "status": "S1798303856X1798390256",
       "upstream": "https://rustup.rs/",
       "size": "601.38G",
       "help": "https://help.mirror.nju.edu.cn/rustup/?mirror=NJU"
@@ -19425,7 +19433,7 @@
       "cname": "ruyisdk",
       "options_name": "ruyisdk",
       "url": "/ruyisdk",
-      "status": "S1798154026X1798240426",
+      "status": "S1798240445X1798326845",
       "upstream": "https://fast-mirror.isrc.ac.cn/ruyisdk/",
       "size": "84.9G"
     },
@@ -19433,9 +19441,9 @@
       "cname": "sagemath",
       "options_name": "sagemath",
       "url": "/sagemath",
-      "status": "S1798143630X1798230030",
+      "status": "S1798230649X1798317049",
       "upstream": "rsync://files.sagemath.org/sage/",
-      "size": "333G"
+      "size": "334G"
     },
     {
       "cname": "salix",
@@ -19449,7 +19457,7 @@
       "cname": "saltstack",
       "options_name": "saltstack",
       "url": "/saltstack",
-      "status": "S1798158155X1798244555",
+      "status": "S1798244563X1798330963",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/salt/",
       "size": "78.7G"
     },
@@ -19465,7 +19473,7 @@
       "cname": "scientificlinux",
       "options_name": "scientific",
       "url": "/scientific",
-      "status": "S1798145221X1798231621",
+      "status": "S1798232799X1798319199",
       "upstream": "rsync://rsync.scientificlinux.org/scientific/",
       "size": "9.15T",
       "help": "https://help.mirror.nju.edu.cn/scientific/?mirror=NJU"
@@ -19474,87 +19482,87 @@
       "cname": "scoop",
       "options_name": "scoop",
       "url": "/git/scoop",
-      "status": "S1798140277X1798226677",
+      "status": "S1798226802X1798313202",
       "upstream": "https://github.com",
-      "size": "346M"
+      "size": "347M"
     },
     {
       "cname": "scoop-extras.git",
       "options_name": "scoop-extras.git",
       "url": "/git/scoop/extras.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-games.git",
       "options_name": "scoop-games.git",
       "url": "/git/scoop/scoop-games.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-java.git",
       "options_name": "scoop-java.git",
       "url": "/git/scoop/java.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-main.git",
       "options_name": "scoop-main.git",
       "url": "/git/scoop/main.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-nerd-fonts.git",
       "options_name": "scoop-nerd-fonts.git",
       "url": "/git/scoop/scoop-nerd-fonts.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-nirsoft.git",
       "options_name": "scoop-nirsoft.git",
       "url": "/git/scoop/nirsoft.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-nonportable.git",
       "options_name": "scoop-nonportable.git",
       "url": "/git/scoop/nonportable.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-php.git",
       "options_name": "scoop-php.git",
       "url": "/git/scoop/php.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-sysinternals.git",
       "options_name": "scoop-sysinternals.git",
       "url": "/git/scoop/scoop-sysinternals.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop-versions.git",
       "options_name": "scoop-versions.git",
       "url": "/git/scoop/versions.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "scoop.git",
       "options_name": "scoop.git",
       "url": "/git/scoop/scoop.git",
-      "status": "S1798140277X1798226677"
+      "status": "S1798226802X1798313202"
     },
     {
       "cname": "screego",
       "options_name": "screego",
       "url": "/github-release/screego/server",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "seafile-download",
       "options_name": "seafile-download",
       "url": "/seafile-download",
-      "status": "S1798168827X1798255227",
+      "status": "S1798255236X1798341636",
       "upstream": "https://www.seafile.com/download/",
       "size": "411M"
     },
@@ -19562,19 +19570,19 @@
       "cname": "SecRandom",
       "options_name": "SecRandom",
       "url": "/github-release/SECTL/SecRandom",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "singularity",
       "options_name": "singularity",
       "url": "/github-release/sylabs/singularity",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "slackware",
       "options_name": "slackware",
       "url": "/slackware",
-      "status": "S1798141968X1798228368",
+      "status": "S1798228935X1798315335",
       "upstream": "rsync://ftp.slackware.com/slackware/",
       "size": "197G"
     },
@@ -19582,7 +19590,7 @@
       "cname": "slackwarearm",
       "options_name": "slackwarearm",
       "url": "/slackwarearm",
-      "status": "S1798173138X1798259538",
+      "status": "S1798259565X1798345965",
       "upstream": "rsync://ftp.arm.slackware.com/slackwarearm/",
       "size": "55.1G"
     },
@@ -19598,13 +19606,13 @@
       "cname": "smiley-sans",
       "options_name": "smiley-sans",
       "url": "/github-release/atelier-anchor/smiley-sans",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "solus",
       "options_name": "solus",
       "url": "/solus",
-      "status": "S1798159586X1798245986",
+      "status": "S1798246010X1798332410",
       "upstream": "rsync://mirrors.rit.edu/solus/",
       "size": "637G",
       "help": "https://help.mirror.nju.edu.cn/solus/?mirror=NJU"
@@ -19621,7 +19629,7 @@
       "cname": "sourceware",
       "options_name": "sourceware",
       "url": "/sourceware",
-      "status": "S1798143811X1798230211",
+      "status": "S1798230287X1798316687",
       "upstream": "rsync://sourceware.org/ftp/",
       "size": "475G"
     },
@@ -19645,7 +19653,7 @@
       "cname": "springdale",
       "options_name": "springdale",
       "url": "/springdale",
-      "status": "S1798178244X1798264644",
+      "status": "S1798264740X1798351140",
       "upstream": "rsync://springdale.princeton.edu/PUIAS.WORLD/",
       "size": "5.14T"
     },
@@ -19653,7 +19661,7 @@
       "cname": "spyder",
       "options_name": "spyder",
       "url": "/github-release/spyder-ide/spyder",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "stackage",
@@ -19668,13 +19676,13 @@
       "cname": "stellarium",
       "options_name": "stellarium",
       "url": "/github-release/Stellarium/stellarium",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "sury",
       "options_name": "sury",
       "url": "/sury",
-      "status": "S1798159507X1798245907",
+      "status": "S1798245925X1798332325",
       "upstream": "rsync://rsync.sury.org/repositories/",
       "size": "27.6G"
     },
@@ -19682,7 +19690,7 @@
       "cname": "Synergy-Binaries",
       "options_name": "Synergy-Binaries",
       "url": "/github-release/DEAKSoftware/Synergy-Binaries",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "tailscale",
@@ -19696,16 +19704,16 @@
       "cname": "termux",
       "options_name": "termux",
       "url": "/termux",
-      "status": "S1798143101X1798229501",
+      "status": "S1798230475X1798316875",
       "upstream": "https://packages-cf.termux.dev",
-      "size": "72.5G",
+      "size": "72.7G",
       "help": "https://help.mirror.nju.edu.cn/termux/?mirror=NJU"
     },
     {
       "cname": "tex-historic",
       "options_name": "tex-historic",
       "url": "/tex-historic",
-      "status": "S1798208190X1798294590",
+      "status": "S1798295442X1798381842",
       "upstream": "rsync://tug.org/historic/",
       "size": "406G"
     },
@@ -19713,13 +19721,13 @@
       "cname": "texstudio",
       "options_name": "texstudio",
       "url": "/github-release/texstudio-org/texstudio",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "tinycorelinux",
       "options_name": "tinycorelinux",
       "url": "/tinycorelinux",
-      "status": "S1798144721X1798231121",
+      "status": "S1798231339X1798317739",
       "upstream": "rsync://www.tinycorelinux.net/tc/",
       "size": "365G"
     },
@@ -19735,7 +19743,7 @@
       "cname": "tlpretest",
       "options_name": "tlpretest",
       "url": "/tlpretest",
-      "status": "S1798148547X1798234947",
+      "status": "S1798234953X1798321353",
       "upstream": "rsync://tug.org/tlpretest/",
       "size": "1.41K",
       "help": "https://help.mirror.nju.edu.cn/tlpretest/?mirror=NJU"
@@ -19760,7 +19768,7 @@
       "cname": "trisquel",
       "options_name": "trisquel",
       "url": "/trisquel",
-      "status": "Y1797887397O1797713903",
+      "status": "Y1798239284O1797713903",
       "upstream": "rsync://rsync.trisquel.info/trisquel.packages/",
       "size": "2.48T",
       "help": "https://help.mirror.nju.edu.cn/trisquel/?mirror=NJU"
@@ -19769,7 +19777,7 @@
       "cname": "trisquel-images",
       "options_name": "trisquel-images",
       "url": "/trisquel-images",
-      "status": "S1798140221X1798226621",
+      "status": "S1798226632X1798313032",
       "upstream": "rsync://rsync.trisquel.info/trisquel.iso/",
       "size": "38.9G"
     },
@@ -19777,7 +19785,7 @@
       "cname": "turnkeylinux",
       "options_name": "turnkeylinux",
       "url": "/turnkeylinux",
-      "status": "S1798186787X1798273187",
+      "status": "S1798273405X1798359805",
       "upstream": "rsync://ftp.fau.de/turnkeylinux/",
       "size": "722G"
     },
@@ -19785,7 +19793,7 @@
       "cname": "ubuntu",
       "options_name": "ubuntu",
       "url": "/ubuntu",
-      "status": "S1798202487X1798288887",
+      "status": "S1798291293X1798377693",
       "upstream": "rsync://rsync.archive.ubuntu.com/ubuntu/",
       "size": "6.31T",
       "help": "https://help.mirror.nju.edu.cn/ubuntu/?mirror=NJU"
@@ -19794,7 +19802,7 @@
       "cname": "ubuntu-cdimage",
       "options_name": "ubuntu-cdimage",
       "url": "/ubuntu-cdimage",
-      "status": "S1798145702X1798232102",
+      "status": "S1798238710X1798325110",
       "upstream": "rsync://cdimage.ubuntu.com/cdimage/",
       "size": "4.85T"
     },
@@ -19802,7 +19810,7 @@
       "cname": "ubuntu-cloud-images",
       "options_name": "ubuntu-cloud-images",
       "url": "/ubuntu-cloud-images",
-      "status": "S1798145788X1798232188",
+      "status": "S1798232377X1798318777",
       "upstream": "rsync://cloud-images.ubuntu.com/cloud-images/",
       "size": "2.88T",
       "help": "https://help.mirror.nju.edu.cn/ubuntu-cloud-images/?mirror=NJU"
@@ -19811,7 +19819,7 @@
       "cname": "ubuntu-old-releases",
       "options_name": "ubuntu-old-releases",
       "url": "/ubuntu-old-releases",
-      "status": "S1798220642X1798307042",
+      "status": "S1798307682X1798394082",
       "upstream": "rsync://old-releases.ubuntu.com/old-releases/",
       "size": "9.28T",
       "help": "https://help.mirror.nju.edu.cn/ubuntu-old-releases/?mirror=NJU"
@@ -19820,16 +19828,16 @@
       "cname": "ubuntu-ports",
       "options_name": "ubuntu-ports",
       "url": "/ubuntu-ports",
-      "status": "S1798173263X1798259663",
+      "status": "S1798262945X1798349345",
       "upstream": "rsync://rsync.ports.ubuntu.com/ubuntu-ports/",
-      "size": "6.96T",
+      "size": "6.97T",
       "help": "https://help.mirror.nju.edu.cn/ubuntu-ports/?mirror=NJU"
     },
     {
       "cname": "ubuntu-releases",
       "options_name": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798140025X1798226425",
+      "status": "S1798226876X1798313276",
       "upstream": "rsync://rsync.releases.ubuntu.com/releases/",
       "size": "100G"
     },
@@ -19853,19 +19861,19 @@
       "cname": "vanilla-os",
       "options_name": "vanilla-os",
       "url": "/github-release/Vanilla-OS/live-iso",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "Ventoy",
       "options_name": "Ventoy",
       "url": "/github-release/ventoy/Ventoy",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "videolan-ftp",
       "options_name": "videolan-ftp",
       "url": "/videolan-ftp",
-      "status": "S1798140447X1798226847",
+      "status": "S1798226873X1798313273",
       "upstream": "rsync://rsync.videolan.org/videolan-ftp/",
       "size": "123G"
     },
@@ -19881,7 +19889,7 @@
       "cname": "virtualbox",
       "options_name": "virtualbox",
       "url": "/virtualbox",
-      "status": "S1798152229X1798238629",
+      "status": "S1798239875X1798326275",
       "upstream": "http://download.virtualbox.org/virtualbox",
       "size": "404G",
       "help": "https://help.mirror.nju.edu.cn/virtualbox/?mirror=NJU"
@@ -19890,7 +19898,7 @@
       "cname": "voidlinux",
       "options_name": "voidlinux",
       "url": "/voidlinux",
-      "status": "Y1797734593O1797692372",
+      "status": "Y1798239279O1797692372",
       "upstream": "rsync://mirrors.summithq.com/voidlinux/",
       "size": "628G",
       "help": "https://help.mirror.nju.edu.cn/voidlinux/?mirror=NJU"
@@ -19899,27 +19907,27 @@
       "cname": "VSCodium",
       "options_name": "vscodium",
       "url": "/github-release/VSCodium/vscodium",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "vyos",
       "options_name": "vyos",
       "url": "/vyos",
-      "status": "S1798215173X1798301573",
+      "status": "S1798301620X1798388020",
       "upstream": "https://packages.vyos.net/",
-      "size": "5.77G"
+      "size": "5.82G"
     },
     {
       "cname": "win12-online",
       "options_name": "win12-online",
       "url": "/github-release/win12-online",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "wine-builds",
       "options_name": "wine-builds",
       "url": "/wine-builds",
-      "status": "S1798142337X1798228737",
+      "status": "S1798229293X1798315693",
       "upstream": "https://dl.winehq.org/wine-builds/",
       "size": "1.34T",
       "help": "https://help.mirror.nju.edu.cn/wine-builds/?mirror=NJU"
@@ -19936,7 +19944,7 @@
       "cname": "winget-source",
       "options_name": "winget-source",
       "url": "/winget-source",
-      "status": "S1798211813X1798298213",
+      "status": "S1798303623X1798390023",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/winget-source/",
       "size": "6.33G",
       "help": "https://help.mirror.nju.edu.cn/winget-source/?mirror=NJU"
@@ -19945,13 +19953,13 @@
       "cname": "winlibs_mingw",
       "options_name": "winlibs_mingw",
       "url": "/github-release/brechtsanders/winlibs_mingw",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "wireshark",
       "options_name": "wireshark",
       "url": "/wireshark",
-      "status": "S1798143077X1798229477",
+      "status": "S1798229754X1798316154",
       "upstream": "rsync://rsync.wireshark.org/wsdl/",
       "size": "232G"
     },
@@ -19959,15 +19967,15 @@
       "cname": "xanmod",
       "options_name": "xanmod",
       "url": "/xanmod",
-      "status": "S1798158490X1798244890",
+      "status": "S1798246210X1798332610",
       "upstream": "https://deb.xanmod.org",
-      "size": "20.3G"
+      "size": "20.9G"
     },
     {
       "cname": "xorg",
       "options_name": "xorg",
       "url": "/xorg",
-      "status": "S1798216354X1798302754",
+      "status": "S1798302839X1798389239",
       "upstream": "rsync://mirror.csclub.uwaterloo.ca/x.org/",
       "size": "12.1G"
     },
@@ -19975,7 +19983,7 @@
       "cname": "zabbix",
       "options_name": "zabbix",
       "url": "/zabbix",
-      "status": "S1798155742X1798242142",
+      "status": "S1798242178X1798328578",
       "upstream": "rsync://repo.zabbix.com/mirror/",
       "size": "772G"
     },
@@ -19983,7 +19991,7 @@
       "cname": "zabbix-app",
       "options_name": "zabbix-app",
       "url": "/zabbix-app",
-      "status": "S1798217292X1798303692",
+      "status": "S1798303777X1798390177",
       "upstream": "https://cdn.zabbix.com/zabbix/",
       "size": "427G"
     },
@@ -19991,7 +19999,7 @@
       "cname": "zerotier",
       "options_name": "zerotier",
       "url": "/zerotier",
-      "status": "S1798204441X1798290841",
+      "status": "S1798292080X1798378480",
       "upstream": "https://download.zerotier.com/",
       "size": "35.9G"
     },
@@ -19999,13 +20007,13 @@
       "cname": "Zettlr",
       "options_name": "Zettlr",
       "url": "/github-release/Zettlr/Zettlr",
-      "status": "S1798186340X1798272740"
+      "status": "S1798272972X1798359372"
     },
     {
       "cname": "zorinos",
       "options_name": "zorinos",
       "url": "/zorinos",
-      "status": "F1798221009O1798133929X1798307409",
+      "status": "S1798239559X1798325959",
       "upstream": "rsync://mirror.zorinos.com/isos/",
       "size": "307G"
     },
@@ -20013,7 +20021,7 @@
       "cname": "zsh",
       "options_name": "zsh",
       "url": "/zsh",
-      "status": "S1798148759X1798235159",
+      "status": "S1798235400X1798321800",
       "upstream": "ftp://ftp.zsh.org/zsh/",
       "size": "746M"
     },
