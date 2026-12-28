@@ -9,7 +9,7 @@
     "request": "https://github.com/sjtug/mirror-requests/issues",
     "email": "sjtug-mirror-maintainers@googlegroups.com",
     "group": "https://t.me/sjtug_mirrors_news",
-    "disk": "4.70TiB/12.73TiB",
+    "disk": "4.82TiB/12.73TiB",
     "note": "",
     "tag": "zhiyuan"
   },
@@ -159,6 +159,66 @@
       "distro": "Julia",
       "category": "app",
       "urls": [
+        {
+          "name": "1.13.6 (linux/aarch64, tar.gz)",
+          "url": "/julia-releases/bin/linux/aarch64/1.13/julia-1.13.6-linux-aarch64.tar.gz",
+          "size": 293671473
+        },
+        {
+          "name": "1.13.6 (linux/x64, tar.gz)",
+          "url": "/julia-releases/bin/linux/x64/1.13/julia-1.13.6-linux-x86_64.tar.gz",
+          "size": 302907214
+        },
+        {
+          "name": "1.13.6 (linux/x86, tar.gz)",
+          "url": "/julia-releases/bin/linux/x86/1.13/julia-1.13.6-linux-i686.tar.gz",
+          "size": 238079242
+        },
+        {
+          "name": "1.13.6 (win/x64, tar.gz)",
+          "url": "/julia-releases/bin/winnt/x64/1.13/julia-1.13.6-win64.tar.gz",
+          "size": 303934122
+        },
+        {
+          "name": "1.13.6 (win/x86, tar.gz)",
+          "url": "/julia-releases/bin/winnt/x86/1.13/julia-1.13.6-win32.tar.gz",
+          "size": 230747490
+        },
+        {
+          "name": "1.13.6 (win/x64, exe)",
+          "url": "/julia-releases/bin/winnt/x64/1.13/julia-1.13.6-win64.exe",
+          "size": 171326128
+        },
+        {
+          "name": "1.13.6 (win/x86, exe)",
+          "url": "/julia-releases/bin/winnt/x86/1.13/julia-1.13.6-win32.exe",
+          "size": 129134704
+        },
+        {
+          "name": "1.13.6 (mac/x64, tar.gz)",
+          "url": "/julia-releases/bin/mac/x64/1.13/julia-1.13.6-mac64.tar.gz",
+          "size": 276410788
+        },
+        {
+          "name": "1.13.6 (mac/aarch64, tar.gz)",
+          "url": "/julia-releases/bin/mac/aarch64/1.13/julia-1.13.6-macaarch64.tar.gz",
+          "size": 226068016
+        },
+        {
+          "name": "1.13.6 (mac/x64, dmg)",
+          "url": "/julia-releases/bin/mac/x64/1.13/julia-1.13.6-mac64.dmg",
+          "size": 267149488
+        },
+        {
+          "name": "1.13.6 (mac/aarch64, dmg)",
+          "url": "/julia-releases/bin/mac/aarch64/1.13/julia-1.13.6-macaarch64.dmg",
+          "size": 212280707
+        },
+        {
+          "name": "1.13.6 (freebsd/x64, tar.gz)",
+          "url": "/julia-releases/bin/freebsd/x64/1.13/julia-1.13.6-freebsd-x86_64.tar.gz",
+          "size": 269426969
+        },
         {
           "name": "1.13.5 (linux/aarch64, tar.gz)",
           "url": "/julia-releases/bin/linux/aarch64/1.13/julia-1.13.5-linux-aarch64.tar.gz",
@@ -5785,43 +5845,43 @@
       "cname": "almalinux",
       "desc": "",
       "url": "/almalinux",
-      "status": "S1797781325",
+      "status": "S1798490441",
       "help": "",
       "upstream": "rsync://rsync.repo.almalinux.org/almalinux/",
-      "size": "1.62TiB"
+      "size": "1.64TiB"
     },
     {
       "cname": "CPAN",
       "desc": "",
       "url": "/cpan",
-      "status": "S1797785170",
+      "status": "S1798498746",
       "help": "",
       "upstream": "cpan-rsync.perl.org::CPAN",
-      "size": "37.24GiB"
+      "size": "37.31GiB"
     },
     {
       "cname": "CRAN",
       "desc": "",
       "url": "/cran",
-      "status": "S1797787078",
+      "status": "S1798479969",
       "help": "",
       "upstream": "cran-rsync@cran.r-project.org:",
-      "size": "652.97GiB"
+      "size": "653.44GiB"
     },
     {
       "cname": "CTAN",
       "desc": "",
       "url": "/ctan",
-      "status": "S1797783956",
+      "status": "S1798499612",
       "help": "",
       "upstream": "rsync://rsync.dante.ctan.org/CTAN",
-      "size": "65.40GiB"
+      "size": "65.54GiB"
     },
     {
       "cname": "ctex",
       "desc": "",
       "url": "/ctex",
-      "status": "S1797787933",
+      "status": "S1798497779",
       "help": "",
       "upstream": "rsync://mirrors6.tuna.tsinghua.edu.cn/ctex/",
       "size": "15.46GiB"
@@ -5830,52 +5890,52 @@
       "cname": "cygwin",
       "desc": "",
       "url": "/cygwin",
-      "status": "S1797788043",
+      "status": "S1798497890",
       "help": "",
       "upstream": "cygwin.com::cygwin-ftp",
-      "size": "126.30GiB"
+      "size": "126.41GiB"
     },
     {
       "cname": "elpa",
       "desc": "",
       "url": "/emacs-elpa",
-      "status": "S1797785247",
+      "status": "S1798495682",
       "help": "",
       "upstream": "rsync://mirrors6.tuna.tsinghua.edu.cn/elpa/",
-      "size": "7.43GiB"
+      "size": "7.49GiB"
     },
     {
       "cname": "fedora-ostree",
       "desc": "",
       "url": "/fedora-ostree",
-      "status": "S1797778742",
+      "status": "S1798492017",
       "help": "",
       "upstream": "https://d2uk5hbyrobdzx.cloudfront.net",
-      "size": "229.11GiB"
+      "size": "228.82GiB"
     },
     {
       "cname": "gentoo",
       "desc": "",
       "url": "/gentoo",
-      "status": "S1797788021",
+      "status": "S1798497678",
       "help": "",
       "upstream": "rsync://rsync.gentoo.org/gentoo-portage/",
-      "size": "236.76MiB"
+      "size": "235.07MiB"
     },
     {
       "cname": "gnu",
       "desc": "",
       "url": "/gnu",
-      "status": "S1797768118",
+      "status": "S1798459343",
       "help": "",
       "upstream": "rsync://mirrors6.tuna.tsinghua.edu.cn/gnu/",
-      "size": "226.51GiB"
+      "size": "226.53GiB"
     },
     {
       "cname": "homebrew",
       "desc": "",
       "url": "/git/brew.git",
-      "status": "S1797785634",
+      "status": "S1798496965",
       "help": "",
       "upstream": "https://github.com/Homebrew/brew.git"
     },
@@ -5883,43 +5943,43 @@
       "cname": "julia-releases",
       "desc": "",
       "url": "/julia-releases",
-      "status": "S1797787427",
+      "status": "S1798496105",
       "help": "",
       "upstream": "s3://julialang2/",
-      "size": "460.60GiB"
+      "size": "466.39GiB"
     },
     {
       "cname": "kali",
       "desc": "",
       "url": "/kali",
-      "status": "S1797783607",
+      "status": "S1798496574",
       "help": "",
       "upstream": "rsync://archive-4.kali.org/kali/",
-      "size": "551.51GiB"
+      "size": "656.99GiB"
     },
     {
       "cname": "kali-images",
       "desc": "",
       "url": "/kali-images",
-      "status": "S1797767889",
+      "status": "S1798480754",
       "help": "",
       "upstream": "rsync://archive-4.kali.org/kali-images/",
-      "size": "114.76GiB"
+      "size": "114.56GiB"
     },
     {
       "cname": "linuxliteos",
       "desc": "",
       "url": "/linuxliteos",
-      "status": "S1797785686",
+      "status": "S1798498732",
       "help": "",
       "upstream": "rsync://repo.linuxliteos.com/repo",
-      "size": "108.53GiB"
+      "size": "108.79GiB"
     },
     {
       "cname": "msys2",
       "desc": "",
       "url": "/msys2",
-      "status": "S1797776852",
+      "status": "S1798491187",
       "help": "",
       "upstream": "rsync://repo.msys2.org/builds"
     },
@@ -5927,16 +5987,16 @@
       "cname": "mxlinux-isos",
       "desc": "",
       "url": "/mx-isos",
-      "status": "S1797780506",
+      "status": "S1798472062",
       "help": "",
       "upstream": "downstreamtestuser@rsync-mxlinux.org::MX-Linux/",
-      "size": "45.73GiB"
+      "size": "33.77GiB"
     },
     {
       "cname": "opam-repository.git",
       "desc": "",
       "url": "/git/opam-repository.git",
-      "status": "S1797784331",
+      "status": "F1798498342O1798483699",
       "help": "",
       "upstream": "https://github.com/ocaml/opam-repository.git"
     },
@@ -5944,7 +6004,7 @@
       "cname": "parrot",
       "desc": "",
       "url": "/parrot",
-      "status": "S1797780877",
+      "status": "S1798493877",
       "help": "",
       "upstream": "rsync://archive.parrotsec.org/parrot"
     },
@@ -5952,7 +6012,7 @@
       "cname": "putty",
       "desc": "",
       "url": "/putty",
-      "status": "S1797788197",
+      "status": "S1798498073",
       "help": "",
       "upstream": "rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/",
       "size": "76.75MiB"
@@ -5961,7 +6021,7 @@
       "cname": "qemu.git",
       "desc": "",
       "url": "/git/qemu.git",
-      "status": "S1797784277",
+      "status": "S1798498577",
       "help": "",
       "upstream": "https://git.qemu.org/git/qemu.git"
     },
@@ -5969,7 +6029,7 @@
       "cname": "raspberrypi",
       "desc": "",
       "url": "/raspberrypi",
-      "status": "S1797786321",
+      "status": "S1798499717",
       "help": "",
       "upstream": "rsync://apt-repo.raspberrypi.org/archive"
     },
@@ -5977,7 +6037,7 @@
       "cname": "raspbian",
       "desc": "",
       "url": "/raspbian",
-      "status": "S1797780437",
+      "status": "S1798493744",
       "help": "",
       "upstream": "rsync://mirrors6.tuna.tsinghua.edu.cn/raspbian/"
     },
@@ -5985,7 +6045,7 @@
       "cname": "vim",
       "desc": "",
       "url": "/vim",
-      "status": "S1797788203",
+      "status": "S1798498079",
       "help": "",
       "upstream": "rsync://ftp.ca.vim.org/vim",
       "size": "5.63GiB"

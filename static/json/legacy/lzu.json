@@ -6304,12 +6304,12 @@
         {
           "name": "devel (Windows，不稳定版)",
           "url": "/CRAN/bin/windows/base/R-devel-win.exe",
-          "size": 92135679
+          "size": 92142779
         },
         {
           "name": "4.6.2patched (Windows，不稳定版)",
           "url": "/CRAN/bin/windows/base/R-4.6.2patched-win.exe",
-          "size": 93820510
+          "size": 93822172
         },
         {
           "name": "4.6.2 (Windows)",
@@ -6396,94 +6396,94 @@
       "category": "app",
       "urls": [
         {
-          "name": "2026-12-21 (x86_64-unknown-linux-gnu, gz)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz",
-          "size": 15782390
+          "name": "2026-12-28 (x86_64-unknown-linux-gnu, gz)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-x86_64-unknown-linux-gnu.gz",
+          "size": 15817564
         },
         {
-          "name": "2026-12-21 (x86_64-unknown-linux-musl, gz)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-x86_64-unknown-linux-musl.gz",
-          "size": 16078310
+          "name": "2026-12-28 (x86_64-unknown-linux-musl, gz)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-x86_64-unknown-linux-musl.gz",
+          "size": 16079974
         },
         {
-          "name": "2026-12-21 (linux-arm64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-linux-arm64.vsix",
-          "size": 16699714
+          "name": "2026-12-28 (linux-arm64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-linux-arm64.vsix",
+          "size": 16755062
         },
         {
-          "name": "2026-12-21 (linux-armhf, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-linux-armhf.vsix",
-          "size": 17564009
+          "name": "2026-12-28 (linux-armhf, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-linux-armhf.vsix",
+          "size": 17398870
         },
         {
-          "name": "2026-12-21 (linux-x64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-linux-x64.vsix",
-          "size": 16987882
+          "name": "2026-12-28 (linux-x64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-linux-x64.vsix",
+          "size": 17020213
         },
         {
-          "name": "2026-12-21 (aarch64-unknown-linux-gnu, gz)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz",
-          "size": 15277638
+          "name": "2026-12-28 (aarch64-unknown-linux-gnu, gz)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-aarch64-unknown-linux-gnu.gz",
+          "size": 15336382
         },
         {
-          "name": "2026-12-21 (arm-unknown-linux-gnueabihf, gz)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-arm-unknown-linux-gnueabihf.gz",
-          "size": 16239782
+          "name": "2026-12-28 (arm-unknown-linux-gnueabihf, gz)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-arm-unknown-linux-gnueabihf.gz",
+          "size": 16086317
         },
         {
-          "name": "2026-12-21 (x86_64-pc-windows-msvc, zip)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-x86_64-pc-windows-msvc.zip",
-          "size": 18325094
+          "name": "2026-12-28 (x86_64-pc-windows-msvc, zip)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-x86_64-pc-windows-msvc.zip",
+          "size": 18169300
         },
         {
-          "name": "2026-12-21 (x86_64-apple-darwin, gz)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-x86_64-apple-darwin.gz",
-          "size": 15263093
+          "name": "2026-12-28 (x86_64-apple-darwin, gz)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-x86_64-apple-darwin.gz",
+          "size": 15098688
         },
         {
-          "name": "2026-12-21 (aarch64-pc-windows-msvc, zip)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-aarch64-pc-windows-msvc.zip",
-          "size": 16423287
+          "name": "2026-12-28 (aarch64-pc-windows-msvc, zip)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-aarch64-pc-windows-msvc.zip",
+          "size": 16473566
         },
         {
-          "name": "2026-12-21 (i686-pc-windows-msvc, zip)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-i686-pc-windows-msvc.zip",
-          "size": 16051160
+          "name": "2026-12-28 (i686-pc-windows-msvc, zip)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-i686-pc-windows-msvc.zip",
+          "size": 15966069
         },
         {
-          "name": "2026-12-21 (darwin-arm64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-darwin-arm64.vsix",
-          "size": 15947088
+          "name": "2026-12-28 (darwin-arm64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-darwin-arm64.vsix",
+          "size": 15895985
         },
         {
-          "name": "2026-12-21 (darwin-x64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-darwin-x64.vsix",
-          "size": 16395718
+          "name": "2026-12-28 (darwin-x64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-darwin-x64.vsix",
+          "size": 16223242
         },
         {
-          "name": "2026-12-21 (win32-arm64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-win32-arm64.vsix",
-          "size": 18018109
+          "name": "2026-12-28 (win32-arm64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-win32-arm64.vsix",
+          "size": 18057889
         },
         {
-          "name": "2026-12-21 (win32-x64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-win32-x64.vsix",
-          "size": 19768270
+          "name": "2026-12-28 (win32-x64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-win32-x64.vsix",
+          "size": 19601462
         },
         {
-          "name": "2026-12-21 (aarch64-apple-darwin, gz)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-aarch64-apple-darwin.gz",
-          "size": 14555362
+          "name": "2026-12-28 (aarch64-apple-darwin, gz)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-aarch64-apple-darwin.gz",
+          "size": 14504901
         },
         {
-          "name": "2026-12-21 (alpine-x64, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-alpine-x64.vsix",
-          "size": 17018902
+          "name": "2026-12-28 (alpine-x64, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-alpine-x64.vsix",
+          "size": 17020915
         },
         {
-          "name": "2026-12-21 (no-server, vsix)",
-          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-21/rust-analyzer-no-server.vsix",
-          "size": 838748
+          "name": "2026-12-28 (no-server, vsix)",
+          "url": "/github-release/rust-analyzer/rust-analyzer/2026-12-28/rust-analyzer-no-server.vsix",
+          "size": 838747
         }
       ]
     },
@@ -7659,14 +7659,14 @@
       "cname": "7zip",
       "url": "/github-release/ip7z/7zip",
       "desc": "ip7z/7zip 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "abacus",
       "url": "/scientific/abacus",
-      "status": "S1798080915X1798470195",
+      "status": "S1798470234X1798859514",
       "upstream": "https://github.com/deepmodeling/abacus-develop.git",
-      "size": "192M",
+      "size": "194M",
       "desc": "电子结构计算软件 ABACUS 的公开 Git 分支与标签",
       "help": "/scientific/abacus/"
     },
@@ -7674,7 +7674,7 @@
       "cname": "abacus-develop",
       "url": "/github-release/deepmodeling/abacus-develop",
       "desc": "deepmodeling/abacus-develop 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "abinit",
@@ -7688,7 +7688,7 @@
     {
       "cname": "accelerate",
       "url": "/ai-infra/accelerate",
-      "status": "S1798063427X1798447007",
+      "status": "S1798447054X1798830634",
       "upstream": "https://github.com/huggingface/accelerate",
       "size": "48M",
       "desc": "Accelerate · 分布式训练，上游稳定源码发行镜像",
@@ -7706,7 +7706,7 @@
     {
       "cname": "Adoptium",
       "url": "/adoptium",
-      "status": "S1798337917X1798424318",
+      "status": "S1798427521X1798513921",
       "upstream": "https://packages.adoptium.net/artifactory",
       "size": "291.05G",
       "desc": "社区维护的 OpenJDK 二进制包",
@@ -7724,9 +7724,9 @@
     {
       "cname": "aiter",
       "url": "/ai-infra/aiter",
-      "status": "S1798080306X1798461006",
+      "status": "S1798461125X1798841825",
       "upstream": "https://github.com/ROCm/aiter.git",
-      "size": "612M",
+      "size": "651M",
       "desc": "AITER · GEMM 与算子，官方 Git 源码、公开分支与标签",
       "help": "/ai-infra/aiter/"
     },
@@ -7734,12 +7734,12 @@
       "cname": "alertmanager",
       "url": "/github-release/prometheus/alertmanager",
       "desc": "prometheus/alertmanager 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "almalinux",
       "url": "/almalinux",
-      "status": "S1798335881X1798422281",
+      "status": "S1798422306X1798508707",
       "upstream": "rsync://rsync.repo.almalinux.org/almalinux/",
       "size": "2.31T",
       "desc": "AlmaLinux 安装镜像及 BaseOS、AppStream 等软件包",
@@ -7748,7 +7748,7 @@
     {
       "cname": "alpine",
       "url": "/alpine",
-      "status": "S1798364475X1798450876",
+      "status": "S1798456037X1798542437",
       "upstream": "rsync://rsync.alpinelinux.org/alpine/",
       "size": "6.81T",
       "desc": "Alpine Linux 的安装镜像和官方软件包仓库",
@@ -7767,30 +7767,30 @@
       "cname": "android",
       "url": "/github-release/bitwarden/android",
       "desc": "bitwarden/android 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "anthon",
       "url": "/anthon",
-      "status": "S1798323446X1798409846",
+      "status": "S1798498079X1798584479",
       "upstream": "rsync://repo.aosc.io/anthon/",
-      "size": "2.18T",
+      "size": "2.19T",
       "desc": "Anthon Linux（安同 Linux）的安装镜像和官方软件包仓库",
       "help": "/help/anthon/"
     },
     {
       "cname": "AOSP",
       "url": "/aosp",
-      "status": "S1798379127X1798465527",
+      "status": "S1798469890X1798556290",
       "upstream": "https://android.googlesource.com/mirror/manifest",
       "size": "unknown"
     },
     {
       "cname": "apache",
       "url": "/apache",
-      "status": "S1798361893X1798448293",
+      "status": "S1798451234X1798537634",
       "upstream": "rsync://rsync.apache.org/apache-dist/",
-      "size": "427.26G",
+      "size": "427.46G",
       "desc": "Apache 基金会赞助的各个项目",
       "help": "/help/apache/"
     },
@@ -7798,7 +7798,7 @@
       "cname": "APEX",
       "url": "/github-release/deepmodeling/APEX",
       "desc": "deepmodeling/APEX 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "apptainer",
@@ -7812,16 +7812,16 @@
     {
       "cname": "archlinux",
       "url": "/archlinux",
-      "status": "S1798379215X1798400815",
+      "status": "S1798487803X1798509403",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/archlinux/",
-      "size": "130.58G",
+      "size": "130.56G",
       "desc": "Arch Linux 的安装镜像和官方软件包仓库",
       "help": "/help/archlinux/"
     },
     {
       "cname": "archlinuxarm",
       "url": "/archlinuxarm",
-      "status": "S1798387515X1798473915",
+      "status": "S1798474129X1798560529",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinuxarm/",
       "size": "132.95G",
       "desc": "用于 ARM 平台的 Arch Linux 镜像和软件包仓库",
@@ -7830,18 +7830,18 @@
     {
       "cname": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "S1798336287X1798422687",
+      "status": "S1798422814X1798509214",
       "upstream": "rsync://sync.repo.archlinuxcn.org/repo/",
-      "size": "175.04G",
+      "size": "176.26G",
       "desc": "由 Arch Linux 中文社区驱动的非官方用户仓库，包含中文用户常用软件、工具、字体/美化包等",
       "help": "/help/archlinuxcn/"
     },
     {
       "cname": "archriscv",
       "url": "/archriscv",
-      "status": "S1798378528X1798464928",
+      "status": "S1798465397X1798551798",
       "upstream": "rsync://archriscv.felixc.at/archriscv/",
-      "size": "114.20G",
+      "size": "114.24G",
       "desc": "Arch Linux RISC-V 软件包和相关系统文件",
       "help": "/help/archriscv/"
     },
@@ -7849,7 +7849,7 @@
       "cname": "archzfs",
       "url": "/github-release/archzfs/archzfs",
       "desc": "archzfs/archzfs 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "arepo",
@@ -7864,12 +7864,12 @@
       "cname": "args",
       "url": "/github-release/deepmodeling/args",
       "desc": "deepmodeling/args 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "armbian",
       "url": "/armbian",
-      "status": "S1798394521X1798407121",
+      "status": "S1798495837X1798508437",
       "upstream": "rsync://rsync.armbian.com/apt/",
       "size": "147.44G",
       "desc": "Armbian 系统的软件包仓库",
@@ -7878,7 +7878,7 @@
     {
       "cname": "armbian-releases",
       "url": "/armbian-releases",
-      "status": "S1798382771X1798395371",
+      "status": "S1798496264X1798508864",
       "upstream": "rsync://rsync.armbian.com/dl/",
       "size": "918.28G",
       "help": "/help/armbian-releases/"
@@ -7905,7 +7905,7 @@
       "cname": "astroterm",
       "url": "/github-release/da-luce/astroterm",
       "desc": "da-luce/astroterm 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "athena-k",
@@ -7929,12 +7929,12 @@
       "cname": "authenticator-android",
       "url": "/github-release/bitwarden/authenticator-android",
       "desc": "bitwarden/authenticator-android 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "autoif",
       "url": "/ai-infra/qwenlm/autoif",
-      "status": "S1798097126X1798491806",
+      "status": "S1798491810X1798886490",
       "upstream": "https://github.com/QwenLM/AutoIF.git",
       "size": "1.6M",
       "desc": "AutoIF · Qwen，官方 Git 源码、公开分支与标签",
@@ -7961,7 +7961,7 @@
     {
       "cname": "awesome-deepseek-coder",
       "url": "/ai-infra/deepseek-ai/awesome-deepseek-coder",
-      "status": "S1798114570X1798491910",
+      "status": "S1798491915X1798869255",
       "upstream": "https://github.com/deepseek-ai/awesome-deepseek-coder.git",
       "size": "676K",
       "desc": "awesome-deepseek-coder · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8051,7 +8051,7 @@
     {
       "cname": "blackarch",
       "url": "/blackarch",
-      "status": "S1798390577X1798476977",
+      "status": "S1798477049X1798563449",
       "upstream": "rsync://www.blackarch.org/blackarch/",
       "size": "46.28G",
       "desc": "用于安全评估的基于 Arch Linux 的轻量级发行版",
@@ -8061,7 +8061,7 @@
       "cname": "blackbox_exporter",
       "url": "/github-release/prometheus/blackbox_exporter",
       "desc": "prometheus/blackbox_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "blenderworld",
@@ -8084,9 +8084,9 @@
     {
       "cname": "bmclapi",
       "url": "/bmclapi",
-      "status": "S1798336580X1798422980",
+      "status": "S1798423055X1798509456",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/bmclapi/",
-      "size": "132.19G",
+      "size": "132.30G",
       "desc": "Minecraft 相关依赖文件目录",
       "help": "/help/bmclapi/"
     },
@@ -8094,7 +8094,7 @@
       "cname": "Bob",
       "url": "/github-release/ripperhe/Bob",
       "desc": "ripperhe/Bob 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "branding-guide",
@@ -8108,7 +8108,7 @@
     {
       "cname": "buildroot",
       "url": "/buildroot",
-      "status": "S1798342680X1798429080",
+      "status": "S1798435373X1798521773",
       "upstream": "https://sources.buildroot.net/",
       "size": "unknown",
       "desc": "Buildroot 构建过程使用的上游源码归档",
@@ -8117,7 +8117,7 @@
     {
       "cname": "buildroot-pkgs",
       "url": "/buildroot-pkgs",
-      "status": "S1798364984X1798451384",
+      "status": "S1798451394X1798537794",
       "upstream": "localhost",
       "size": "unknown",
       "desc": "按目标架构分类的本站构建文件",
@@ -8126,7 +8126,7 @@
     {
       "cname": "burn",
       "url": "/ai-infra/burn",
-      "status": "S1798086658X1798477978",
+      "status": "S1798477995X1798869315",
       "upstream": "https://github.com/tracel-ai/burn",
       "size": "545M",
       "desc": "Burn · 核心框架，上游稳定源码发行镜像",
@@ -8135,7 +8135,7 @@
     {
       "cname": "c-blosc2",
       "url": "/hpc/c-blosc2",
-      "status": "F1798076182O1796275301X1798488802",
+      "status": "F1798488834O1796275301X1798901455",
       "upstream": "https://github.com/Blosc/c-blosc2",
       "size": "222M",
       "desc": "C-Blosc2 · 文件格式及数据 I/O，官方稳定源码标签发行",
@@ -8144,7 +8144,7 @@
     {
       "cname": "calculix",
       "url": "/scientific/calculix",
-      "status": "S1798043579X1798464479",
+      "status": "S1798464490X1798885390",
       "upstream": "https://www.calculix.de/download.html",
       "size": "unknown",
       "desc": "CalculiX · 流体与多物理场，官方源码及多平台发行附件",
@@ -8162,7 +8162,7 @@
     {
       "cname": "candle",
       "url": "/ai-infra/candle",
-      "status": "S1798062391X1798445611",
+      "status": "S1798445627X1798828848",
       "upstream": "https://github.com/huggingface/candle",
       "size": "56M",
       "desc": "Candle · 核心框架，上游稳定源码发行镜像",
@@ -8172,7 +8172,7 @@
       "cname": "cascadia-code",
       "url": "/github-release/cascadia-code",
       "desc": "cascadia-code 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "cdo",
@@ -8195,7 +8195,7 @@
     {
       "cname": "cgal",
       "url": "/hpc/cgal",
-      "status": "F1798017726O1796251510X1798401126",
+      "status": "F1798401153O1796251510X1798784553",
       "upstream": "https://github.com/CGAL/cgal",
       "size": "4.7G",
       "desc": "CGAL · 排列、网格及离散，官方稳定源码发行",
@@ -8204,7 +8204,7 @@
     {
       "cname": "chat-demo",
       "url": "/ai-infra/deepseek-ai/chat-demo",
-      "status": "S1798086852X1798468392",
+      "status": "S1798468396X1798849936",
       "upstream": "https://github.com/deepseek-ai/chat-demo.git",
       "size": "636K",
       "desc": "chat-demo · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8222,7 +8222,7 @@
     {
       "cname": "chatglm-math",
       "url": "/ai-infra/zai-org/chatglm-math",
-      "status": "S1798044781X1798415581",
+      "status": "S1798415588X1798786388",
       "upstream": "https://github.com/THUDM/ChatGLM-Math.git",
       "size": "1.6M",
       "desc": "ChatGLM-Math · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -8277,13 +8277,13 @@
       "cname": "ClassIsland",
       "url": "/github-release/ClassIsland/ClassIsland",
       "desc": "ClassIsland/ClassIsland 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "clients",
       "url": "/github-release/bitwarden/clients",
       "desc": "bitwarden/clients 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "cline",
@@ -8325,7 +8325,7 @@
       "cname": "cmder",
       "url": "/github-release/cmderdev/cmder",
       "desc": "cmderdev/cmder 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "code-aster",
@@ -8393,7 +8393,7 @@
     {
       "cname": "cogagent",
       "url": "/ai-infra/zai-org/cogagent",
-      "status": "S1798070765X1798443905",
+      "status": "S1798443911X1798817051",
       "upstream": "https://github.com/zai-org/CogAgent.git",
       "size": "5.3M",
       "desc": "CogAgent · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -8438,7 +8438,7 @@
     {
       "cname": "cogview4",
       "url": "/ai-infra/zai-org/cogview4",
-      "status": "S1798083987X1798458327",
+      "status": "S1798458335X1798832675",
       "upstream": "https://github.com/zai-org/CogView4.git",
       "size": "25M",
       "desc": "CogView4 · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -8466,7 +8466,7 @@
       "cname": "collectd_exporter",
       "url": "/github-release/prometheus/collectd_exporter",
       "desc": "prometheus/collectd_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "colossalai",
@@ -8516,7 +8516,7 @@
     {
       "cname": "consiseval",
       "url": "/ai-infra/qwenlm/consiseval",
-      "status": "S1798071540X1798451580",
+      "status": "S1798451585X1798831625",
       "upstream": "https://github.com/QwenLM/ConsisEval.git",
       "size": "440K",
       "desc": "ConsisEval · Qwen，官方 Git 源码、公开分支与标签",
@@ -8526,7 +8526,7 @@
       "cname": "consul_exporter",
       "url": "/github-release/prometheus/consul_exporter",
       "desc": "prometheus/consul_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "continue",
@@ -8549,41 +8549,41 @@
     {
       "cname": "CPAN",
       "url": "/CPAN",
-      "status": "S1798346339X1798432739",
+      "status": "S1798433625X1798520025",
       "upstream": "rsync://cpan-rsync.perl.org/CPAN/",
-      "size": "40.12G",
+      "size": "40.05G",
       "desc": "Perl 语言软件库",
       "help": "/help/CPAN/"
     },
     {
       "cname": "CRAN",
       "url": "/CRAN",
-      "status": "S1798380934X1798467334",
+      "status": "S1798484042X1798570442",
       "upstream": "rsync://mirrors.ustc.edu.cn/CRAN/",
-      "size": "701.73G",
+      "size": "701.77G",
       "desc": "R 语言的可执行文件、源代码和说明文件，也收录了各种用户撰写的软件包",
       "help": "/help/CRAN/"
     },
     {
       "cname": "crates.io-index",
       "url": "/crates.io-index",
-      "status": "S1798395032X1798398632",
+      "status": "S1798496659X1798500259",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
-      "size": "7.69G"
+      "size": "7.73G"
     },
     {
       "cname": "CTAN",
       "url": "/CTAN",
-      "status": "S1798389945X1798476345",
+      "status": "S1798476824X1798563224",
       "upstream": "rsync://rsync.dante.ctan.org/CTAN/",
-      "size": "70.37G",
+      "size": "70.38G",
       "desc": "TeX 的各种发行版、软件包和文档",
       "help": "/help/CTAN/"
     },
     {
       "cname": "cudnn-frontend",
       "url": "/ai-infra/cudnn-frontend",
-      "status": "F1798026506O1796265077X1798414286",
+      "status": "F1798414316O1796265077X1798802096",
       "upstream": "https://github.com/NVIDIA/cudnn-frontend",
       "size": "710M",
       "desc": "cuDNN Frontend · GEMM 与算子，上游稳定源码发行镜像",
@@ -8593,12 +8593,12 @@
       "cname": "CuteTranslation",
       "url": "/github-release/jiangzc/CuteTranslation",
       "desc": "jiangzc/CuteTranslation 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "cutlass",
       "url": "/ai-infra/cutlass",
-      "status": "S1798106520X1798467240",
+      "status": "S1798467251X1798827972",
       "upstream": "https://github.com/NVIDIA/cutlass",
       "size": "30M",
       "desc": "NVIDIA CUTLASS · GEMM 与算子，版本化 C++ 源码 + 正式 CuTe 安装附件",
@@ -8607,7 +8607,7 @@
     {
       "cname": "cygwin",
       "url": "/cygwin",
-      "status": "S1798334662X1798421062",
+      "status": "S1798421082X1798507482",
       "upstream": "rsync://cygwin.com/cygwin-ftp/",
       "size": "135.73G",
       "desc": "Cygwin 官方软件包仓库",
@@ -8626,13 +8626,13 @@
       "cname": "dargs",
       "url": "/github-release/deepmodeling/dargs",
       "desc": "deepmodeling/dargs 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "darktable",
       "url": "/github-release/darktable-org/darktable",
       "desc": "darktable-org/darktable 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "darshan",
@@ -8647,7 +8647,7 @@
       "cname": "dbeaver",
       "url": "/github-release/dbeaver/dbeaver",
       "desc": "dbeaver/dbeaver 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "deal-ii",
@@ -8661,16 +8661,16 @@
     {
       "cname": "deb-multimedia",
       "url": "/debian-multimedia",
-      "status": "S1798363909X1798450309",
+      "status": "S1798450468X1798536868",
       "upstream": "rsync://www.deb-multimedia.org/deb/",
-      "size": "20.72G",
+      "size": "20.96G",
       "desc": "Debian Linux 第三方多媒体软件源",
       "help": "/help/deb-multimedia/"
     },
     {
       "cname": "debian",
       "url": "/debian",
-      "status": "S1798387760X1798409360",
+      "status": "S1798483620X1798505220",
       "upstream": "rsync://syncproxy.eu.debian.org/debian/",
       "size": "2.2T",
       "desc": "Debian Linux 的官方软件包仓库",
@@ -8679,7 +8679,7 @@
     {
       "cname": "debian-cd",
       "url": "/debian-cd",
-      "status": "S1798352849X1798439249",
+      "status": "S1798439264X1798525664",
       "upstream": "rsync://cdimage.debian.org/debian-cd/",
       "size": "256.39G",
       "desc": "Debian Linux 的安装镜像",
@@ -8688,7 +8688,7 @@
     {
       "cname": "debian-nonfree",
       "url": "/debian-nonfree",
-      "status": "S1798333232X1798419632",
+      "status": "S1798419658X1798506058",
       "upstream": "rsync://cdimage.debian.org/cdimage/unofficial/non-free/",
       "size": "unknown",
       "desc": "Debian Linux 的非自由软件包仓库",
@@ -8697,18 +8697,18 @@
     {
       "cname": "debian-ports",
       "url": "/debian-ports",
-      "status": "Y1798368087O1798281685",
+      "status": "S1798470883X1798557283",
       "upstream": "rsync://ftp.de.debian.org/debian-ports/",
-      "size": "1.44T",
+      "size": "1.45T",
       "desc": "Debian 非正式移植架构的软件包",
       "help": "/help/debian-ports/"
     },
     {
       "cname": "debian-security",
       "url": "/debian-security",
-      "status": "S1798363884X1798450284",
+      "status": "S1798450322X1798536722",
       "upstream": "rsync://rsync.security.debian.org/debian-security/",
-      "size": "158.99G",
+      "size": "159.24G",
       "desc": "Debian Linux 的安全更新",
       "help": "/help/debian-security/"
     },
@@ -8724,7 +8724,7 @@
     {
       "cname": "deepep-ascend",
       "url": "/ai-infra/deepseek-ai/deepep-ascend",
-      "status": "S1798055798X1798436858",
+      "status": "S1798436869X1798817929",
       "upstream": "https://github.com/deepseek-ai/DeepEP-Ascend.git",
       "size": "452K",
       "desc": "DeepEP-Ascend · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8734,7 +8734,7 @@
       "cname": "deepflame-dev",
       "url": "/github-release/deepmodeling/deepflame-dev",
       "desc": "deepmodeling/deepflame-dev 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "deepgemm",
@@ -8776,13 +8776,13 @@
       "cname": "deepmd-kit",
       "url": "/github-release/deepmodeling/deepmd-kit",
       "desc": "deepmodeling/deepmd-kit 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "deepmodeling_sphinx",
       "url": "/github-release/deepmodeling/deepmodeling_sphinx",
       "desc": "deepmodeling/deepmodeling_sphinx 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "deepseek-coder",
@@ -8868,7 +8868,7 @@
     {
       "cname": "deepseek-prover-v1-5",
       "url": "/ai-infra/deepseek-ai/deepseek-prover-v1-5",
-      "status": "S1798030941X1798400241",
+      "status": "S1798400253X1798769553",
       "upstream": "https://github.com/deepseek-ai/DeepSeek-Prover-V1.5.git",
       "size": "3.4M",
       "desc": "DeepSeek-Prover-V1.5 · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8895,7 +8895,7 @@
     {
       "cname": "deepseek-recipe",
       "url": "/ai-infra/deepseek-ai/deepseek-recipe",
-      "status": "S1798106591X1798483271",
+      "status": "S1798483279X1798859959",
       "upstream": "https://github.com/deepseek-ai/deepseek-recipe.git",
       "size": "2.3M",
       "desc": "deepseek-recipe · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8940,7 +8940,7 @@
     {
       "cname": "deepseek-vl2",
       "url": "/ai-infra/deepseek-ai/deepseek-vl2",
-      "status": "S1798102107X1798498587",
+      "status": "S1798498592X1798895072",
       "upstream": "https://github.com/deepseek-ai/DeepSeek-VL2.git",
       "size": "32M",
       "desc": "DeepSeek-VL2 · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8949,7 +8949,7 @@
     {
       "cname": "deepselect",
       "url": "/ai-infra/deepseek-ai/deepselect",
-      "status": "S1798061718X1798440558",
+      "status": "S1798440566X1798819406",
       "upstream": "https://github.com/deepseek-ai/DeepSelect.git",
       "size": "868K",
       "desc": "DeepSelect · Attention 与缓存，官方 Git 源码、公开分支与标签",
@@ -8958,7 +8958,7 @@
     {
       "cname": "deepspec",
       "url": "/ai-infra/deepseek-ai/deepspec",
-      "status": "S1798068795X1798454055",
+      "status": "S1798454063X1798839323",
       "upstream": "https://github.com/deepseek-ai/DeepSpec.git",
       "size": "3.5M",
       "desc": "DeepSpec · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -8977,19 +8977,19 @@
       "cname": "DeePTB",
       "url": "/github-release/deepmodeling/DeePTB",
       "desc": "deepmodeling/DeePTB 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "deno",
       "url": "/github-release/denoland/deno",
       "desc": "denoland/deno 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dflow",
       "url": "/github-release/deepmodeling/dflow",
       "desc": "deepmodeling/dflow 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dftbplus",
@@ -9004,13 +9004,13 @@
       "cname": "Ditto",
       "url": "/github-release/sabrogden/Ditto",
       "desc": "sabrogden/Ditto 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "DMFF",
       "url": "/github-release/deepmodeling/DMFF",
       "desc": "deepmodeling/DMFF 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dmtcp",
@@ -9025,36 +9025,36 @@
       "cname": "dpdata",
       "url": "/github-release/deepmodeling/dpdata",
       "desc": "deepmodeling/dpdata 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dpdispatcher",
       "url": "/github-release/deepmodeling/dpdispatcher",
       "desc": "deepmodeling/dpdispatcher 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dpgen",
       "url": "/github-release/deepmodeling/dpgen",
       "desc": "deepmodeling/dpgen 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dpgen2",
       "url": "/github-release/deepmodeling/dpgen2",
       "desc": "deepmodeling/dpgen2 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dpgui",
       "url": "/github-release/deepmodeling/dpgui",
       "desc": "deepmodeling/dpgui 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "dreamcraft3d",
       "url": "/ai-infra/deepseek-ai/dreamcraft3d",
-      "status": "S1798065942X1798450362",
+      "status": "S1798450368X1798834788",
       "upstream": "https://github.com/deepseek-ai/DreamCraft3D.git",
       "size": "68M",
       "desc": "DreamCraft3D · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -9063,7 +9063,7 @@
     {
       "cname": "dsh-libreoffice-kit",
       "url": "/ai-infra/deepseek-ai/dsh-libreoffice-kit",
-      "status": "S1798067096X1798451816",
+      "status": "S1798451821X1798836541",
       "upstream": "https://github.com/deepseek-ai/dsh-libreoffice-kit.git",
       "size": "3.4M",
       "desc": "dsh-libreoffice-kit · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -9117,7 +9117,7 @@
     {
       "cname": "e-commercebench",
       "url": "/ai-infra/qwenlm/e-commercebench",
-      "status": "S1798085077X1798475857",
+      "status": "S1798475861X1798866641",
       "upstream": "https://github.com/QwenLM/E-CommerceBench.git",
       "size": "10M",
       "desc": "E-CommerceBench · Qwen，官方 Git 源码、公开分支与标签",
@@ -9135,7 +9135,7 @@
     {
       "cname": "eccodes",
       "url": "/scientific/eccodes",
-      "status": "S1798074719X1798454939",
+      "status": "S1798454948X1798835168",
       "upstream": "https://github.com/ecmwf/eccodes",
       "size": "802M",
       "desc": "ecCodes · 气象数据处理，官方版本化源码发行",
@@ -9154,7 +9154,7 @@
       "cname": "elasticsearch_exporter",
       "url": "/github-release/prometheus-community/elasticsearch_exporter",
       "desc": "prometheus-community/elasticsearch_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "elk",
@@ -9177,9 +9177,9 @@
     {
       "cname": "elpa",
       "url": "/elpa",
-      "status": "Y1798394865O1798308463",
+      "status": "S1798482586X1798568986",
       "upstream": "rsync://mirror.tuna.tsinghua.edu.cn/elpa/",
-      "size": "8.01G",
+      "size": "8.02G",
       "desc": "Emacs 内建包管理器 package.el 的软件源",
       "help": "/help/elpa/"
     },
@@ -9195,7 +9195,7 @@
     {
       "cname": "elrepo",
       "url": "/elrepo",
-      "status": "S1798383243X1798469644",
+      "status": "S1798469681X1798556081",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/elrepo/",
       "size": "140.22G",
       "desc": "RHEL 及其变体的 RPM 软件包仓库",
@@ -9204,7 +9204,7 @@
     {
       "cname": "elsi",
       "url": "/scientific/elsi",
-      "status": "S1798027396X1798444096",
+      "status": "S1798444117X1798860817",
       "upstream": "https://gitlab.com/elsi_project/elsi_interface.git",
       "size": "57M",
       "desc": "ELSI · 分子模拟与材料，官方 Git 源码、公开分支与标签",
@@ -9240,9 +9240,9 @@
     {
       "cname": "epel",
       "url": "/epel",
-      "status": "S1798376545X1798462945",
+      "status": "S1798463397X1798549797",
       "upstream": "rsync://dl.fedoraproject.org/fedora-epel/",
-      "size": "942.09G",
+      "size": "941.47G",
       "desc": "企业版 Linux 附加软件包",
       "help": "/help/epel/"
     },
@@ -9268,12 +9268,12 @@
       "cname": "etcher",
       "url": "/github-release/balena-io/etcher",
       "desc": "balena-io/etcher 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "exciting",
       "url": "/scientific/exciting",
-      "status": "S1798110837X1798487157",
+      "status": "S1798487172X1798863492",
       "upstream": "https://github.com/exciting/exciting",
       "size": "260M",
       "desc": "exciting · 分子模拟与材料，官方版本化源码发行",
@@ -9300,7 +9300,7 @@
     {
       "cname": "exudyn",
       "url": "/scientific/exudyn",
-      "status": "F1798063352O1795566268X1798469612",
+      "status": "F1798469639O1795566268X1798875899",
       "upstream": "https://github.com/jgerstmayr/EXUDYN",
       "size": "504M",
       "desc": "Exudyn · 流体与多物理场，官方版本化源码发行",
@@ -9328,12 +9328,12 @@
       "cname": "fcitx5-pinyin-zhwiki",
       "url": "/github-release/felixonmars/fcitx5-pinyin-zhwiki",
       "desc": "felixonmars/fcitx5-pinyin-zhwiki 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "fedora",
       "url": "/fedora",
-      "status": "S1798385751X1798472151",
+      "status": "S1798473052X1798559452",
       "upstream": "rsync://dl.fedoraproject.org/fedora-buffet/",
       "size": "unknown",
       "desc": "Fedora Linux 的安装镜像和官方软件包仓库",
@@ -9342,7 +9342,7 @@
     {
       "cname": "fedora-altarch",
       "url": "/fedora-altarch",
-      "status": "S1798311506X1798397906",
+      "status": "S1798487216X1798573616",
       "upstream": "rsync://dl.fedoraproject.org/fedora-buffet/",
       "size": "unknown",
       "desc": "Fedora Linux 额外平台的安装镜像和官方软件包仓库",
@@ -9351,7 +9351,7 @@
     {
       "cname": "fedora-ostree",
       "url": "/fedora-ostree",
-      "status": "Y1798395065O1798373462",
+      "status": "S1798486681X1798508281",
       "upstream": "https://d2uk5hbyrobdzx.cloudfront.net/",
       "size": "unknown",
       "desc": "Fedora Silverblue、Kinoite 等系统的 OSTree 分支和提交",
@@ -9360,7 +9360,7 @@
     {
       "cname": "feedback",
       "url": "/ai-infra/zai-org/feedback",
-      "status": "S1798092131X1798467431",
+      "status": "S1798467442X1798842742",
       "upstream": "https://github.com/zai-org/feedback.git",
       "size": "384K",
       "desc": "feedback · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -9378,7 +9378,7 @@
     {
       "cname": "firefox",
       "url": "/firefox",
-      "status": "S1798356159X1798442559",
+      "status": "S1798442564X1798528964",
       "upstream": "https://ftp.mozilla.org/pub/firefox/releases/",
       "size": "unknown",
       "desc": "Firefox 桌面版及 Android 相关下载文件",
@@ -9441,7 +9441,7 @@
     {
       "cname": "flux-core",
       "url": "/hpc/flux-core",
-      "status": "S1798099737X1798495377",
+      "status": "S1798495382X1798891022",
       "upstream": "https://github.com/flux-framework/flux-core/releases",
       "size": "unknown",
       "desc": "Flux Core · 调度与集群环境，官方稳定源码标签发行",
@@ -9460,13 +9460,13 @@
       "cname": "FreeCAD",
       "url": "/github-release/FreeCAD/FreeCAD",
       "desc": "FreeCAD/FreeCAD 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "frp",
       "url": "/github-release/fatedier/frp",
       "desc": "fatedier/frp 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "fv3",
@@ -9498,16 +9498,16 @@
     {
       "cname": "gcclassic",
       "url": "/scientific/gcclassic",
-      "status": "S1798071485X1798456565",
+      "status": "S1798456598X1798841678",
       "upstream": "https://github.com/geoschem/GCClassic.git",
-      "size": "3.4M",
+      "size": "3.5M",
       "desc": "GEOS-Chem Classic 的官方 Git 分支、标签与提交历史",
       "help": "/scientific/gcclassic/"
     },
     {
       "cname": "gdal",
       "url": "/scientific/gdal",
-      "status": "S1798041959X1798418459",
+      "status": "S1798418469X1798794969",
       "upstream": "https://download.osgeo.org/gdal/",
       "size": "295M",
       "desc": "GDAL · 地学地理与水文，官方源码及多平台发行附件",
@@ -9516,27 +9516,27 @@
     {
       "cname": "gentoo",
       "url": "/gentoo",
-      "status": "S1798318825X1798405225",
+      "status": "S1798492959X1798579359",
       "upstream": "rsync://masterdistfiles.gentoo.org/gentoo/",
-      "size": "1.65T",
+      "size": "1.66T",
       "desc": "Gentoo Linux 的 Stage 3 镜像",
       "help": "/help/gentoo/"
     },
     {
       "cname": "gentoo-portage",
       "url": "/gentoo-portage",
-      "status": "S1798334318X1798420718",
+      "status": "S1798421250X1798507650",
       "upstream": "rsync://rsync.us.gentoo.org/gentoo-portage/",
-      "size": "246.64M",
+      "size": "246.38M",
       "desc": "Gentoo Linux 的 Portage 包管理器镜像源（HTTP / rsync 访问）",
       "help": "/help/gentoo-portage/"
     },
     {
       "cname": "gentoo-portage-prefix",
       "url": "/gentoo-portage-prefix",
-      "status": "S1798358253X1798444653",
+      "status": "S1798447718X1798534118",
       "upstream": "rsync://rsync.prefix.bitzolder.nl/gentoo-portage-prefix/",
-      "size": "242.74M",
+      "size": "242.80M",
       "desc": "Gentoo/Prefix 的 Portage 包管理器镜像源（仅适用于 macOS）",
       "help": "/help/gentoo-portage-prefix/"
     },
@@ -9561,7 +9561,7 @@
     {
       "cname": "geos-chem-gchp",
       "url": "/scientific/geos-chem-gchp",
-      "status": "S1798040854X1798416874",
+      "status": "S1798416908X1798792928",
       "upstream": "https://github.com/geoschem/GCHP.git",
       "size": "4.4M",
       "desc": "GEOS-Chem High Performance 的官方 Git 分支、标签与提交历史",
@@ -9571,7 +9571,7 @@
       "cname": "gephi",
       "url": "/github-release/gephi/gephi",
       "desc": "gephi/gephi 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "ginkgo",
@@ -9586,18 +9586,18 @@
       "cname": "git",
       "url": "/github-release/git-for-windows/git",
       "desc": "git-for-windows/git 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "git-lfs",
       "url": "/github-release/git-lfs/git-lfs",
       "desc": "git-lfs/git-lfs 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "git-repo",
       "url": "/git/git-repo",
-      "status": "S1798381865X1798468265",
+      "status": "S1798468282X1798554682",
       "upstream": "https://gerrit.googlesource.com/git-repo",
       "size": "71M",
       "desc": "Google 开发的项目依赖下载工具 repo 的镜像",
@@ -9606,7 +9606,7 @@
     {
       "cname": "github-release",
       "url": "/github-release",
-      "status": "S1798373270X1798459670",
+      "status": "S1798460273X1798546673",
       "upstream": "rsync://mirror.nju.edu.cn/github-release/",
       "size": "1.34T",
       "desc": "一些项目的 Github Release 镜像",
@@ -9616,13 +9616,13 @@
       "cname": "github-release.apptainer.apptainer",
       "url": "/github-release/apptainer/apptainer",
       "desc": "apptainer/apptainer 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "github-release.llvm.llvm-project",
       "url": "/github-release/llvm/llvm-project",
       "desc": "llvm/llvm-project 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "gklib",
@@ -9637,7 +9637,7 @@
       "cname": "glibc-bootstrap",
       "url": "/github-release/Homebrew/glibc-bootstrap",
       "desc": "Homebrew/glibc-bootstrap 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "glm",
@@ -9660,7 +9660,7 @@
     {
       "cname": "glm-4",
       "url": "/ai-infra/zai-org/glm-4",
-      "status": "S1798078364X1798466804",
+      "status": "S1798466814X1798855254",
       "upstream": "https://github.com/zai-org/GLM-4.git",
       "size": "50M",
       "desc": "GLM-4 · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -9741,7 +9741,7 @@
     {
       "cname": "glm-simple-evals",
       "url": "/ai-infra/zai-org/glm-simple-evals",
-      "status": "S1798094371X1798488211",
+      "status": "S1798488216X1798882056",
       "upstream": "https://github.com/zai-org/glm-simple-evals.git",
       "size": "6.9M",
       "desc": "glm-simple-evals · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -9750,7 +9750,7 @@
     {
       "cname": "glm-skills",
       "url": "/ai-infra/zai-org/glm-skills",
-      "status": "S1798026010X1798397110",
+      "status": "S1798397120X1798768220",
       "upstream": "https://github.com/zai-org/GLM-skills.git",
       "size": "224K",
       "desc": "GLM-skills · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -9786,7 +9786,7 @@
     {
       "cname": "gmsh",
       "url": "/scientific/gmsh",
-      "status": "S1798090516X1798482976",
+      "status": "S1798482985X1798875445",
       "upstream": "https://gmsh.info/src/",
       "size": "unknown",
       "desc": "Gmsh · 网格与可视化，官方源码、应用和 SDK 多平台归档",
@@ -9805,12 +9805,12 @@
       "cname": "gns3-gui",
       "url": "/github-release/GNS3/gns3-gui",
       "desc": "GNS3/gns3-gui 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "gnu",
       "url": "/gnu",
-      "status": "S1798383427X1798469827",
+      "status": "S1798469871X1798556271",
       "upstream": "rsync://ftp.gnu.org/gnu/",
       "size": "243.23G",
       "desc": "GNU 项目的软件包（源代码、文档和部分平台的二进制文件）",
@@ -9819,7 +9819,7 @@
     {
       "cname": "gnuplot",
       "url": "/scientific/gnuplot",
-      "status": "S1798065147X1798493247",
+      "status": "S1798493252X1798921352",
       "upstream": "https://sourceforge.net/projects/gnuplot/files/",
       "size": "unknown",
       "desc": "gnuplot · 网格与可视化，官方源码及多平台发行附件",
@@ -9828,7 +9828,7 @@
     {
       "cname": "goose",
       "url": "/ai-apps/goose",
-      "status": "S1798047714X1798459674",
+      "status": "S1798459684X1798871644",
       "upstream": "https://github.com/aaif-goose/goose",
       "size": "493M",
       "desc": "goose · AI 编程 CLI，官方稳定 Release 的 CLI 与桌面二进制及配套校验",
@@ -9865,13 +9865,13 @@
       "cname": "graalvm-ce-builds",
       "url": "/github-release/graalvm/graalvm-ce-builds",
       "desc": "graalvm/graalvm-ce-builds 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "graphite_exporter",
       "url": "/github-release/prometheus/graphite_exporter",
       "desc": "prometheus/graphite_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "grass-gis",
@@ -9885,7 +9885,7 @@
     {
       "cname": "gromacs",
       "url": "/scientific/gromacs",
-      "status": "F1798042049O1797191834X1798467149",
+      "status": "F1798467159O1797191834X1798892259",
       "upstream": "https://ftp.gromacs.org/gromacs/",
       "size": "3.1G",
       "desc": "GROMACS · 分子模拟与材料，官方版本化源码发行",
@@ -9895,19 +9895,19 @@
       "cname": "HandBrake",
       "url": "/github-release/HandBrake/HandBrake",
       "desc": "HandBrake/HandBrake 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "haproxy_exporter",
       "url": "/github-release/prometheus/haproxy_exporter",
       "desc": "prometheus/haproxy_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "harbor",
       "url": "/github-release/goharbor/harbor",
       "desc": "goharbor/harbor 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "hccl",
@@ -9921,7 +9921,7 @@
     {
       "cname": "hdf4",
       "url": "/hpc/hdf4",
-      "status": "S1798035293X1798402193",
+      "status": "S1798402207X1798769107",
       "upstream": "https://github.com/HDFGroup/hdf4",
       "size": "36M",
       "desc": "HDF4 · 文件格式及数据 I/O，稳定官方 Release 作者源码附件",
@@ -9930,7 +9930,7 @@
     {
       "cname": "hdf5",
       "url": "/hpc/hdf5",
-      "status": "F1798103536O1797730030X1798477036",
+      "status": "F1798477041O1797730030X1798850541",
       "upstream": "https://github.com/HDFGroup/hdf5",
       "size": "1.1G",
       "desc": "HDF5 · 文件格式及数据 I/O，官方稳定源码发行",
@@ -9948,7 +9948,7 @@
     {
       "cname": "helion",
       "url": "/ai-infra/helion",
-      "status": "F1798056682O1795961078X1798459583",
+      "status": "F1798459609O1795961078X1798862509",
       "upstream": "https://github.com/pytorch/helion",
       "size": "118M",
       "desc": "Helion · 编译器与 DSL，上游稳定源码发行镜像",
@@ -9957,30 +9957,30 @@
     {
       "cname": "homebrew",
       "url": "/git/brew.git",
-      "status": "S1798382694X1798404294",
+      "status": "S1798490750X1798512350",
       "upstream": "https://github.com/Homebrew/brew.git",
       "size": "unknown"
     },
     {
       "cname": "homebrew-bottles",
       "url": "/homebrew-bottles",
-      "status": "S1798313790X1798400191",
+      "status": "S1798487665X1798574065",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/",
-      "size": "572.84G",
+      "size": "573.28G",
       "desc": "预编译的 Homebrew 软件包",
       "help": "/help/homebrew-bottles/"
     },
     {
       "cname": "homebrew-cask.git",
       "url": "/git/homebrew-cask.git",
-      "status": "S1798382996X1798404596",
+      "status": "S1798491100X1798512700",
       "upstream": "https://github.com/Homebrew/homebrew-cask.git",
       "size": "unknown"
     },
     {
       "cname": "homebrew-core.git",
       "url": "/git/homebrew-core.git",
-      "status": "S1798384128X1798405728",
+      "status": "S1798492356X1798513956",
       "upstream": "https://github.com/Homebrew/homebrew-core.git",
       "size": "unknown"
     },
@@ -9988,12 +9988,12 @@
       "cname": "homebrew-portable-ruby",
       "url": "/github-release/Homebrew/homebrew-portable-ruby",
       "desc": "Homebrew/homebrew-portable-ruby 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "hoomd-blue",
       "url": "/scientific/hoomd-blue",
-      "status": "S1797995759X1798400819",
+      "status": "S1798400838X1798805898",
       "upstream": "https://github.com/glotzerlab/hoomd-blue",
       "size": "12M",
       "desc": "HOOMD-blue · 分子模拟与材料，官方版本化源码发行",
@@ -10002,7 +10002,7 @@
     {
       "cname": "hpcg",
       "url": "/hpc/hpcg",
-      "status": "S1798071501X1798433361",
+      "status": "S1798433376X1798795236",
       "upstream": "https://www.hpcg-benchmark.org/downloads/",
       "size": "876K",
       "desc": "HPCG · 性能分析与基准，官方稳定源码标签发行",
@@ -10011,7 +10011,7 @@
     {
       "cname": "hpctoolkit",
       "url": "/hpc/hpctoolkit",
-      "status": "S1798066381X1798433641",
+      "status": "S1798433656X1798800916",
       "upstream": "https://gitlab.com/hpctoolkit/hpctoolkit",
       "size": "46M",
       "desc": "HPCToolkit · 性能分析与基准，官方稳定源码发行",
@@ -10020,7 +10020,7 @@
     {
       "cname": "hpl",
       "url": "/hpc/hpl",
-      "status": "S1798082994X1798469394",
+      "status": "S1798469406X1798855806",
       "upstream": "https://netlib.org/benchmark/hpl/",
       "size": "2.8M",
       "desc": "Netlib HPL 高性能 LINPACK 基准源码及完整历史发行",
@@ -10029,7 +10029,7 @@
     {
       "cname": "hpx",
       "url": "/hpc/hpx",
-      "status": "S1798082474X1798447214",
+      "status": "S1798447217X1798811957",
       "upstream": "https://github.com/STEllAR-GROUP/hpx/releases",
       "size": "unknown",
       "desc": "HPX · 编译构建及部署，官方稳定源码标签发行",
@@ -10057,7 +10057,7 @@
       "cname": "hyperspy-bundle",
       "url": "/github-release/hyperspy/hyperspy-bundle",
       "desc": "hyperspy/hyperspy-bundle 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "hypre",
@@ -10081,13 +10081,13 @@
       "cname": "iina",
       "url": "/github-release/iina/iina",
       "desc": "iina/iina 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "iina-plus",
       "url": "/github-release/xjbeta/iina-plus",
       "desc": "xjbeta/iina-plus 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "imagemining",
@@ -10101,7 +10101,7 @@
     {
       "cname": "imagereward",
       "url": "/ai-infra/zai-org/imagereward",
-      "status": "S1798064674X1798448554",
+      "status": "S1798448560X1798832441",
       "upstream": "https://github.com/zai-org/ImageReward.git",
       "size": "4.4M",
       "desc": "ImageReward · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -10110,7 +10110,7 @@
     {
       "cname": "inf-dit",
       "url": "/ai-infra/zai-org/inf-dit",
-      "status": "S1798092206X1798485326",
+      "status": "S1798485337X1798878457",
       "upstream": "https://github.com/zai-org/Inf-DiT.git",
       "size": "17M",
       "desc": "Inf-DiT · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -10120,12 +10120,12 @@
       "cname": "influxdb_exporter",
       "url": "/github-release/prometheus/influxdb_exporter",
       "desc": "prometheus/influxdb_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "ior",
       "url": "/hpc/ior",
-      "status": "F1798075603O1797300352X1798463203",
+      "status": "F1798463227O1797300352X1798850827",
       "upstream": "https://github.com/hpc/ior",
       "size": "2.8M",
       "desc": "IOR / mdtest · 文件格式及数据 I/O，稳定官方 Release 作者源码附件",
@@ -10135,13 +10135,13 @@
       "cname": "Iosevka",
       "url": "/github-release/be5invis/Iosevka",
       "desc": "be5invis/Iosevka 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "ipmi_exporter",
       "url": "/github-release/prometheus-community/ipmi_exporter",
       "desc": "prometheus-community/ipmi_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "iree",
@@ -10155,7 +10155,7 @@
     {
       "cname": "issm",
       "url": "/scientific/issm",
-      "status": "S1798026989X1798398269",
+      "status": "S1798398288X1798769568",
       "upstream": "https://github.com/ISSMteam/ISSM.git",
       "size": "153M",
       "desc": "ISSM · 地学地理与水文，官方 Git 源码、公开分支与标签",
@@ -10164,7 +10164,7 @@
     {
       "cname": "jan",
       "url": "/ai-apps/jan",
-      "status": "S1798056741X1798438102",
+      "status": "S1798438109X1798819469",
       "upstream": "https://github.com/janhq/jan",
       "size": "unknown",
       "desc": "Jan · 本地 AI 桌面应用，官方 GitHub Release 桌面安装包镜像",
@@ -10173,7 +10173,7 @@
     {
       "cname": "janus",
       "url": "/ai-infra/deepseek-ai/janus",
-      "status": "S1798085532X1798476492",
+      "status": "S1798476495X1798867455",
       "upstream": "https://github.com/deepseek-ai/Janus.git",
       "size": "7.3M",
       "desc": "Janus · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -10182,7 +10182,7 @@
     {
       "cname": "jax",
       "url": "/ai-infra/jax",
-      "status": "S1798109104X1798493344",
+      "status": "S1798493349X1798877589",
       "upstream": "https://github.com/jax-ml/jax",
       "size": "22M",
       "desc": "JAX · 核心框架，上游稳定源码与官方发行附件",
@@ -10191,7 +10191,7 @@
     {
       "cname": "jellyfin",
       "url": "/jellyfin",
-      "status": "F1798383978O1796053280X1798470378",
+      "status": "F1798470425O1796053280X1798556825",
       "upstream": "rsync://sgp1.mirror.jellyfin.org/mirror/",
       "size": "110.59G",
       "desc": "Jellyfin 服务端、客户端及相关发行文件",
@@ -10201,19 +10201,19 @@
       "cname": "jmx_exporter",
       "url": "/github-release/prometheus/jmx_exporter",
       "desc": "prometheus/jmx_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "joplin",
       "url": "/github-release/laurent22/joplin",
       "desc": "laurent22/joplin 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "joplin-android",
       "url": "/github-release/laurent22/joplin-android",
       "desc": "laurent22/joplin-android 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "k2-vendor-verifier",
@@ -10228,12 +10228,12 @@
       "cname": "k3s",
       "url": "/github-release/k3s-io/k3s",
       "desc": "k3s-io/k3s 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "kaleido",
       "url": "/ai-infra/zai-org/kaleido",
-      "status": "S1798071728X1798457948",
+      "status": "S1798457961X1798844182",
       "upstream": "https://github.com/zai-org/Kaleido.git",
       "size": "81M",
       "desc": "Kaleido · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -10242,18 +10242,18 @@
     {
       "cname": "kali",
       "url": "/kali",
-      "status": "S1798326963X1798413363",
+      "status": "S1798420559X1798506959",
       "upstream": "rsync://archive-4.kali.org/kali/",
-      "size": "695.79G",
+      "size": "700.87G",
       "desc": "Kali Linux 的官方软件包仓库",
       "help": "/help/kali/"
     },
     {
       "cname": "kali-images",
       "url": "/kali-images",
-      "status": "S1798318626X1798405026",
+      "status": "S1798495597X1798581997",
       "upstream": "rsync://archive-4.kali.org/kali-images/",
-      "size": "123.02G",
+      "size": "123.01G",
       "desc": "Kali Linux 的安装镜像",
       "help": "/help/kali-images/"
     },
@@ -10261,12 +10261,12 @@
       "cname": "KataGo",
       "url": "/github-release/lightvector/KataGo",
       "desc": "lightvector/KataGo 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "kernel",
       "url": "/kernel",
-      "status": "S1798327707X1798414107",
+      "status": "F1798414146O1798327707X1798500546",
       "upstream": "rsync://rsync.kernel.org/pub/linux/kernel/",
       "size": "1.67T",
       "desc": "各个版本的 Linux 内核源代码压缩包和补丁",
@@ -10275,7 +10275,7 @@
     {
       "cname": "kha",
       "url": "/ai-infra/moonshotai/kha",
-      "status": "S1798070255X1798455995",
+      "status": "S1798456001X1798841741",
       "upstream": "https://github.com/MoonshotAI/kha.git",
       "size": "952K",
       "desc": "kha · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10284,7 +10284,7 @@
     {
       "cname": "kimi-agent-rs",
       "url": "/ai-infra/moonshotai/kimi-agent-rs",
-      "status": "S1798073465X1798446785",
+      "status": "S1798446790X1798820111",
       "upstream": "https://github.com/MoonshotAI/kimi-agent-rs.git",
       "size": "320K",
       "desc": "kimi-agent-rs · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10293,7 +10293,7 @@
     {
       "cname": "kimi-agent-sdk",
       "url": "/ai-infra/moonshotai/kimi-agent-sdk",
-      "status": "S1798079057X1798467857",
+      "status": "S1798467864X1798856664",
       "upstream": "https://github.com/MoonshotAI/kimi-agent-sdk.git",
       "size": "3.1M",
       "desc": "kimi-agent-sdk · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10302,7 +10302,7 @@
     {
       "cname": "kimi-audio",
       "url": "/ai-infra/moonshotai/kimi-audio",
-      "status": "S1798093476X1798486956",
+      "status": "S1798486960X1798880440",
       "upstream": "https://github.com/MoonshotAI/Kimi-Audio.git",
       "size": "7.5M",
       "desc": "Kimi-Audio · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10329,9 +10329,9 @@
     {
       "cname": "kimi-code",
       "url": "/ai-infra/moonshotai/kimi-code",
-      "status": "S1798073954X1798460894",
+      "status": "S1798461036X1798847976",
       "upstream": "https://github.com/MoonshotAI/kimi-code.git",
-      "size": "437M",
+      "size": "497M",
       "desc": "kimi-code · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
       "help": "/ai-infra/moonshotai/kimi-code/"
     },
@@ -10356,7 +10356,7 @@
     {
       "cname": "kimi-k1-5",
       "url": "/ai-infra/moonshotai/kimi-k1-5",
-      "status": "S1798120816X1798498636",
+      "status": "S1798498641X1798876461",
       "upstream": "https://github.com/MoonshotAI/Kimi-k1.5.git",
       "size": "6.8M",
       "desc": "Kimi-k1.5 · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10383,7 +10383,7 @@
     {
       "cname": "kimi-k3",
       "url": "/ai-infra/moonshotai/kimi-k3",
-      "status": "S1798080157X1798469257",
+      "status": "S1798469260X1798858361",
       "upstream": "https://github.com/MoonshotAI/Kimi-K3.git",
       "size": "7.9M",
       "desc": "Kimi-K3 · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10482,7 +10482,7 @@
     {
       "cname": "kosong",
       "url": "/ai-infra/moonshotai/kosong",
-      "status": "S1798117282X1798494802",
+      "status": "S1798494807X1798872327",
       "upstream": "https://github.com/MoonshotAI/kosong.git",
       "size": "2.0M",
       "desc": "kosong · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -10500,7 +10500,7 @@
     {
       "cname": "ktransformers",
       "url": "/ai-infra/ktransformers",
-      "status": "S1798088275X1798447315",
+      "status": "S1798447326X1798806366",
       "upstream": "https://github.com/kvcache-ai/ktransformers",
       "size": "64M",
       "desc": "KTransformers · 推理引擎，上游稳定源码与官方发行附件",
@@ -10554,7 +10554,7 @@
     {
       "cname": "libcurl",
       "url": "/hpc/libcurl",
-      "status": "S1798121923X1798487983",
+      "status": "S1798488005X1798854065",
       "upstream": "https://curl.se/download.html",
       "size": "2.0G",
       "desc": "curl / libcurl · 文件格式及数据 I/O，官方稳定源码发行",
@@ -10599,7 +10599,7 @@
     {
       "cname": "libmesh",
       "url": "/hpc/libmesh",
-      "status": "S1798065099X1798478919",
+      "status": "S1798478932X1798892753",
       "upstream": "https://github.com/libMesh/libmesh",
       "size": "65M",
       "desc": "libMesh · 排列、网格及离散，稳定官方 Release 作者源码附件",
@@ -10608,14 +10608,14 @@
     {
       "cname": "libnvidia-container",
       "url": "/libnvidia-container",
-      "status": "S1798381031X1798402631",
+      "status": "S1798489200X1798510800",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/libnvidia-container/",
       "size": "3.56G"
     },
     {
       "cname": "libuv",
       "url": "/hpc/libuv",
-      "status": "S1798059322X1798443022",
+      "status": "S1798443049X1798826749",
       "upstream": "https://dist.libuv.org/dist/",
       "size": "156M",
       "desc": "libuv · MPI 与通信，官方稳定源码发行",
@@ -10661,7 +10661,7 @@
       "cname": "live-iso",
       "url": "/github-release/Vanilla-OS/live-iso",
       "desc": "Vanilla-OS/live-iso 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "llama-cpp",
@@ -10702,7 +10702,7 @@
     {
       "cname": "lmcache",
       "url": "/ai-infra/lmcache",
-      "status": "S1798094644X1798488604",
+      "status": "S1798488613X1798882573",
       "upstream": "https://github.com/LMCache/LMCache",
       "size": "2.9G",
       "desc": "LMCache · Attention 与缓存，官方 GitHub Release 稳定 wheel 与 sdist",
@@ -10730,12 +10730,12 @@
       "cname": "localsend",
       "url": "/github-release/localsend/localsend",
       "desc": "localsend/localsend 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "loongson",
       "url": "/loongson",
-      "status": "S1798336872X1798423272",
+      "status": "S1798423308X1798509708",
       "upstream": "rsync://rsync.anheng.com.cn/loongson/",
       "size": "25.21G",
       "desc": "用于龙芯电脑的软件包",
@@ -10745,7 +10745,7 @@
       "cname": "lossless-cut",
       "url": "/github-release/mifi/lossless-cut",
       "desc": "mifi/lossless-cut 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "lplb",
@@ -10769,54 +10769,54 @@
       "cname": "LxgwBright",
       "url": "/github-release/LxgwBright",
       "desc": "LxgwBright 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwMarkerGothic",
       "url": "/github-release/LxgwMarkerGothic",
       "desc": "LxgwMarkerGothic 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwNeoXiHei",
       "url": "/github-release/LxgwNeoXiHei",
       "desc": "LxgwNeoXiHei 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwNeoZhiSong",
       "url": "/github-release/LxgwNeoZhiSong",
       "desc": "LxgwNeoZhiSong 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwWenKai",
       "url": "/github-release/LxgwWenKai",
       "desc": "LxgwWenKai 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwWenKai-Screen",
       "url": "/github-release/LxgwWenKai-Screen",
       "desc": "LxgwWenKai-Screen 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwWenKaiGB",
       "url": "/github-release/LxgwWenKaiGB",
       "desc": "LxgwWenKaiGB 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "LxgwXiHei",
       "url": "/github-release/LxgwXiHei",
       "desc": "LxgwXiHei 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "lz4",
       "url": "/hpc/lz4",
-      "status": "S1798002399X1798421919",
+      "status": "S1798421930X1798841450",
       "upstream": "https://github.com/lz4/lz4",
       "size": "7.3M",
       "desc": "LZ4 · 文件格式及数据 I/O，全部稳定版本的官方源码归档及校验",
@@ -10826,13 +10826,13 @@
       "cname": "LZUThesis2020",
       "url": "/github-release/LZUThesis2020",
       "desc": "社区维护的兰州大学本科生、研究生毕业论文 LaTeX 模板",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "Magisk",
       "url": "/github-release/topjohnwu/Magisk",
       "desc": "topjohnwu/Magisk 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "magma",
@@ -10846,9 +10846,9 @@
     {
       "cname": "manjaro",
       "url": "/manjaro",
-      "status": "S1798343999X1798430399",
+      "status": "S1798430817X1798517218",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/manjaro/",
-      "size": "254.87G",
+      "size": "256.23G",
       "desc": "Manjaro Linux 的官方软件源",
       "help": "/help/manjaro/"
     },
@@ -10856,12 +10856,12 @@
       "cname": "maple-font",
       "url": "/github-release/maple-font",
       "desc": "maple-font 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "mathglm",
       "url": "/ai-infra/zai-org/mathglm",
-      "status": "S1798054840X1798426660",
+      "status": "S1798426668X1798798488",
       "upstream": "https://github.com/THUDM/MathGLM.git",
       "size": "30M",
       "desc": "MathGLM · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -10879,7 +10879,7 @@
     {
       "cname": "megatron-bridge",
       "url": "/ai-infra/megatron-bridge",
-      "status": "F1798081172O1797302204X1798470632",
+      "status": "F1798470659O1797302204X1798860119",
       "upstream": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
       "size": "452M",
       "desc": "Megatron Bridge · 分布式训练，上游稳定源码发行镜像",
@@ -10898,12 +10898,12 @@
       "cname": "memcached_exporter",
       "url": "/github-release/prometheus/memcached_exporter",
       "desc": "prometheus/memcached_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "meshlab",
       "url": "/scientific/meshlab",
-      "status": "S1798041233X1798395893",
+      "status": "S1798395906X1798750566",
       "upstream": "https://github.com/cnr-isti-vclab/meshlab",
       "size": "133M",
       "desc": "MeshLab · 网格与可视化，官方多平台二进制发行附件",
@@ -10912,7 +10912,7 @@
     {
       "cname": "met",
       "url": "/scientific/met",
-      "status": "S1798049882X1798432442",
+      "status": "S1798432455X1798815015",
       "upstream": "https://github.com/dtcenter/MET",
       "size": "191M",
       "desc": "MET · 气象数据处理，官方版本化源码发行",
@@ -10930,7 +10930,7 @@
     {
       "cname": "metplus",
       "url": "/scientific/metplus",
-      "status": "S1798085224X1798471804",
+      "status": "S1798471816X1798858396",
       "upstream": "https://github.com/dtcenter/METplus",
       "size": "72M",
       "desc": "METplus · 气象数据处理，官方版本化源码发行",
@@ -10967,13 +10967,13 @@
       "cname": "miniforge",
       "url": "/github-release/conda-forge/miniforge",
       "desc": "conda-forge/miniforge 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "minikube",
       "url": "/github-release/kubernetes/minikube",
       "desc": "kubernetes/minikube 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "minitriton",
@@ -11014,7 +11014,7 @@
     {
       "cname": "mlx",
       "url": "/ai-infra/mlx",
-      "status": "F1798036092O1797311605X1798398312",
+      "status": "F1798398356O1797311605X1798760577",
       "upstream": "https://github.com/ml-explore/mlx",
       "size": "218M",
       "desc": "MLX · 核心框架，上游稳定源码发行镜像",
@@ -11032,7 +11032,7 @@
     {
       "cname": "moab",
       "url": "/hpc/moab",
-      "status": "S1798011703X1798421983",
+      "status": "S1798421995X1798832275",
       "upstream": "https://bitbucket.org/fathomteam/moab/downloads/",
       "size": "unknown",
       "desc": "MOAB · 排列、网格及离散，官方稳定源码发行",
@@ -11077,7 +11077,7 @@
     {
       "cname": "mooncake",
       "url": "/ai-infra/mooncake",
-      "status": "S1798084439X1798443299",
+      "status": "S1798443310X1798802170",
       "upstream": "https://github.com/kvcache-ai/Mooncake",
       "size": "51M",
       "desc": "Mooncake · Attention 与缓存，上游稳定源码与官方发行附件",
@@ -11086,7 +11086,7 @@
     {
       "cname": "moonep",
       "url": "/ai-infra/moonshotai/moonep",
-      "status": "S1798064050X1798436710",
+      "status": "S1798436716X1798809376",
       "upstream": "https://github.com/MoonshotAI/MoonEP.git",
       "size": "936K",
       "desc": "MoonEP · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -11140,7 +11140,7 @@
     {
       "cname": "motionbench",
       "url": "/ai-infra/zai-org/motionbench",
-      "status": "S1798101506X1798497686",
+      "status": "S1798497691X1798893871",
       "upstream": "https://github.com/zai-org/MotionBench.git",
       "size": "6.0M",
       "desc": "MotionBench · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -11150,7 +11150,7 @@
       "cname": "motrix-next",
       "url": "/github-release/AnInsomniacy/motrix-next",
       "desc": "AnInsomniacy/motrix-next 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "mpas-model",
@@ -11182,7 +11182,7 @@
     {
       "cname": "msys2",
       "url": "/msys2",
-      "status": "S1798339120X1798425520",
+      "status": "S1798425605X1798512005",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/msys2/",
       "size": "unknown"
     },
@@ -11207,7 +11207,7 @@
     {
       "cname": "munge",
       "url": "/hpc/munge",
-      "status": "S1798097886X1798492866",
+      "status": "S1798492885X1798887865",
       "upstream": "https://github.com/dun/munge",
       "size": "12M",
       "desc": "MUNGE · 调度与集群环境，稳定官方 Release 作者源码附件",
@@ -11217,7 +11217,7 @@
       "cname": "MuseScore",
       "url": "/github-release/musescore/MuseScore",
       "desc": "musescore/MuseScore 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "mvapich",
@@ -11232,19 +11232,19 @@
       "cname": "mw2fcitx",
       "url": "/github-release/outloudvi/mw2fcitx",
       "desc": "outloudvi/mw2fcitx 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "mysqld_exporter",
       "url": "/github-release/prometheus/mysqld_exporter",
       "desc": "prometheus/mysqld_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "NanaZip",
       "url": "/github-release/M2Team/NanaZip",
       "desc": "M2Team/NanaZip 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "nano-kpu",
@@ -11267,7 +11267,7 @@
     {
       "cname": "ncl",
       "url": "/scientific/ncl",
-      "status": "S1798076577X1798464477",
+      "status": "S1798464482X1798852382",
       "upstream": "https://github.com/NCAR/ncl",
       "size": "unknown",
       "desc": "NCAR Command Language · 气象数据处理，官方历史源码和多平台发行档案",
@@ -11321,7 +11321,7 @@
     {
       "cname": "nemo-ocean",
       "url": "/scientific/nemo-ocean",
-      "status": "S1798016874X1798430034",
+      "status": "S1798430061X1798843221",
       "upstream": "https://forge.nemo-ocean.eu/nemo/nemo.git",
       "size": "203M",
       "desc": "NEMO 海洋模型的官方 Git 分支、标签与提交历史",
@@ -11331,13 +11331,13 @@
       "cname": "neovim",
       "url": "/github-release/neovim/neovim",
       "desc": "面向终端的可扩展文本编辑器，提供 Neovim 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "nerd-fonts",
       "url": "/github-release/nerd-fonts",
       "desc": "nerd-fonts 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "netcdf-c",
@@ -11360,7 +11360,7 @@
     {
       "cname": "netcdf-fortran",
       "url": "/hpc/netcdf-fortran",
-      "status": "S1798035424X1798459984",
+      "status": "S1798459992X1798884552",
       "upstream": "https://downloads.unidata.ucar.edu/netcdf-fortran/release_info.json",
       "size": "69M",
       "desc": "NetCDF-Fortran · 文件格式及数据 I/O，Unidata 官方稳定源码发行",
@@ -11378,7 +11378,7 @@
     {
       "cname": "neural-compressor",
       "url": "/ai-infra/neural-compressor",
-      "status": "S1798061362X1798431502",
+      "status": "F1798431528O1798061362X1798801668",
       "upstream": "https://github.com/intel/neural-compressor",
       "size": "1.6G",
       "desc": "Intel Neural Compressor · 量化与低精度，上游稳定源码发行镜像",
@@ -11387,7 +11387,7 @@
     {
       "cname": "nginx",
       "url": "/nginx",
-      "status": "S1798327769X1798414169",
+      "status": "S1798414197X1798500597",
       "upstream": "https://nginx.org/packages/",
       "size": "unknown"
     },
@@ -11413,13 +11413,13 @@
       "cname": "NJUThesis",
       "url": "/github-release/nju-lug/NJUThesis",
       "desc": "nju-lug/NJUThesis 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "NJUVisual",
       "url": "/github-release/nju-lug/NJUVisual",
       "desc": "nju-lug/NJUVisual 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "nlohmann-json",
@@ -11434,31 +11434,31 @@
       "cname": "node_exporter",
       "url": "/github-release/prometheus/node_exporter",
       "desc": "prometheus/node_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "notepad4",
       "url": "/github-release/zufuliu/notepad4",
       "desc": "zufuliu/notepad4 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "noto-cjk",
       "url": "/github-release/googlefonts/noto-cjk",
       "desc": "googlefonts/noto-cjk 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "noto-emoji",
       "url": "/github-release/googlefonts/noto-emoji",
       "desc": "googlefonts/noto-emoji 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "noto-fonts",
       "url": "/github-release/googlefonts/noto-fonts",
       "desc": "googlefonts/noto-fonts 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "nvshmem",
@@ -11472,7 +11472,7 @@
     {
       "cname": "nwchem",
       "url": "/scientific/nwchem",
-      "status": "S1798070015X1798484495",
+      "status": "S1798484506X1798898987",
       "upstream": "https://github.com/nwchemgit/nwchem",
       "size": "74M",
       "desc": "NWChem · 分子模拟与材料，官方版本化源码发行",
@@ -11491,12 +11491,12 @@
       "cname": "obs-studio",
       "url": "/github-release/obsproject/obs-studio",
       "desc": "obsproject/obs-studio 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "octopus",
       "url": "/scientific/octopus",
-      "status": "S1798109397X1798483857",
+      "status": "S1798483865X1798858325",
       "upstream": "https://octopus-code.org/download/",
       "size": "unknown",
       "desc": "Octopus · 分子模拟与材料，官方版本化源码发行",
@@ -11506,12 +11506,12 @@
       "cname": "Office-Tool",
       "url": "/github-release/YerongAI/Office-Tool",
       "desc": "YerongAI/Office-Tool 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "ollama",
       "url": "/ai-infra/ollama",
-      "status": "S1798074480X1798461720",
+      "status": "S1798461733X1798848973",
       "upstream": "https://github.com/ollama/ollama",
       "size": "1.6T",
       "desc": "Ollama · 推理引擎，官方 GitHub Release 运行时和安装器镜像",
@@ -11538,7 +11538,7 @@
     {
       "cname": "oneccl",
       "url": "/ai-infra/oneccl",
-      "status": "S1798077931X1798450231",
+      "status": "S1798450246X1798822546",
       "upstream": "https://github.com/uxlfoundation/oneCCL",
       "size": "1.7G",
       "desc": "oneCCL · 通信与并行，上游稳定源码发行镜像",
@@ -11556,7 +11556,7 @@
     {
       "cname": "onnx",
       "url": "/ai-infra/onnx",
-      "status": "F1798090803O1797305475X1798483443",
+      "status": "F1798483473O1797305475X1798876113",
       "upstream": "https://github.com/onnx/onnx",
       "size": "309M",
       "desc": "ONNX · 模型格式与图转换，上游稳定源码发行镜像",
@@ -11610,7 +11610,7 @@
     {
       "cname": "open-infra-index",
       "url": "/ai-infra/deepseek-ai/open-infra-index",
-      "status": "S1798028220X1798397340",
+      "status": "S1798397353X1798766473",
       "upstream": "https://github.com/deepseek-ai/open-infra-index.git",
       "size": "920K",
       "desc": "open-infra-index · DeepSeek，官方 Git 源码、公开分支与标签",
@@ -11619,7 +11619,7 @@
     {
       "cname": "open3d",
       "url": "/scientific/open3d",
-      "status": "S1797990813X1798422093",
+      "status": "S1798422106X1798853386",
       "upstream": "https://github.com/isl-org/Open3D",
       "size": "51M",
       "desc": "Open3D · 网格与可视化，官方源码和多平台原生发行，PyPI 实件去重",
@@ -11646,7 +11646,7 @@
     {
       "cname": "openeuler",
       "url": "/openeuler",
-      "status": "Y1798389020O1798302619",
+      "status": "S1798497808X1798584208",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/openeuler/",
       "size": "14.34T",
       "desc": "openEuler 开源服务器操作系统",
@@ -11655,7 +11655,7 @@
     {
       "cname": "openfoam-foundation",
       "url": "/scientific/openfoam-foundation",
-      "status": "S1798017430X1798439470",
+      "status": "S1798439475X1798861515",
       "upstream": "https://dl.openfoam.org/source/",
       "size": "2.6G",
       "desc": "OpenFOAM Foundation 官方源码、正式版本和维护补丁",
@@ -11682,7 +11682,7 @@
     {
       "cname": "openjdk",
       "url": "/openjdk",
-      "status": "S1798331666X1798418066",
+      "status": "S1798418081X1798504481",
       "upstream": "rsync://mirror.nju.edu.cn/openjdk/",
       "size": "51.30G",
       "desc": "OpenJDK 的二进制发行归档",
@@ -11691,7 +11691,7 @@
     {
       "cname": "openmm",
       "url": "/scientific/openmm",
-      "status": "S1798044959X1798456619",
+      "status": "S1798456629X1798868289",
       "upstream": "https://github.com/openmm/openmm",
       "size": "41M",
       "desc": "OpenMM · 分子模拟与材料，官方版本化源码发行",
@@ -11727,7 +11727,7 @@
     {
       "cname": "openradioss",
       "url": "/scientific/openradioss",
-      "status": "S1798084236X1798453836",
+      "status": "S1798453845X1798823445",
       "upstream": "https://github.com/gabrielrussell/OpenRadioss/tree/bad6688602d770e019b75773d2d5a48b4f9bd918",
       "size": "35M",
       "desc": "OpenRadioss · 流体与多物理场，官方源码及多平台发行附件",
@@ -11736,7 +11736,7 @@
     {
       "cname": "opensuse",
       "url": "/opensuse",
-      "status": "S1798321425X1798407825",
+      "status": "S1798494351X1798580751",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/opensuse/",
       "size": "5.81T",
       "desc": "openSUSE 的安装镜像和官方软件包仓库",
@@ -11745,7 +11745,7 @@
     {
       "cname": "opensuse-ports",
       "url": "/opensuse/ports",
-      "status": "S1798375358X1798461758",
+      "status": "S1798461768X1798548168",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/opensuse/ports/",
       "size": "266.84G",
       "desc": "openSUSE 移植架构的软件包和安装镜像",
@@ -11763,9 +11763,9 @@
     {
       "cname": "openwrt",
       "url": "/openwrt",
-      "status": "S1798378783X1798421983",
+      "status": "S1798465252X1798508452",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/openwrt/",
-      "size": "118.13G",
+      "size": "118.12G",
       "desc": "OpenWrt release 固件与软件包",
       "help": "/help/openwrt/"
     },
@@ -11791,12 +11791,12 @@
       "cname": "orchestrator",
       "url": "/github-release/openark/orchestrator",
       "desc": "openark/orchestrator 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "osu-micro-benchmarks",
       "url": "/hpc/osu-micro-benchmarks",
-      "status": "S1798068659X1798453559",
+      "status": "S1798453572X1798838472",
       "upstream": "https://mvapich.cse.ohio-state.edu/benchmarks/",
       "size": "1004K",
       "desc": "OSU Micro-Benchmarks · 性能分析与基准，官方稳定源码发行",
@@ -11832,7 +11832,7 @@
     {
       "cname": "palabos",
       "url": "/scientific/palabos",
-      "status": "S1798085467X1798455907",
+      "status": "S1798455921X1798826361",
       "upstream": "https://gitlab.com/unigespc/palabos",
       "size": "14M",
       "desc": "Palabos · 流体与多物理场，官方版本化源码发行",
@@ -11842,7 +11842,7 @@
       "cname": "pandoc",
       "url": "/github-release/jgm/pandoc",
       "desc": "jgm/pandoc 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "papi",
@@ -11910,7 +11910,7 @@
     {
       "cname": "perceptionbench",
       "url": "/ai-infra/moonshotai/perceptionbench",
-      "status": "S1798091216X1798484036",
+      "status": "S1798484047X1798876867",
       "upstream": "https://github.com/MoonshotAI/PerceptionBench.git",
       "size": "13M",
       "desc": "PerceptionBench · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -11946,7 +11946,7 @@
     {
       "cname": "pnetcdf",
       "url": "/hpc/pnetcdf",
-      "status": "S1798093379X1798475579",
+      "status": "S1798475585X1798857785",
       "upstream": "https://parallel-netcdf.github.io/wiki/Download.html",
       "size": "120M",
       "desc": "PnetCDF · 文件格式及数据 I/O，官方稳定源码发行",
@@ -11955,7 +11955,7 @@
     {
       "cname": "polymath",
       "url": "/ai-infra/qwenlm/polymath",
-      "status": "S1798066325X1798439105",
+      "status": "S1798439110X1798811890",
       "upstream": "https://github.com/QwenLM/PolyMath.git",
       "size": "2.9M",
       "desc": "PolyMath · Qwen，官方 Git 源码、公开分支与标签",
@@ -11965,19 +11965,19 @@
       "cname": "postgres_exporter",
       "url": "/github-release/prometheus-community/postgres_exporter",
       "desc": "prometheus-community/postgres_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "PowerShell",
       "url": "/github-release/PowerShell/PowerShell",
       "desc": "PowerShell/PowerShell 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "PowerToys",
       "url": "/github-release/microsoft/PowerToys",
       "desc": "microsoft/PowerToys 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "processbench",
@@ -12000,7 +12000,7 @@
     {
       "cname": "proj",
       "url": "/hpc/proj",
-      "status": "F1798052677O1797204822X1798476578",
+      "status": "F1798476618O1797204822X1798900518",
       "upstream": "https://download.osgeo.org/proj/",
       "size": "430M",
       "desc": "PROJ · 排列、网格及离散，官方稳定源码发行",
@@ -12009,7 +12009,7 @@
     {
       "cname": "project-chrono",
       "url": "/scientific/project-chrono",
-      "status": "S1798095676X1798489996",
+      "status": "S1798490014X1798884334",
       "upstream": "https://github.com/projectchrono/chrono",
       "size": "3.7G",
       "desc": "Project Chrono · 流体与多物理场，官方版本化源码发行",
@@ -12019,7 +12019,7 @@
       "cname": "prometheus",
       "url": "/github-release/prometheus/prometheus",
       "desc": "prometheus/prometheus 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "prrte",
@@ -12052,7 +12052,7 @@
       "cname": "pushgateway",
       "url": "/github-release/prometheus/pushgateway",
       "desc": "prometheus/pushgateway 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "pybind11",
@@ -12066,7 +12066,7 @@
     {
       "cname": "pykaos",
       "url": "/ai-infra/moonshotai/pykaos",
-      "status": "S1798077430X1798465690",
+      "status": "S1798465697X1798853957",
       "upstream": "https://github.com/MoonshotAI/pykaos.git",
       "size": "156K",
       "desc": "pykaos · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -12075,7 +12075,7 @@
     {
       "cname": "pypi",
       "url": "/pypi",
-      "status": "S1798317400X1798403800",
+      "status": "S1798492203X1798578603",
       "upstream": "https://pypi.org/",
       "size": "unknown",
       "desc": "Python 软件包索引源",
@@ -12085,12 +12085,12 @@
       "cname": "python-build-standalone",
       "url": "/github-release/astral-sh/python-build-standalone",
       "desc": "astral-sh/python-build-standalone 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "pytorch-accelerator-ascend",
       "url": "/ai-infra/pytorch-accelerator-ascend",
-      "status": "S1798077358X1798465438",
+      "status": "S1798465447X1798853527",
       "upstream": "https://gitcode.com/Ascend/pytorch",
       "size": "unknown",
       "desc": "PyTorch Ascend (torch_npu) · 核心框架，torch_npu 官方稳定轮子和源码",
@@ -12126,7 +12126,7 @@
     {
       "cname": "quantum-espresso",
       "url": "/scientific/quantum-espresso",
-      "status": "S1797990735X1798406415",
+      "status": "S1798406420X1798822100",
       "upstream": "https://gitlab.com/QEF/q-e",
       "size": "2.2G",
       "desc": "材料模拟软件 Quantum ESPRESSO 的正式版本主仓源码包",
@@ -12162,7 +12162,7 @@
     {
       "cname": "qwen-audio",
       "url": "/ai-infra/qwenlm/qwen-audio",
-      "status": "S1798058709X1798440609",
+      "status": "S1798440616X1798822516",
       "upstream": "https://github.com/QwenLM/Qwen-Audio.git",
       "size": "26M",
       "desc": "Qwen-Audio · Qwen，官方 Git 源码、公开分支与标签",
@@ -12198,7 +12198,7 @@
     {
       "cname": "qwen-code-examples",
       "url": "/ai-infra/qwenlm/qwen-code-examples",
-      "status": "S1798088227X1798480027",
+      "status": "S1798480036X1798871836",
       "upstream": "https://github.com/QwenLM/qwen-code-examples.git",
       "size": "6.8M",
       "desc": "qwen-code-examples · Qwen，官方 Git 源码、公开分支与标签",
@@ -12279,7 +12279,7 @@
     {
       "cname": "qwen-live-harness",
       "url": "/ai-infra/qwenlm/qwen-live-harness",
-      "status": "S1798078513X1798467133",
+      "status": "S1798467142X1798855762",
       "upstream": "https://github.com/QwenLM/Qwen-Live-Harness.git",
       "size": "9.7M",
       "desc": "Qwen-Live-Harness · Qwen，官方 Git 源码、公开分支与标签",
@@ -12306,7 +12306,7 @@
     {
       "cname": "qwen-robotmanip",
       "url": "/ai-infra/qwenlm/qwen-robotmanip",
-      "status": "S1798061274X1798444014",
+      "status": "S1798444022X1798826762",
       "upstream": "https://github.com/QwenLM/Qwen-RobotManip.git",
       "size": "48M",
       "desc": "Qwen-RobotManip · Qwen，官方 Git 源码、公开分支与标签",
@@ -12315,7 +12315,7 @@
     {
       "cname": "qwen-robotnav",
       "url": "/ai-infra/qwenlm/qwen-robotnav",
-      "status": "S1798099281X1798475121",
+      "status": "S1798475126X1798850966",
       "upstream": "https://github.com/QwenLM/Qwen-RobotNav.git",
       "size": "23M",
       "desc": "Qwen-RobotNav · Qwen，官方 Git 源码、公开分支与标签",
@@ -12324,7 +12324,7 @@
     {
       "cname": "qwen-vl",
       "url": "/ai-infra/qwenlm/qwen-vl",
-      "status": "S1798050859X1798422319",
+      "status": "S1798422331X1798793791",
       "upstream": "https://github.com/QwenLM/Qwen-VL.git",
       "size": "27M",
       "desc": "Qwen-VL · Qwen，官方 Git 源码、公开分支与标签",
@@ -12333,7 +12333,7 @@
     {
       "cname": "qwen-vla",
       "url": "/ai-infra/qwenlm/qwen-vla",
-      "status": "S1798073398X1798460158",
+      "status": "S1798460168X1798846928",
       "upstream": "https://github.com/QwenLM/Qwen-VLA.git",
       "size": "110M",
       "desc": "Qwen-VLA · Qwen，官方 Git 源码、公开分支与标签",
@@ -12360,7 +12360,7 @@
     {
       "cname": "qwen2-audio",
       "url": "/ai-infra/qwenlm/qwen2-audio",
-      "status": "S1798096236X1798490736",
+      "status": "S1798490741X1798885241",
       "upstream": "https://github.com/QwenLM/Qwen2-Audio.git",
       "size": "2.4M",
       "desc": "Qwen2-Audio · Qwen，官方 Git 源码、公开分支与标签",
@@ -12405,7 +12405,7 @@
     {
       "cname": "qwen3-asr-toolkit",
       "url": "/ai-infra/qwenlm/qwen3-asr-toolkit",
-      "status": "S1798066656X1798451196",
+      "status": "S1798451201X1798835741",
       "upstream": "https://github.com/QwenLM/Qwen3-ASR-Toolkit.git",
       "size": "2.2M",
       "desc": "Qwen3-ASR-Toolkit · Qwen，官方 Git 源码、公开分支与标签",
@@ -12441,7 +12441,7 @@
     {
       "cname": "qwen3-tts",
       "url": "/ai-infra/qwenlm/qwen3-tts",
-      "status": "S1798039085X1798409345",
+      "status": "S1798409350X1798779610",
       "upstream": "https://github.com/QwenLM/Qwen3-TTS.git",
       "size": "7.0M",
       "desc": "Qwen3-TTS · Qwen，官方 Git 源码、公开分支与标签",
@@ -12450,7 +12450,7 @@
     {
       "cname": "qwen3-vl",
       "url": "/ai-infra/qwenlm/qwen3-vl",
-      "status": "S1798058211X1798436752",
+      "status": "S1798436761X1798815302",
       "upstream": "https://github.com/QwenLM/Qwen3-VL.git",
       "size": "135M",
       "desc": "Qwen3-VL · Qwen，官方 Git 源码、公开分支与标签",
@@ -12477,7 +12477,7 @@
     {
       "cname": "qwq",
       "url": "/ai-infra/qwenlm/qwq",
-      "status": "S1798033716X1798407336",
+      "status": "S1798407340X1798780960",
       "upstream": "https://github.com/QwenLM/QwQ.git",
       "size": "612K",
       "desc": "QwQ · Qwen，官方 Git 源码、公开分支与标签",
@@ -12486,16 +12486,16 @@
     {
       "cname": "radxa-deb",
       "url": "/radxa-deb",
-      "status": "S1798384903X1798471303",
+      "status": "S1798471408X1798557808",
       "upstream": "rsync://rsync.radxa.com/radxa/radxa-deb/",
-      "size": "51.27G",
+      "size": "51.63G",
       "desc": "Radxa 开发板的 DEB 软件包",
       "help": "/help/radxa-deb/"
     },
     {
       "cname": "raja",
       "url": "/hpc/raja",
-      "status": "S1798071102X1798457202",
+      "status": "S1798457217X1798843317",
       "upstream": "https://github.com/LLNL/RAJA",
       "size": "397M",
       "desc": "RAJA · 编译构建及部署，稳定官方 Release 作者源码附件",
@@ -12505,12 +12505,12 @@
       "cname": "rars",
       "url": "/github-release/TheThirdOne/rars",
       "desc": "TheThirdOne/rars 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "raspberry-pi-os-images",
       "url": "/raspberry-pi-os-images",
-      "status": "S1798318936X1798405336",
+      "status": "S1798491931X1798578331",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/raspberry-pi-os-images/",
       "size": "704.80G",
       "desc": "Raspberry Pi OS 和相关设备的系统镜像",
@@ -12519,7 +12519,7 @@
     {
       "cname": "raspberrypi",
       "url": "/raspberrypi",
-      "status": "S1798333298X1798419698",
+      "status": "S1798419991X1798506391",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/raspberrypi/",
       "size": "904.37G",
       "desc": "Raspberry Pi 的固件、内核和附加软件包",
@@ -12537,7 +12537,7 @@
     {
       "cname": "ray",
       "url": "/ai-infra/ray",
-      "status": "S1798039199X1798450139",
+      "status": "S1798450158X1798861098",
       "upstream": "https://github.com/ray-project/ray",
       "size": "160M",
       "desc": "Ray · 部署与资源，上游稳定源码与官方发行附件",
@@ -12565,7 +12565,7 @@
       "cname": "reacnetgenerator",
       "url": "/github-release/deepmodeling/reacnetgenerator",
       "desc": "deepmodeling/reacnetgenerator 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "realvideo",
@@ -12598,24 +12598,24 @@
       "cname": "rid-kit",
       "url": "/github-release/deepmodeling/rid-kit",
       "desc": "deepmodeling/rid-kit 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rime-frost",
       "url": "/github-release/gaboolic/rime-frost",
       "desc": "gaboolic/rime-frost 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rime-ice",
       "url": "/github-release/iDvel/rime-ice",
       "desc": "iDvel/rime-ice 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rocky",
       "url": "/rocky",
-      "status": "S1798320377X1798406777",
+      "status": "S1798493262X1798579662",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/rocky/",
       "size": "3.59T",
       "desc": "Rocky Linux 安装镜像及 BaseOS、AppStream 等软件包",
@@ -12624,7 +12624,7 @@
     {
       "cname": "roms",
       "url": "/scientific/roms",
-      "status": "S1798041474X1798417614",
+      "status": "S1798417643X1798793784",
       "upstream": "https://github.com/myroms/roms.git",
       "size": "33M",
       "desc": "ROMS 区域海洋模型的官方 Git 分支、标签与提交历史",
@@ -12633,7 +12633,7 @@
     {
       "cname": "rpc-bench",
       "url": "/ai-infra/zai-org/rpc-bench",
-      "status": "S1798089157X1798481317",
+      "status": "S1798481324X1798873484",
       "upstream": "https://github.com/zai-org/RPC-Bench.git",
       "size": "24M",
       "desc": "RPC-Bench · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -12642,7 +12642,7 @@
     {
       "cname": "rpmfusion",
       "url": "/rpmfusion",
-      "status": "S1798321613X1798408013",
+      "status": "S1798494454X1798580854",
       "upstream": "rsync://download1.rpmfusion.org/rpmfusion/",
       "size": "170.95G",
       "desc": "RPM Fusion 提供了一些 Fedora Project 和 Red Hat 不包含的软件",
@@ -12652,37 +12652,37 @@
       "cname": "rubyinstaller2",
       "url": "/github-release/oneclick/rubyinstaller2",
       "desc": "oneclick/rubyinstaller2 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rufus",
       "url": "/github-release/pbatard/rufus",
       "desc": "pbatard/rufus 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rust-analyzer",
       "url": "/github-release/rust-analyzer/rust-analyzer",
       "desc": "rust-analyzer/rust-analyzer 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rustdesk",
       "url": "/github-release/rustdesk/rustdesk",
       "desc": "rustdesk/rustdesk 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "rustup",
       "url": "/rustup",
-      "status": "S1798357514X1798400714",
+      "status": "S1798487550X1798530750",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/rustup/",
-      "size": "559.48G"
+      "size": "595.54G"
     },
     {
       "cname": "safetensors",
       "url": "/ai-infra/safetensors",
-      "status": "S1798091908X1798466068",
+      "status": "S1798466084X1798840244",
       "upstream": "https://github.com/huggingface/safetensors",
       "size": "2.8M",
       "desc": "Safetensors · 推理插件与格式，上游稳定源码发行镜像",
@@ -12700,7 +12700,7 @@
     {
       "cname": "salome",
       "url": "/scientific/salome",
-      "status": "S1798092384X1798463364",
+      "status": "S1798463370X1798834350",
       "upstream": "https://www.salome-platform.org/?page_id=2430",
       "size": "unknown",
       "desc": "SALOME · 网格与可视化，官方源码及多平台发行附件",
@@ -12710,7 +12710,7 @@
       "cname": "Sarasa-Gothic",
       "url": "/github-release/be5invis/Sarasa-Gothic",
       "desc": "be5invis/Sarasa-Gothic 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "scail",
@@ -12724,7 +12724,7 @@
     {
       "cname": "scail-2",
       "url": "/ai-infra/zai-org/scail-2",
-      "status": "S1798027874X1798399514",
+      "status": "S1798399529X1798771170",
       "upstream": "https://github.com/zai-org/SCAIL-2.git",
       "size": "201M",
       "desc": "SCAIL-2 · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -12778,7 +12778,7 @@
     {
       "cname": "scotch",
       "url": "/hpc/scotch",
-      "status": "S1798075712X1798461272",
+      "status": "S1798461289X1798846849",
       "upstream": "https://gitlab.inria.fr/scotch/scotch",
       "size": "8.3M",
       "desc": "Scotch / PT-Scotch · 排列、网格及离散，官方稳定源码发行",
@@ -12788,7 +12788,7 @@
       "cname": "SecRandom",
       "url": "/github-release/SECTL/SecRandom",
       "desc": "SECTL/SecRandom 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "seissol",
@@ -12812,30 +12812,30 @@
       "cname": "semeru11-binaries",
       "url": "/github-release/ibmruntimes/semeru11-binaries",
       "desc": "ibmruntimes/semeru11-binaries 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "semeru17-binaries",
       "url": "/github-release/ibmruntimes/semeru17-binaries",
       "desc": "ibmruntimes/semeru17-binaries 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "semeru21-binaries",
       "url": "/github-release/ibmruntimes/semeru21-binaries",
       "desc": "ibmruntimes/semeru21-binaries 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "semeru8-binaries",
       "url": "/github-release/ibmruntimes/semeru8-binaries",
       "desc": "ibmruntimes/semeru8-binaries 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "sentencepiece",
       "url": "/ai-infra/sentencepiece",
-      "status": "S1798115628X1798492488",
+      "status": "S1798492506X1798869366",
       "upstream": "https://github.com/google/sentencepiece",
       "size": "273M",
       "desc": "SentencePiece · 推理插件与格式，上游稳定源码发行镜像",
@@ -12845,12 +12845,12 @@
       "cname": "server",
       "url": "/github-release/screego/server",
       "desc": "screego/server 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "sglang",
       "url": "/ai-infra/sglang",
-      "status": "S1798058998X1798441018",
+      "status": "S1798441026X1798823046",
       "upstream": "https://github.com/sgl-project/sglang",
       "size": "unknown",
       "desc": "SGLang · 推理引擎，稳定源码和稳定专用索引镜像",
@@ -12869,7 +12869,7 @@
       "cname": "singularity",
       "url": "/github-release/sylabs/singularity",
       "desc": "sylabs/singularity 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "slate",
@@ -12911,13 +12911,13 @@
       "cname": "smiley-sans",
       "url": "/github-release/atelier-anchor/smiley-sans",
       "desc": "atelier-anchor/smiley-sans 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "snmp_exporter",
       "url": "/github-release/prometheus/snmp_exporter",
       "desc": "prometheus/snmp_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "spack",
@@ -12931,7 +12931,7 @@
     {
       "cname": "spdlog",
       "url": "/hpc/spdlog",
-      "status": "S1798031787X1798398387",
+      "status": "S1798398402X1798765003",
       "upstream": "https://github.com/gabime/spdlog",
       "size": "11M",
       "desc": "spdlog · 编译构建及部署，官方稳定源码标签发行",
@@ -12959,19 +12959,19 @@
       "cname": "speedtest-cli",
       "url": "/github-release/librespeed/speedtest-cli",
       "desc": "librespeed/speedtest-cli 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "spyder",
       "url": "/github-release/spyder-ide/spyder",
       "desc": "spyder-ide/spyder 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "squirrel",
       "url": "/github-release/rime/squirrel",
       "desc": "rime/squirrel 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "ssvae",
@@ -12995,19 +12995,19 @@
       "cname": "stackage-content",
       "url": "/github-release/commercialhaskell/stackage-content",
       "desc": "commercialhaskell/stackage-content 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "statsd_exporter",
       "url": "/github-release/prometheus/statsd_exporter",
       "desc": "prometheus/statsd_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "stellarium",
       "url": "/github-release/Stellarium/stellarium",
       "desc": "Stellarium/stellarium 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "su2",
@@ -13021,7 +13021,7 @@
     {
       "cname": "suitesparse",
       "url": "/hpc/suitesparse",
-      "status": "S1798081619X1798471259",
+      "status": "S1798471264X1798860904",
       "upstream": "https://github.com/DrTimothyAldenDavis/SuiteSparse/releases",
       "size": "unknown",
       "desc": "SuiteSparse · 线性代数与求解器，官方稳定源码标签发行",
@@ -13066,7 +13066,7 @@
     {
       "cname": "swan",
       "url": "/scientific/swan",
-      "status": "S1798055584X1798436464",
+      "status": "S1798436470X1798817350",
       "upstream": "https://swanmodel.sourceforge.io/download/download.htm",
       "size": "unknown",
       "desc": "SWAN · 气象气候与海洋，官方版本化源码发行",
@@ -13094,12 +13094,12 @@
       "cname": "Synergy-Binaries",
       "url": "/github-release/DEAKSoftware/Synergy-Binaries",
       "desc": "DEAKSoftware/Synergy-Binaries 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "sz3",
       "url": "/hpc/sz3",
-      "status": "S1798086196X1798477336",
+      "status": "S1798477354X1798868494",
       "upstream": "https://github.com/szcompressor/SZ3",
       "size": "67M",
       "desc": "SZ3 · 文件格式及数据 I/O，官方稳定源码发行",
@@ -13108,7 +13108,7 @@
     {
       "cname": "tailscale",
       "url": "/tailscale",
-      "status": "S1798359835X1798446235",
+      "status": "S1798446273X1798532673",
       "upstream": "https://syncd.zenkexi.com",
       "size": "unknown",
       "desc": "Tailscale stable 的 Debian、Ubuntu 软件包",
@@ -13127,7 +13127,7 @@
       "cname": "tbplas",
       "url": "/github-release/deepmodeling/tbplas",
       "desc": "deepmodeling/tbplas 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "tcsexam",
@@ -13141,7 +13141,7 @@
     {
       "cname": "tensorflow",
       "url": "/ai-infra/tensorflow",
-      "status": "F1798080950O1795999555X1798495970",
+      "status": "F1798496009O1795999555X1798911029",
       "upstream": "https://github.com/tensorflow/tensorflow",
       "size": "4.8G",
       "desc": "TensorFlow · 核心框架，上游稳定源码发行镜像",
@@ -13150,7 +13150,7 @@
     {
       "cname": "tensorrt-llm",
       "url": "/ai-infra/tensorrt-llm",
-      "status": "S1798039820X1798399820",
+      "status": "S1798399831X1798759831",
       "upstream": "https://github.com/NVIDIA/TensorRT-LLM",
       "size": "unknown",
       "desc": "TensorRT-LLM · 推理引擎，上游稳定源码与官方发行附件",
@@ -13160,7 +13160,7 @@
       "cname": "texstudio",
       "url": "/github-release/texstudio-org/texstudio",
       "desc": "texstudio-org/texstudio 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "thunderkittens",
@@ -13247,7 +13247,7 @@
       "cname": "touying-lzu",
       "url": "/github-release/touying-lzu",
       "desc": "touying-lzu 的 GitHub Releases 发行附件",
-      "status": "S1798379829X1798466229"
+      "status": "S1798466262X1798552662"
     },
     {
       "cname": "trilinos",
@@ -13288,7 +13288,7 @@
     {
       "cname": "ubuntu",
       "url": "/ubuntu",
-      "status": "S1798394516X1798416116",
+      "status": "S1798493126X1798514726",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/ubuntu/",
       "size": "6.31T",
       "desc": "流行的 Linux 发行版 Ubuntu 的安装镜像和官方软件包仓库",
@@ -13297,7 +13297,7 @@
     {
       "cname": "ubuntu-cdimage",
       "url": "/ubuntu-cdimage",
-      "status": "F1798394728O1796064929X1798481128",
+      "status": "F1798482047O1796064929X1798568447",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/",
       "size": "unknown",
       "desc": "Ubuntu 及 Ubuntu 衍生版各版本安装镜像",
@@ -13306,7 +13306,7 @@
     {
       "cname": "ubuntu-cloud-images",
       "url": "/ubuntu-cloud-images",
-      "status": "S1798386011X1798472411",
+      "status": "S1798472478X1798558878",
       "upstream": "rsync://cloud-images.ubuntu.com/cloud-images/",
       "size": "1.84T",
       "desc": "适用于公有云的 Ubuntu 安装镜像",
@@ -13315,16 +13315,16 @@
     {
       "cname": "ubuntu-ports",
       "url": "/ubuntu-ports",
-      "status": "S1798347832X1798434232",
+      "status": "S1798451977X1798538377",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/",
-      "size": "6.96T",
+      "size": "6.97T",
       "desc": "armhf, arm64 以及 powerpc 等平台的 Ubuntu 软件仓库",
       "help": "/help/ubuntu-ports/"
     },
     {
       "cname": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798381652X1798468052",
+      "status": "S1798468073X1798554473",
       "upstream": "rsync://rsync.releases.ubuntu.com/releases/",
       "size": "100.27G",
       "desc": "包含近几年发行的 Ubuntu 的镜像",
@@ -13333,7 +13333,7 @@
     {
       "cname": "ubuntukylin",
       "url": "/ubuntukylin",
-      "status": "S1798363879X1798450279",
+      "status": "S1798450284X1798536684",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntukylin/",
       "size": "5.23G",
       "desc": "优麒麟附加软件包仓库",
@@ -13342,7 +13342,7 @@
     {
       "cname": "ubuntukylin-cdimage",
       "url": "/ubuntukylin-cdimage",
-      "status": "S1798310902X1798397302",
+      "status": "S1798484076X1798570476",
       "upstream": "rsync://mirrors.nju.edu.cn/ubuntukylin-cdimage/",
       "size": "45.48G",
       "desc": "优麒麟各版本的系统安装文件",
@@ -13360,7 +13360,7 @@
     {
       "cname": "udunits",
       "url": "/hpc/udunits",
-      "status": "S1798063505X1798468385",
+      "status": "S1798468388X1798873268",
       "upstream": "https://downloads.unidata.ucar.edu/udunits/",
       "size": "unknown",
       "desc": "UDUNITS-2 · FFT 与通用数值，官方稳定源码发行",
@@ -13396,7 +13396,7 @@
     {
       "cname": "vapor",
       "url": "/scientific/vapor",
-      "status": "S1797984814X1798415254",
+      "status": "S1798415265X1798845705",
       "upstream": "https://github.com/NCAR/VAPOR",
       "size": "3.1M",
       "desc": "VAPOR · 网格与可视化，官方多平台安装发行附件",
@@ -13406,7 +13406,7 @@
       "cname": "Ventoy",
       "url": "/github-release/ventoy/Ventoy",
       "desc": "多系统启动盘制作工具，提供 Ventoy 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "verl",
@@ -13420,7 +13420,7 @@
     {
       "cname": "virtualbox",
       "url": "/virtualbox",
-      "status": "S1798382275X1798468675",
+      "status": "S1798468703X1798555103",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/virtualbox/",
       "size": "261.66G",
       "desc": "Oracle 的开源的 x86 架构虚拟机",
@@ -13429,7 +13429,7 @@
     {
       "cname": "vision2web",
       "url": "/ai-infra/zai-org/vision2web",
-      "status": "S1798064899X1798448959",
+      "status": "S1798448965X1798833025",
       "upstream": "https://github.com/zai-org/Vision2Web.git",
       "size": "4.1M",
       "desc": "Vision2Web · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -13456,7 +13456,7 @@
     {
       "cname": "visualglm-6b",
       "url": "/ai-infra/zai-org/visualglm-6b",
-      "status": "S1798111391X1798488551",
+      "status": "S1798488559X1798865719",
       "upstream": "https://github.com/zai-org/VisualGLM-6B.git",
       "size": "19M",
       "desc": "VisualGLM-6B · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -13483,7 +13483,7 @@
     {
       "cname": "vllm-gaudi",
       "url": "/ai-infra/vllm-gaudi",
-      "status": "S1798087881X1798479501",
+      "status": "S1798479515X1798871135",
       "upstream": "https://github.com/vllm-project/vllm-gaudi.git",
       "size": "22M",
       "desc": "vLLM Gaudi · 推理引擎，官方 Git 源码、公开分支与标签",
@@ -13493,7 +13493,7 @@
       "cname": "VSCodium",
       "url": "/github-release/VSCodium/vscodium",
       "desc": "VSCodium/vscodium 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "vtk",
@@ -13507,7 +13507,7 @@
     {
       "cname": "walle",
       "url": "/ai-infra/moonshotai/walle",
-      "status": "S1798094842X1798470322",
+      "status": "S1798470326X1798845806",
       "upstream": "https://github.com/MoonshotAI/walle.git",
       "size": "14M",
       "desc": "walle · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -13526,12 +13526,12 @@
       "cname": "weasel",
       "url": "/github-release/rime/weasel",
       "desc": "rime/weasel 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "webglm",
       "url": "/ai-infra/zai-org/webglm",
-      "status": "S1798079543X1798453523",
+      "status": "S1798453531X1798827511",
       "upstream": "https://github.com/THUDM/WebGLM.git",
       "size": "6.4M",
       "desc": "WebGLM · GLM · Z.ai，官方 Git 源码、公开分支与标签",
@@ -13549,7 +13549,7 @@
     {
       "cname": "wepe",
       "url": "/wepe",
-      "status": "S1798346764X1798433164",
+      "status": "S1798433172X1798519572",
       "upstream": "https://mirrors.sdu.edu.cn/wepe/",
       "size": "unknown",
       "desc": "微 PE 工具箱的发布安装文件",
@@ -13567,7 +13567,7 @@
     {
       "cname": "wgrib2",
       "url": "/scientific/wgrib2",
-      "status": "S1798060049X1798442429",
+      "status": "S1798442432X1798824812",
       "upstream": "https://github.com/NOAA-EMC/wgrib2",
       "size": "unknown",
       "desc": "wgrib2 · 气象数据处理，官方版本化源码发行",
@@ -13586,18 +13586,18 @@
       "cname": "windows_exporter",
       "url": "/github-release/prometheus-community/windows_exporter",
       "desc": "prometheus-community/windows_exporter 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "winlibs_mingw",
       "url": "/github-release/brechtsanders/winlibs_mingw",
       "desc": "brechtsanders/winlibs_mingw 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "wireshark",
       "url": "/wireshark",
-      "status": "S1798348473X1798434873",
+      "status": "S1798434913X1798521313",
       "upstream": "https://www.wireshark.org/download/",
       "size": "unknown"
     },
@@ -13613,7 +13613,7 @@
     {
       "cname": "worldvqa",
       "url": "/ai-infra/moonshotai/worldvqa",
-      "status": "S1798057568X1798429508",
+      "status": "S1798429517X1798801458",
       "upstream": "https://github.com/MoonshotAI/WorldVQA.git",
       "size": "6.6M",
       "desc": "WorldVQA · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -13640,7 +13640,7 @@
     {
       "cname": "ww3",
       "url": "/scientific/ww3",
-      "status": "S1798099298X1798494818",
+      "status": "S1798494823X1798890343",
       "upstream": "https://github.com/NOAA-EMC/WW3",
       "size": "101M",
       "desc": "WAVEWATCH III · 气象气候与海洋，官方版本化源码发行",
@@ -13676,7 +13676,7 @@
     {
       "cname": "xtb",
       "url": "/scientific/xtb",
-      "status": "S1798119007X1798480687",
+      "status": "S1798480702X1798842382",
       "upstream": "https://github.com/grimme-lab/xtb",
       "size": "15M",
       "desc": "xTB · 分子模拟与材料，官方源码及多平台发行附件",
@@ -13694,7 +13694,7 @@
     {
       "cname": "yaml-cpp",
       "url": "/hpc/yaml-cpp",
-      "status": "S1798092751X1798486051",
+      "status": "S1798486070X1798879371",
       "upstream": "https://github.com/jbeder/yaml-cpp",
       "size": "14M",
       "desc": "yaml-cpp · 编译构建及部署，官方稳定源码标签发行",
@@ -13730,7 +13730,7 @@
     {
       "cname": "zerotier",
       "url": "/zerotier",
-      "status": "S1798314596X1798400996",
+      "status": "S1798487498X1798573898",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/zerotier/",
       "size": "10.08G",
       "desc": "ZeroTier 的 DEB、RPM 及独立发行文件",
@@ -13740,7 +13740,7 @@
       "cname": "Zettlr",
       "url": "/github-release/Zettlr/Zettlr",
       "desc": "Zettlr/Zettlr 的 GitHub Releases 发行附件",
-      "status": "S1798373270X1798459670"
+      "status": "S1798460273X1798546673"
     },
     {
       "cname": "zfp",
@@ -13754,7 +13754,7 @@
     {
       "cname": "zoltan",
       "url": "/hpc/zoltan",
-      "status": "S1798056326X1798437507",
+      "status": "S1798437512X1798818692",
       "upstream": "https://github.com/sandialabs/Zoltan/releases",
       "size": "unknown",
       "desc": "Zoltan · 排列、网格及离散，官方稳定源码标签发行",
@@ -13763,21 +13763,21 @@
     {
       "cname": "zsh-autocomplete",
       "url": "/zsh-autocomplete",
-      "status": "S1798381729X1798468129",
+      "status": "S1798468145X1798554545",
       "upstream": "https://github.com/marlonrichert/zsh-autocomplete",
       "size": "unknown"
     },
     {
       "cname": "zsh-autosuggestions",
       "url": "/zsh-autosuggestions",
-      "status": "S1798381867X1798468267",
+      "status": "S1798468283X1798554683",
       "upstream": "https://github.com/zsh-users/zsh-autosuggestions",
       "size": "unknown"
     },
     {
       "cname": "zsh-kimi-cli",
       "url": "/ai-infra/moonshotai/zsh-kimi-cli",
-      "status": "S1798094030X1798487691",
+      "status": "S1798487695X1798881355",
       "upstream": "https://github.com/MoonshotAI/zsh-kimi-cli.git",
       "size": "108K",
       "desc": "zsh-kimi-cli · Kimi · MoonshotAI，官方 Git 源码、公开分支与标签",
@@ -13786,7 +13786,7 @@
     {
       "cname": "zsh-syntax-highlighting",
       "url": "/zsh-syntax-highlighting",
-      "status": "S1798381782X1798468182",
+      "status": "S1798468199X1798554599",
       "upstream": "https://github.com/zsh-users/zsh-syntax-highlighting",
       "size": "unknown"
     },
