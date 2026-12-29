@@ -1,29 +1,167 @@
 {
   "site": {
     "url": "https://mirrors.njtech.edu.cn",
+    "logo": "https://mirrors.njtech.edu.cn/.mirrorz/logo.svg",
+    "logo_darkmode": "https://mirrors.njtech.edu.cn/.mirrorz/logo_darkmode.svg",
     "abbr": "NJTech",
-    "name": "南京工业大学开源软件镜像站"
+    "name": "南京工业大学开源软件镜像站",
+    "homepage": "https://mirrors.njtech.edu.cn",
+    "email": "mars@njtech.edu.cn",
+    "disk": "5.48 TiB / 59.00 TiB",
+    "version": 1.7,
+    "note": "南京工业大学开源软件镜像站（校内教育网高速本地镜像 + 扩展仓库校内无缓存流式反代 / 校外 302 分流；MirrorZ 302 仅面向南工大校内教育网段开放）。",
+    "big": "/archlinux/iso/latest/archlinux-x86_64.iso"
   },
   "info": [
     {
-      "distro": "centos",
+      "distro": "Adoptium JDK",
+      "category": "app",
+      "urls": [
+        {
+          "name": "Temurin 25 [25.0.5.1_2] (Windows/x86_64, msi)",
+          "url": "/Adoptium/25/jdk/x64/windows/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.msi"
+        },
+        {
+          "name": "Temurin 25 [25.0.5.1_2] (Linux/x86_64, tar.gz)",
+          "url": "/Adoptium/25/jdk/x64/linux/OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz"
+        },
+        {
+          "name": "Temurin 25 [25.0.5.1_2] (Linux/aarch64, tar.gz)",
+          "url": "/Adoptium/25/jdk/aarch64/linux/OpenJDK25U-jdk_aarch64_linux_hotspot_25.0.5.1_2.tar.gz"
+        },
+        {
+          "name": "Temurin 25 [25.0.5.1_2] (macOS/arm64, pkg)",
+          "url": "/Adoptium/25/jdk/aarch64/mac/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.5.1_2.pkg"
+        },
+        {
+          "name": "Temurin 25 [25.0.5.1_2] (macOS/x86_64, pkg)",
+          "url": "/Adoptium/25/jdk/x64/mac/OpenJDK25U-jdk_x64_mac_hotspot_25.0.5.1_2.pkg"
+        },
+        {
+          "name": "Temurin 21 [21.0.13.1_2] (Windows/x86_64, msi)",
+          "url": "/Adoptium/21/jdk/x64/windows/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.msi"
+        },
+        {
+          "name": "Temurin 21 [21.0.12.1_1] (Windows/arm64, msi)",
+          "url": "/Adoptium/21/jdk/aarch64/windows/OpenJDK21U-jdk_aarch64_windows_hotspot_21.0.12.1_1.msi"
+        },
+        {
+          "name": "Temurin 21 [21.0.13.1_2] (Linux/x86_64, tar.gz)",
+          "url": "/Adoptium/21/jdk/x64/linux/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz"
+        },
+        {
+          "name": "Temurin 21 [21.0.13.1_2] (Linux/aarch64, tar.gz)",
+          "url": "/Adoptium/21/jdk/aarch64/linux/OpenJDK21U-jdk_aarch64_linux_hotspot_21.0.13.1_2.tar.gz"
+        },
+        {
+          "name": "Temurin 21 [21.0.13.1_2] (macOS/arm64, pkg)",
+          "url": "/Adoptium/21/jdk/aarch64/mac/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.pkg"
+        },
+        {
+          "name": "Temurin 21 [21.0.13.1_2] (macOS/x86_64, pkg)",
+          "url": "/Adoptium/21/jdk/x64/mac/OpenJDK21U-jdk_x64_mac_hotspot_21.0.13.1_2.pkg"
+        },
+        {
+          "name": "Temurin 17 [17.0.21.1_2] (Windows/x86_64, msi)",
+          "url": "/Adoptium/17/jdk/x64/windows/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.msi"
+        },
+        {
+          "name": "Temurin 17 [17.0.21.1_2] (Linux/x86_64, tar.gz)",
+          "url": "/Adoptium/17/jdk/x64/linux/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz"
+        },
+        {
+          "name": "Temurin 17 [17.0.21.1_2] (Linux/aarch64, tar.gz)",
+          "url": "/Adoptium/17/jdk/aarch64/linux/OpenJDK17U-jdk_aarch64_linux_hotspot_17.0.21.1_2.tar.gz"
+        },
+        {
+          "name": "Temurin 17 [17.0.21.1_2] (macOS/arm64, pkg)",
+          "url": "/Adoptium/17/jdk/aarch64/mac/OpenJDK17U-jdk_aarch64_mac_hotspot_17.0.21.1_2.pkg"
+        },
+        {
+          "name": "Temurin 17 [17.0.21.1_2] (macOS/x86_64, pkg)",
+          "url": "/Adoptium/17/jdk/x64/mac/OpenJDK17U-jdk_x64_mac_hotspot_17.0.21.1_2.pkg"
+        },
+        {
+          "name": "Temurin 8 [8] (Windows/x86_64, msi)",
+          "url": "/Adoptium/8/jdk/x64/windows/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi"
+        },
+        {
+          "name": "Temurin 8 [8] (Linux/x86_64, tar.gz)",
+          "url": "/Adoptium/8/jdk/x64/linux/OpenJDK8U-jdk_x64_linux_hotspot_8u514b01.tar.gz"
+        },
+        {
+          "name": "Temurin 8 [8] (Linux/aarch64, tar.gz)",
+          "url": "/Adoptium/8/jdk/aarch64/linux/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz"
+        },
+        {
+          "name": "Temurin 8 [8] (macOS/x86_64, pkg)",
+          "url": "/Adoptium/8/jdk/x64/mac/OpenJDK8U-jdk_x64_mac_hotspot_8u514b01.pkg"
+        }
+      ]
+    },
+    {
+      "distro": "archlinux",
       "category": "os",
       "urls": [
         {
-          "name": "7 (x86_64, DVD)",
-          "url": "/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-DVD-2009.iso"
+          "name": "2026.12.01 (x86_64, ISO)",
+          "url": "/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso"
+        }
+      ]
+    },
+    {
+      "distro": "archlinuxarm",
+      "category": "os",
+      "urls": [
+        {
+          "name": "latest (aarch64, Generic)",
+          "url": "/archlinuxarm/os/ArchLinuxARM-aarch64-latest.tar.gz"
         },
         {
-          "name": "7 (x86_64, Everything)",
-          "url": "/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2009.iso"
+          "name": "latest (aarch64, Raspberry Pi)",
+          "url": "/archlinuxarm/os/ArchLinuxARM-rpi-aarch64-latest.tar.gz"
         },
         {
-          "name": "7 (x86_64, Minimal)",
-          "url": "/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Minimal-2009.iso"
+          "name": "latest (armv7, Generic)",
+          "url": "/archlinuxarm/os/ArchLinuxARM-armv7-latest.tar.gz"
+        }
+      ]
+    },
+    {
+      "distro": "Blender",
+      "category": "app",
+      "urls": [
+        {
+          "name": "Blender 5.3.1 (Windows/x86_64, msi)",
+          "url": "/blender/release/Blender5.3/blender-5.3.1-windows-x64.msi"
         },
         {
-          "name": "7 (x86_64, NetInstall)",
-          "url": "/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-NetInstall-2009.iso"
+          "name": "Blender 5.3.1 (Windows/arm64, msi)",
+          "url": "/blender/release/Blender5.3/blender-5.3.1-windows-arm64.msi"
+        },
+        {
+          "name": "Blender 5.3.1 (Linux/x86_64, tar.xz)",
+          "url": "/blender/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz"
+        },
+        {
+          "name": "Blender 5.3.1 (macOS/arm64, dmg)",
+          "url": "/blender/release/Blender5.3/blender-5.3.1-macos-arm64.dmg"
+        },
+        {
+          "name": "Blender 5.2.6 (Windows/x86_64, msi)",
+          "url": "/blender/release/Blender5.2/blender-5.2.6-windows-x64.msi"
+        },
+        {
+          "name": "Blender 5.2.6 (Windows/arm64, msi)",
+          "url": "/blender/release/Blender5.2/blender-5.2.6-windows-arm64.msi"
+        },
+        {
+          "name": "Blender 5.2.6 (Linux/x86_64, tar.xz)",
+          "url": "/blender/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz"
+        },
+        {
+          "name": "Blender 5.2.6 (macOS/arm64, dmg)",
+          "url": "/blender/release/Blender5.2/blender-5.2.6-macos-arm64.dmg"
         }
       ]
     },
@@ -32,150 +170,56 @@
       "category": "app",
       "urls": [
         {
-          "name": "Anaconda2 2019.10 (Linux/x86_64, sh)",
-          "url": "/anaconda/archive/Anaconda2-2019.10-Linux-x86_64.sh"
+          "name": "Anaconda3 2026.07-1 (Linux/x86_64, sh)",
+          "url": "/anaconda/archive/Anaconda3-2026.07-1-Linux-x86_64.sh"
         },
         {
-          "name": "Anaconda2 2019.10 (MacOSX/x86_64, pkg)",
-          "url": "/anaconda/archive/Anaconda2-2019.10-MacOSX-x86_64.pkg"
+          "name": "Anaconda3 2026.07-1 (Linux/aarch64, sh)",
+          "url": "/anaconda/archive/Anaconda3-2026.07-1-Linux-aarch64.sh"
         },
         {
-          "name": "Anaconda2 2019.10 (MacOSX/x86_64, sh)",
-          "url": "/anaconda/archive/Anaconda2-2019.10-MacOSX-x86_64.sh"
+          "name": "Anaconda3 2026.07-1 (Windows/x86_64, exe)",
+          "url": "/anaconda/archive/Anaconda3-2026.07-1-Windows-x86_64.exe"
         },
         {
-          "name": "Anaconda2 2019.10 (Windows/x86, exe)",
-          "url": "/anaconda/archive/Anaconda2-2019.10-Windows-x86.exe"
+          "name": "Anaconda3 2026.07-1 (MacOSX/arm64, pkg)",
+          "url": "/anaconda/archive/Anaconda3-2026.07-1-MacOSX-arm64.pkg"
         },
         {
-          "name": "Anaconda2 2019.10 (Windows/x86_64, exe)",
-          "url": "/anaconda/archive/Anaconda2-2019.10-Windows-x86_64.exe"
+          "name": "Anaconda3 2026.07-1 (MacOSX/arm64, sh)",
+          "url": "/anaconda/archive/Anaconda3-2026.07-1-MacOSX-arm64.sh"
         },
         {
-          "name": "Anaconda3 2022.05 (Linux/x86_64, sh)",
-          "url": "/anaconda/archive/Anaconda3-2022.05-Linux-x86_64.sh"
+          "name": "Miniconda3 latest (Linux/x86_64, sh)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-Linux-x86_64.sh"
         },
         {
-          "name": "Anaconda3 2022.05 (MacOSX/x86_64, pkg)",
-          "url": "/anaconda/archive/Anaconda3-2022.05-MacOSX-x86_64.pkg"
+          "name": "Miniconda3 latest (Linux/aarch64, sh)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-Linux-aarch64.sh"
         },
         {
-          "name": "Anaconda3 2022.05 (MacOSX/x86_64, sh)",
-          "url": "/anaconda/archive/Anaconda3-2022.05-MacOSX-x86_64.sh"
+          "name": "Miniconda3 latest (Windows/x86_64, exe)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-Windows-x86_64.exe"
         },
         {
-          "name": "Anaconda3 2022.05 (Windows/x86, exe)",
-          "url": "/anaconda/archive/Anaconda3-2022.05-Windows-x86.exe"
+          "name": "Miniconda3 latest (Windows/arm64, exe)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-Windows-arm64.exe"
         },
         {
-          "name": "Anaconda3 2022.05 (Windows/x86_64, exe)",
-          "url": "/anaconda/archive/Anaconda3-2022.05-Windows-x86_64.exe"
+          "name": "Miniconda3 latest (MacOSX/arm64, pkg)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-MacOSX-arm64.pkg"
         },
         {
-          "name": "Miniconda2 4.7.12.1 (Linux/x86_64, sh)",
-          "url": "/anaconda/miniconda/Miniconda2-4.7.12.1-Linux-x86_64.sh"
+          "name": "Miniconda3 latest (MacOSX/arm64, sh)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-MacOSX-arm64.sh"
         },
         {
-          "name": "Miniconda2 4.7.12.1 (MacOSX/x86_64, pkg)",
-          "url": "/anaconda/miniconda/Miniconda2-4.7.12.1-MacOSX-x86_64.pkg"
+          "name": "Miniconda3 latest (MacOSX/x86_64, pkg)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg"
         },
         {
-          "name": "Miniconda2 4.7.12.1 (MacOSX/x86_64, sh)",
-          "url": "/anaconda/miniconda/Miniconda2-4.7.12.1-MacOSX-x86_64.sh"
-        },
-        {
-          "name": "Miniconda2 4.7.12.1 (Windows/x86, exe)",
-          "url": "/anaconda/miniconda/Miniconda2-4.7.12.1-Windows-x86.exe"
-        },
-        {
-          "name": "Miniconda2 4.7.12.1 (Windows/x86_64, exe)",
-          "url": "/anaconda/miniconda/Miniconda2-4.7.12.1-Windows-x86_64.exe"
-        },
-        {
-          "name": "Miniconda3-py37 4.12.0 (Linux/x86_64, sh)",
-          "url": "/anaconda/miniconda/Miniconda3-py37_4.12.0-Linux-x86_64.sh"
-        },
-        {
-          "name": "Miniconda3-py37 4.12.0 (MacOSX/x86_64, pkg)",
-          "url": "/anaconda/miniconda/Miniconda3-py37_4.12.0-MacOSX-x86_64.pkg"
-        },
-        {
-          "name": "Miniconda3-py37 4.12.0 (MacOSX/x86_64, sh)",
-          "url": "/anaconda/miniconda/Miniconda3-py37_4.12.0-MacOSX-x86_64.sh"
-        },
-        {
-          "name": "Miniconda3-py37 4.12.0 (Windows/x86, exe)",
-          "url": "/anaconda/miniconda/Miniconda3-py37_4.12.0-Windows-x86.exe"
-        },
-        {
-          "name": "Miniconda3-py37 4.12.0 (Windows/x86_64, exe)",
-          "url": "/anaconda/miniconda/Miniconda3-py37_4.12.0-Windows-x86_64.exe"
-        },
-        {
-          "name": "Miniconda3-py38 4.12.0 (Linux/x86_64, sh)",
-          "url": "/anaconda/miniconda/Miniconda3-py38_4.12.0-Linux-x86_64.sh"
-        },
-        {
-          "name": "Miniconda3-py38 4.12.0 (MacOSX/x86_64, pkg)",
-          "url": "/anaconda/miniconda/Miniconda3-py38_4.12.0-MacOSX-x86_64.pkg"
-        },
-        {
-          "name": "Miniconda3-py38 4.12.0 (MacOSX/x86_64, sh)",
-          "url": "/anaconda/miniconda/Miniconda3-py38_4.12.0-MacOSX-x86_64.sh"
-        },
-        {
-          "name": "Miniconda3-py38 4.12.0 (Windows/x86, exe)",
-          "url": "/anaconda/miniconda/Miniconda3-py38_4.12.0-Windows-x86.exe"
-        },
-        {
-          "name": "Miniconda3-py38 4.12.0 (Windows/x86_64, exe)",
-          "url": "/anaconda/miniconda/Miniconda3-py38_4.12.0-Windows-x86_64.exe"
-        }
-      ]
-    },
-    {
-      "distro": "Dart SDK",
-      "category": "app",
-      "urls": [
-        {
-          "name": "2.18.1 (linux, arm)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-linux-arm-release.zip"
-        },
-        {
-          "name": "2.18.1 (linux, arm64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-linux-arm64-release.zip"
-        },
-        {
-          "name": "2.18.1 (linux, ia32)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-linux-ia32-release.zip"
-        },
-        {
-          "name": "2.18.1 (linux, riscv64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-linux-riscv64-release.zip"
-        },
-        {
-          "name": "2.18.1 (linux, x64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-linux-x64-release.zip"
-        },
-        {
-          "name": "2.18.1 (macos, arm64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-macos-arm64-release.zip"
-        },
-        {
-          "name": "2.18.1 (macos, x64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-macos-x64-release.zip"
-        },
-        {
-          "name": "2.18.1 (windows, arm64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-windows-arm64-release.zip"
-        },
-        {
-          "name": "2.18.1 (windows, ia32)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-windows-ia32-release.zip"
-        },
-        {
-          "name": "2.18.1 (windows, x64)",
-          "url": "/flutter/dart-archive/channels/stable/release/2.18.1/sdk/dartsdk-windows-x64-release.zip"
+          "name": "Miniconda3 latest (MacOSX/x86_64, sh)",
+          "url": "/anaconda/miniconda/Miniconda3-latest-MacOSX-x86_64.sh"
         }
       ]
     },
@@ -184,120 +228,562 @@
       "category": "os",
       "urls": [
         {
-          "name": "11.5.0 (amd64, DVD installer (Part 1))",
-          "url": "/debian-cd/current/amd64/iso-dvd/debian-11.5.0-amd64-DVD-1.iso"
+          "name": "13.8.0 (amd64, Network installer)",
+          "url": "/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with cinnamon)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-cinnamon.iso"
+          "name": "13.8.0 (amd64, DVD-1)",
+          "url": "/debian-cd/current/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with gnome)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-gnome.iso"
+          "name": "13.8.0 (arm64, Network installer)",
+          "url": "/debian-cd/current/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with kde)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-kde.iso"
+          "name": "13.8.0 (amd64, Live Gnome)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with lxde)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-lxde.iso"
+          "name": "13.8.0 (amd64, Live KDE)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with lxqt)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-lxqt.iso"
+          "name": "13.8.0 (amd64, Live XFCE)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with mate)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-mate.iso"
+          "name": "13.8.0 (amd64, Live Cinnamon)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with standard)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-standard.iso"
+          "name": "13.8.0 (amd64, Live Mate)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
         },
         {
-          "name": "11.5.0 (amd64, Live CD with xfce)",
-          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-11.5.0-amd64-xfce.iso"
+          "name": "13.8.0 (amd64, Live Lxqt)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxqt.iso"
         },
         {
-          "name": "11.5.0 (amd64, Network installer)",
-          "url": "/debian-cd/current/amd64/iso-cd/debian-11.5.0-amd64-netinst.iso"
+          "name": "13.8.0 (amd64, Live Lxde)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxde.iso"
         },
         {
-          "name": "11.5.0 (i386, DVD installer (Part 1))",
-          "url": "/debian-cd/current/i386/iso-dvd/debian-11.5.0-i386-DVD-1.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with cinnamon)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-cinnamon.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with gnome)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-gnome.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with kde)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-kde.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with lxde)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-lxde.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with lxqt)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-lxqt.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with mate)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-mate.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with standard)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-standard.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Live CD with xfce)",
-          "url": "/debian-cd/current-live/i386/iso-hybrid/debian-live-11.5.0-i386-xfce.iso"
-        },
-        {
-          "name": "11.5.0 (i386, Network installer)",
-          "url": "/debian-cd/current/i386/iso-cd/debian-11.5.0-i386-netinst.iso"
+          "name": "13.8.0 (amd64, Live Standard)",
+          "url": "/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-standard.iso"
         }
       ]
     },
     {
-      "distro": "Docker",
-      "category": "app",
+      "distro": "deepin",
+      "category": "os",
       "urls": [
         {
-          "name": "20.10.18 (Windows)",
-          "url": "/docker-ce/win/static/stable/x86_64/docker-20.10.18.zip"
+          "name": "25.3.0 (amd64, Desktop)",
+          "url": "/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
         },
         {
-          "name": "20.10.18 (macOS)",
-          "url": "/docker-ce/mac/static/stable/x86_64/docker-20.10.18.tgz"
+          "name": "25.3.0 (arm64, Desktop)",
+          "url": "/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
+        },
+        {
+          "name": "23.1 (amd64, Desktop)",
+          "url": "/deepin-cd/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+        },
+        {
+          "name": "23.1 (arm64, Desktop)",
+          "url": "/deepin-cd/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
         }
       ]
     },
     {
-      "distro": "Flutter SDK",
+      "distro": "Docker CLI",
       "category": "app",
       "urls": [
         {
-          "name": "3.3.2 (linux)",
-          "url": "/flutter/flutter_infra/releases/stable/linux/flutter_linux_3.3.2-stable.tar.xz"
+          "name": "Docker 29.10.2 (Windows/x86_64, zip)",
+          "url": "/docker-ce/win/static/stable/x86_64/docker-29.10.2.zip"
         },
         {
-          "name": "3.3.2 (macos)",
-          "url": "/flutter/flutter_infra/releases/stable/macos/flutter_macos_3.3.2-stable.zip"
+          "name": "Docker 29.10.2 (Linux/x86_64, tgz)",
+          "url": "/docker-ce/linux/static/stable/x86_64/docker-29.10.2.tgz"
         },
         {
-          "name": "3.3.2 (macos_arm64)",
-          "url": "/flutter/flutter_infra/releases/stable/macos/flutter_macos_arm64_3.3.2-stable.zip"
+          "name": "Docker 29.10.2 (Linux/aarch64, tgz)",
+          "url": "/docker-ce/linux/static/stable/aarch64/docker-29.10.2.tgz"
         },
         {
-          "name": "3.3.2 (windows)",
-          "url": "/flutter/flutter_infra/releases/stable/windows/flutter_windows_3.3.2-stable.zip"
+          "name": "Docker 29.10.2 (macOS/x86_64, tgz)",
+          "url": "/docker-ce/mac/static/stable/x86_64/docker-29.10.2.tgz"
+        },
+        {
+          "name": "Docker 29.10.2 (macOS/aarch64, tgz)",
+          "url": "/docker-ce/mac/static/stable/aarch64/docker-29.10.2.tgz"
+        }
+      ]
+    },
+    {
+      "distro": "FreeCAD",
+      "category": "app",
+      "urls": [
+        {
+          "name": "FreeCAD 26.3 (Windows/x86_64, exe)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-Windows-x86_64-installer.exe"
+        },
+        {
+          "name": "FreeCAD 26.3 (Windows/x86_64, 7z)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-Windows-x86_64.7z"
+        },
+        {
+          "name": "FreeCAD 26.3 (Windows/arm64, 7z)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-Windows-arm64-experimental.7z"
+        },
+        {
+          "name": "FreeCAD 26.3 (Linux/x86_64, AppImage)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-Linux-x86_64.AppImage"
+        },
+        {
+          "name": "FreeCAD 26.3 (Linux/aarch64, AppImage)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-Linux-aarch64.AppImage"
+        },
+        {
+          "name": "FreeCAD 26.3 (macOS/arm64, dmg)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-macOS15-arm64.dmg"
+        },
+        {
+          "name": "FreeCAD 26.3 (macOS/x86_64, dmg)",
+          "url": "/github-release/FreeCAD/FreeCAD/LatestRelease/FreeCAD_26.3-macOS10-x86_64.dmg"
+        }
+      ]
+    },
+    {
+      "distro": "Git",
+      "category": "app",
+      "urls": [
+        {
+          "name": "Git 2.56.1.2 (Windows/x86_64, Setup exe)",
+          "url": "/github-release/git-for-windows/git/LatestRelease/Git-2.56.1.2-64-bit.exe"
+        },
+        {
+          "name": "Git 2.56.1.2 (Windows/arm64, Setup exe)",
+          "url": "/github-release/git-for-windows/git/LatestRelease/Git-2.56.1.2-arm64.exe"
+        },
+        {
+          "name": "PortableGit 2.56.1.2 (Windows/x86_64, 7z.exe)",
+          "url": "/github-release/git-for-windows/git/LatestRelease/PortableGit-2.56.1.2-64-bit.7z.exe"
+        },
+        {
+          "name": "PortableGit 2.56.1.2 (Windows/arm64, 7z.exe)",
+          "url": "/github-release/git-for-windows/git/LatestRelease/PortableGit-2.56.1.2-arm64.7z.exe"
+        },
+        {
+          "name": "MinGit 2.56.1.2 (Windows/x86_64, zip)",
+          "url": "/github-release/git-for-windows/git/LatestRelease/MinGit-2.56.1.2-64-bit.zip"
+        },
+        {
+          "name": "MinGit 2.56.1.2 (Windows/arm64, zip)",
+          "url": "/github-release/git-for-windows/git/LatestRelease/MinGit-2.56.1.2-arm64.zip"
+        }
+      ]
+    },
+    {
+      "distro": "Go",
+      "category": "app",
+      "urls": [
+        {
+          "name": "Go 1.27.5 (Windows/amd64, msi)",
+          "url": "/golang/go1.27.5.windows-amd64.msi"
+        },
+        {
+          "name": "Go 1.27.5 (Windows/arm64, msi)",
+          "url": "/golang/go1.27.5.windows-arm64.msi"
+        },
+        {
+          "name": "Go 1.27.5 (Linux/amd64, tar.gz)",
+          "url": "/golang/go1.27.5.linux-amd64.tar.gz"
+        },
+        {
+          "name": "Go 1.27.5 (Linux/arm64, tar.gz)",
+          "url": "/golang/go1.27.5.linux-arm64.tar.gz"
+        },
+        {
+          "name": "Go 1.27.5 (macOS/arm64, pkg)",
+          "url": "/golang/go1.27.5.darwin-arm64.pkg"
+        },
+        {
+          "name": "Go 1.27.5 (macOS/amd64, pkg)",
+          "url": "/golang/go1.27.5.darwin-amd64.pkg"
+        },
+        {
+          "name": "Go 1.26.12 (Windows/amd64, msi)",
+          "url": "/golang/go1.26.12.windows-amd64.msi"
+        },
+        {
+          "name": "Go 1.26.12 (Windows/arm64, msi)",
+          "url": "/golang/go1.26.12.windows-arm64.msi"
+        },
+        {
+          "name": "Go 1.26.12 (Linux/amd64, tar.gz)",
+          "url": "/golang/go1.26.12.linux-amd64.tar.gz"
+        },
+        {
+          "name": "Go 1.26.12 (Linux/arm64, tar.gz)",
+          "url": "/golang/go1.26.12.linux-arm64.tar.gz"
+        },
+        {
+          "name": "Go 1.26.12 (macOS/arm64, pkg)",
+          "url": "/golang/go1.26.12.darwin-arm64.pkg"
+        },
+        {
+          "name": "Go 1.26.12 (macOS/amd64, pkg)",
+          "url": "/golang/go1.26.12.darwin-amd64.pkg"
+        }
+      ]
+    },
+    {
+      "distro": "Iosevka / Noto CJK / Source Code Pro",
+      "category": "app",
+      "urls": [
+        {
+          "name": "Iosevka 默认等宽 (TTC, zip) (34.10.0)",
+          "url": "/github-release/be5invis/Iosevka/LatestRelease/PkgTTC-Iosevka-34.10.0.zip"
+        },
+        {
+          "name": "Iosevka Slab 衬线等宽 (TTC, zip) (34.10.0)",
+          "url": "/github-release/be5invis/Iosevka/LatestRelease/PkgTTC-IosevkaSlab-34.10.0.zip"
+        },
+        {
+          "name": "Google Noto Serif CJK 完整合集 (Super TTC, zip)",
+          "url": "/github-release/googlefonts/noto-cjk/LatestRelease/01_NotoSerifCJK.ttc.zip"
+        },
+        {
+          "name": "Google Noto Serif CJK 简体中文 (OTF, zip)",
+          "url": "/github-release/googlefonts/noto-cjk/LatestRelease/09_NotoSerifCJKsc.zip"
+        },
+        {
+          "name": "Google Noto Serif SC 简体子集 (OTF, zip)",
+          "url": "/github-release/googlefonts/noto-cjk/LatestRelease/14_NotoSerifSC.zip"
+        },
+        {
+          "name": "Adobe Source Code Pro Variable 正体 (TTF)",
+          "url": "/adobe-fonts/source-code-pro/VF/SourceCodeVF-Upright.ttf"
+        },
+        {
+          "name": "Adobe Source Code Pro Variable 斜体 (TTF)",
+          "url": "/adobe-fonts/source-code-pro/VF/SourceCodeVF-Italic.ttf"
+        },
+        {
+          "name": "Adobe Source Code Pro Variable 正体 (OTF)",
+          "url": "/adobe-fonts/source-code-pro/VF/SourceCodeVF-Upright.otf"
+        },
+        {
+          "name": "Adobe Source Code Pro Variable 斜体 (OTF)",
+          "url": "/adobe-fonts/source-code-pro/VF/SourceCodeVF-Italic.otf"
+        }
+      ]
+    },
+    {
+      "distro": "KiCad",
+      "category": "app",
+      "urls": [
+        {
+          "name": "KiCad 10.0.9 (Windows/x86_64, exe)",
+          "url": "/kicad/windows/stable/kicad-10.0.9-x86_64.exe"
+        },
+        {
+          "name": "KiCad 10.0.9 (Windows/arm64, exe)",
+          "url": "/kicad/windows/stable/kicad-10.0.9-arm64.exe"
+        },
+        {
+          "name": "KiCad 10.0.8 (Windows/x86_64, exe)",
+          "url": "/kicad/windows/stable/kicad-10.0.8-x86_64.exe"
+        },
+        {
+          "name": "KiCad 10.0.8 (Windows/arm64, exe)",
+          "url": "/kicad/windows/stable/kicad-10.0.8-arm64.exe"
+        },
+        {
+          "name": "KiCad kicad-unified-universal-11.0.0-rc1.dmg (macOS Universal, dmg)",
+          "url": "/kicad/osx/stable/kicad-unified-universal-11.0.0-rc1.dmg"
+        },
+        {
+          "name": "KiCad 10.0.9 (macOS Universal, dmg)",
+          "url": "/kicad/osx/stable/kicad-unified-universal-10.0.9.dmg"
+        }
+      ]
+    },
+    {
+      "distro": "LLVM / Clang",
+      "category": "app",
+      "urls": [
+        {
+          "name": "LLVM 23.1.8 (Windows/arm64, msi)",
+          "url": "/github-release/llvm/llvm-project/LatestRelease/LLVM-23.1.8-woa64.msi"
+        },
+        {
+          "name": "LLVM 23.1.8 (Linux/x86_64, tar.xz)",
+          "url": "/github-release/llvm/llvm-project/LatestRelease/LLVM-23.1.8-Linux-X64.tar.xz"
+        },
+        {
+          "name": "LLVM 23.1.8 (Linux/arm64, tar.xz)",
+          "url": "/github-release/llvm/llvm-project/LatestRelease/LLVM-23.1.8-Linux-ARM64.tar.xz"
+        },
+        {
+          "name": "LLVM 23.1.8 (Windows/aarch64, tar.xz)",
+          "url": "/github-release/llvm/llvm-project/LatestRelease/clang%2Bllvm-23.1.8-aarch64-pc-windows-msvc.tar.xz"
+        }
+      ]
+    },
+    {
+      "distro": "Node.js",
+      "category": "app",
+      "urls": [
+        {
+          "name": "v24.24.0 [v24 LTS] (Windows/x86_64, msi)",
+          "url": "/nodejs-release/latest-krypton/node-v24.24.0-x64.msi"
+        },
+        {
+          "name": "v24.24.0 [v24 LTS] (Windows/arm64, msi)",
+          "url": "/nodejs-release/latest-krypton/node-v24.24.0-arm64.msi"
+        },
+        {
+          "name": "v24.24.0 [v24 LTS] (Linux/x86_64, tar.xz)",
+          "url": "/nodejs-release/latest-krypton/node-v24.24.0-linux-x64.tar.xz"
+        },
+        {
+          "name": "v24.24.0 [v24 LTS] (Linux/arm64, tar.xz)",
+          "url": "/nodejs-release/latest-krypton/node-v24.24.0-linux-arm64.tar.xz"
+        },
+        {
+          "name": "v24.24.0 [v24 LTS] (macOS Universal, pkg)",
+          "url": "/nodejs-release/latest-krypton/node-v24.24.0.pkg"
+        },
+        {
+          "name": "v24.24.0 [v24 LTS] (macOS/arm64, tar.xz)",
+          "url": "/nodejs-release/latest-krypton/node-v24.24.0-darwin-arm64.tar.xz"
+        },
+        {
+          "name": "v22.24.0 [v22 LTS] (Windows/x86_64, msi)",
+          "url": "/nodejs-release/latest-jod/node-v22.24.0-x64.msi"
+        },
+        {
+          "name": "v22.24.0 [v22 LTS] (Windows/arm64, msi)",
+          "url": "/nodejs-release/latest-jod/node-v22.24.0-arm64.msi"
+        },
+        {
+          "name": "v22.24.0 [v22 LTS] (Linux/x86_64, tar.xz)",
+          "url": "/nodejs-release/latest-jod/node-v22.24.0-linux-x64.tar.xz"
+        },
+        {
+          "name": "v22.24.0 [v22 LTS] (Linux/arm64, tar.xz)",
+          "url": "/nodejs-release/latest-jod/node-v22.24.0-linux-arm64.tar.xz"
+        },
+        {
+          "name": "v22.24.0 [v22 LTS] (macOS Universal, pkg)",
+          "url": "/nodejs-release/latest-jod/node-v22.24.0.pkg"
+        },
+        {
+          "name": "v22.24.0 [v22 LTS] (macOS/arm64, tar.xz)",
+          "url": "/nodejs-release/latest-jod/node-v22.24.0-darwin-arm64.tar.xz"
+        },
+        {
+          "name": "v26.15.1 [Current] (Windows/x86_64, msi)",
+          "url": "/nodejs-release/latest/node-v26.15.1-x64.msi"
+        },
+        {
+          "name": "v26.15.1 [Current] (Windows/arm64, msi)",
+          "url": "/nodejs-release/latest/node-v26.15.1-arm64.msi"
+        },
+        {
+          "name": "v26.15.1 [Current] (Linux/x86_64, tar.xz)",
+          "url": "/nodejs-release/latest/node-v26.15.1-linux-x64.tar.xz"
+        },
+        {
+          "name": "v26.15.1 [Current] (Linux/arm64, tar.xz)",
+          "url": "/nodejs-release/latest/node-v26.15.1-linux-arm64.tar.xz"
+        },
+        {
+          "name": "v26.15.1 [Current] (macOS Universal, pkg)",
+          "url": "/nodejs-release/latest/node-v26.15.1.pkg"
+        },
+        {
+          "name": "v26.15.1 [Current] (macOS/arm64, tar.xz)",
+          "url": "/nodejs-release/latest/node-v26.15.1-darwin-arm64.tar.xz"
+        }
+      ]
+    },
+    {
+      "distro": "openEuler",
+      "category": "os",
+      "urls": [
+        {
+          "name": "24.03-LTS-SP4 (x86_64, Standard DVD)",
+          "url": "/openeuler/openEuler-24.03-LTS-SP4/ISO/x86_64/openEuler-24.03-LTS-SP4-x86_64-dvd.iso"
+        },
+        {
+          "name": "24.03-LTS-SP4 (x86_64, Everything DVD)",
+          "url": "/openeuler/openEuler-24.03-LTS-SP4/ISO/x86_64/openEuler-24.03-LTS-SP4-everything-x86_64-dvd.iso"
+        },
+        {
+          "name": "24.03-LTS-SP4 (x86_64, NetInstall)",
+          "url": "/openeuler/openEuler-24.03-LTS-SP4/ISO/x86_64/openEuler-24.03-LTS-SP4-netinst-x86_64-dvd.iso"
+        },
+        {
+          "name": "24.03-LTS-SP4 (aarch64, Standard DVD)",
+          "url": "/openeuler/openEuler-24.03-LTS-SP4/ISO/aarch64/openEuler-24.03-LTS-SP4-aarch64-dvd.iso"
+        },
+        {
+          "name": "24.03-LTS-SP4 (aarch64, Everything DVD)",
+          "url": "/openeuler/openEuler-24.03-LTS-SP4/ISO/aarch64/openEuler-24.03-LTS-SP4-everything-aarch64-dvd.iso"
+        },
+        {
+          "name": "24.03-LTS-SP4 (aarch64, NetInstall)",
+          "url": "/openeuler/openEuler-24.03-LTS-SP4/ISO/aarch64/openEuler-24.03-LTS-SP4-netinst-aarch64-dvd.iso"
+        },
+        {
+          "name": "22.03-LTS-SP4 (x86_64, Standard DVD)",
+          "url": "/openeuler/openEuler-22.03-LTS-SP4/ISO/x86_64/openEuler-22.03-LTS-SP4-x86_64-dvd.iso"
+        },
+        {
+          "name": "22.03-LTS-SP4 (x86_64, Everything DVD)",
+          "url": "/openeuler/openEuler-22.03-LTS-SP4/ISO/x86_64/openEuler-22.03-LTS-SP4-everything-x86_64-dvd.iso"
+        },
+        {
+          "name": "22.03-LTS-SP4 (x86_64, NetInstall)",
+          "url": "/openeuler/openEuler-22.03-LTS-SP4/ISO/x86_64/openEuler-22.03-LTS-SP4-netinst-x86_64-dvd.iso"
+        },
+        {
+          "name": "22.03-LTS-SP4 (aarch64, Standard DVD)",
+          "url": "/openeuler/openEuler-22.03-LTS-SP4/ISO/aarch64/openEuler-22.03-LTS-SP4-aarch64-dvd.iso"
+        },
+        {
+          "name": "22.03-LTS-SP4 (aarch64, Everything DVD)",
+          "url": "/openeuler/openEuler-22.03-LTS-SP4/ISO/aarch64/openEuler-22.03-LTS-SP4-everything-aarch64-dvd.iso"
+        },
+        {
+          "name": "22.03-LTS-SP4 (aarch64, NetInstall)",
+          "url": "/openeuler/openEuler-22.03-LTS-SP4/ISO/aarch64/openEuler-22.03-LTS-SP4-netinst-aarch64-dvd.iso"
+        }
+      ]
+    },
+    {
+      "distro": "OpenWrt",
+      "category": "os",
+      "urls": [
+        {
+          "name": "25.12.7 (x86_64, SquashFS Combined EFI)",
+          "url": "/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-combined-efi.img.gz"
+        },
+        {
+          "name": "25.12.7 (x86_64, SquashFS Combined)",
+          "url": "/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-combined.img.gz"
+        },
+        {
+          "name": "25.12.7 (x86_64, Ext4 Combined EFI)",
+          "url": "/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz"
+        },
+        {
+          "name": "25.12.7 (x86_64, Ext4 Combined)",
+          "url": "/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-combined.img.gz"
+        },
+        {
+          "name": "24.10.8 (x86_64, SquashFS Combined EFI)",
+          "url": "/openwrt/releases/24.10.8/targets/x86/64/openwrt-24.10.8-x86-64-generic-squashfs-combined-efi.img.gz"
+        },
+        {
+          "name": "24.10.8 (x86_64, SquashFS Combined)",
+          "url": "/openwrt/releases/24.10.8/targets/x86/64/openwrt-24.10.8-x86-64-generic-squashfs-combined.img.gz"
+        },
+        {
+          "name": "24.10.8 (x86_64, Ext4 Combined EFI)",
+          "url": "/openwrt/releases/24.10.8/targets/x86/64/openwrt-24.10.8-x86-64-generic-ext4-combined-efi.img.gz"
+        },
+        {
+          "name": "24.10.8 (x86_64, Ext4 Combined)",
+          "url": "/openwrt/releases/24.10.8/targets/x86/64/openwrt-24.10.8-x86-64-generic-ext4-combined.img.gz"
+        }
+      ]
+    },
+    {
+      "distro": "Proxmox",
+      "category": "os",
+      "urls": [
+        {
+          "name": "VE 9.3-1 (amd64, ISO)",
+          "url": "/proxmox/iso/proxmox-ve_9.3-1.iso"
+        },
+        {
+          "name": "VE 9.2-1 (amd64, ISO)",
+          "url": "/proxmox/iso/proxmox-ve_9.2-1.iso"
+        },
+        {
+          "name": "VE 8.4-1 (amd64, ISO)",
+          "url": "/proxmox/iso/proxmox-ve_8.4-1.iso"
+        },
+        {
+          "name": "VE 9.3-1 (arm64, ISO)",
+          "url": "/proxmox/iso/proxmox-ve_9.3-1-arm64.iso"
+        },
+        {
+          "name": "Backup Server 4.2-1 (amd64, ISO)",
+          "url": "/proxmox/iso/proxmox-backup-server_4.2-1.iso"
+        },
+        {
+          "name": "Mail Gateway 9.1-1 (amd64, ISO)",
+          "url": "/proxmox/iso/proxmox-mail-gateway_9.1-1.iso"
+        }
+      ]
+    },
+    {
+      "distro": "Python",
+      "category": "app",
+      "urls": [
+        {
+          "name": "Python 3.15.3 (Windows/amd64, exe)",
+          "url": "/python/3.15.3/python-3.15.3-amd64.exe"
+        },
+        {
+          "name": "Python 3.15.3 (Windows/arm64, exe)",
+          "url": "/python/3.15.3/python-3.15.3-arm64.exe"
+        },
+        {
+          "name": "Python 3.15.3 (macOS Universal, pkg)",
+          "url": "/python/3.15.3/python-3.15.3-macos11.pkg"
+        },
+        {
+          "name": "Python 3.15.3 (Source, tar.xz)",
+          "url": "/python/3.15.3/Python-3.15.3.tar.xz"
+        },
+        {
+          "name": "Python 3.14.11 (Windows/amd64, exe)",
+          "url": "/python/3.14.11/python-3.14.11-amd64.exe"
+        },
+        {
+          "name": "Python 3.14.11 (Windows/arm64, exe)",
+          "url": "/python/3.14.11/python-3.14.11-arm64.exe"
+        },
+        {
+          "name": "Python 3.14.11 (macOS Universal, pkg)",
+          "url": "/python/3.14.11/python-3.14.11-macos11.pkg"
+        },
+        {
+          "name": "Python 3.14.11 (Source, tar.xz)",
+          "url": "/python/3.14.11/Python-3.14.11.tar.xz"
+        },
+        {
+          "name": "Python 3.13.17 (Windows/amd64, exe)",
+          "url": "/python/3.13.17/python-3.13.17-amd64.exe"
+        },
+        {
+          "name": "Python 3.13.17 (Windows/arm64, exe)",
+          "url": "/python/3.13.17/python-3.13.17-arm64.exe"
+        },
+        {
+          "name": "Python 3.13.17 (macOS Universal, pkg)",
+          "url": "/python/3.13.17/python-3.13.17-macos11.pkg"
+        },
+        {
+          "name": "Python 3.13.17 (Source, tar.xz)",
+          "url": "/python/3.13.17/Python-3.13.17.tar.xz"
         }
       ]
     },
@@ -306,36 +792,100 @@
       "category": "os",
       "urls": [
         {
-          "name": "2022-01-28 (arm64, bullseye)",
-          "url": "/raspberry-pi-os-images/raspios_arm64/images/raspios_arm64-2022-01-28/2022-01-28-raspios-bullseye-arm64.zip"
+          "name": "2026-12-24 (arm64, Desktop, trixie)",
+          "url": "/raspberry-pi-os-images/raspios_arm64/images/raspios_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64.img.xz"
         },
         {
-          "name": "2022-01-28 (armhf, bullseye)",
-          "url": "/raspberry-pi-os-images/raspios_armhf/images/raspios_armhf-2022-01-28/2022-01-28-raspios-bullseye-armhf.zip"
+          "name": "2026-12-24 (arm64, Lite, trixie)",
+          "url": "/raspberry-pi-os-images/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64-lite.img.xz"
         },
         {
-          "name": "2022-01-28 (armhf, buster)",
-          "url": "/raspberry-pi-os-images/raspios_oldstable_armhf/images/raspios_oldstable_armhf-2022-01-28/2022-01-28-raspios-buster-armhf.zip"
+          "name": "2026-12-25 (armhf, Desktop, trixie)",
+          "url": "/raspberry-pi-os-images/raspios_armhf/images/raspios_armhf-2026-12-25/2026-12-25-raspios-trixie-armhf.img.xz"
+        }
+      ]
+    },
+    {
+      "distro": "rocky",
+      "category": "os",
+      "urls": [
+        {
+          "name": "10-latest (x86_64, DVD)",
+          "url": "/rocky/10/isos/x86_64/Rocky-10-latest-x86_64-dvd.iso"
         },
         {
-          "name": "2022-01-28 (full, bullseye-arm64)",
-          "url": "/raspberry-pi-os-images/raspios_full_arm64/images/raspios_full_arm64-2022-01-28/2022-01-28-raspios-bullseye-arm64-full.zip"
+          "name": "10-latest (x86_64, Minimal)",
+          "url": "/rocky/10/isos/x86_64/Rocky-10-latest-x86_64-minimal.iso"
         },
         {
-          "name": "2022-01-28 (full, bullseye-armhf)",
-          "url": "/raspberry-pi-os-images/raspios_full_armhf/images/raspios_full_armhf-2022-01-28/2022-01-28-raspios-bullseye-armhf-full.zip"
+          "name": "10-latest (x86_64, Boot)",
+          "url": "/rocky/10/isos/x86_64/Rocky-10-latest-x86_64-boot.iso"
         },
         {
-          "name": "2022-01-28 (lite, bullseye-arm64)",
-          "url": "/raspberry-pi-os-images/raspios_lite_arm64/images/raspios_lite_arm64-2022-01-28/2022-01-28-raspios-bullseye-arm64-lite.zip"
+          "name": "10-latest (aarch64, DVD)",
+          "url": "/rocky/10/isos/aarch64/Rocky-10-latest-aarch64-dvd.iso"
         },
         {
-          "name": "2022-01-28 (lite, bullseye-armhf)",
-          "url": "/raspberry-pi-os-images/raspios_lite_armhf/images/raspios_lite_armhf-2022-01-28/2022-01-28-raspios-bullseye-armhf-lite.zip"
+          "name": "10-latest (aarch64, Minimal)",
+          "url": "/rocky/10/isos/aarch64/Rocky-10-latest-aarch64-minimal.iso"
         },
         {
-          "name": "2022-01-28 (lite, buster-armhf)",
-          "url": "/raspberry-pi-os-images/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2022-01-28/2022-01-28-raspios-buster-armhf-lite.zip"
+          "name": "10-latest (aarch64, Boot)",
+          "url": "/rocky/10/isos/aarch64/Rocky-10-latest-aarch64-boot.iso"
+        },
+        {
+          "name": "9-latest (x86_64, DVD)",
+          "url": "/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-dvd.iso"
+        },
+        {
+          "name": "9-latest (x86_64, Minimal)",
+          "url": "/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso"
+        },
+        {
+          "name": "9-latest (x86_64, Boot)",
+          "url": "/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-boot.iso"
+        },
+        {
+          "name": "9-latest (aarch64, DVD)",
+          "url": "/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-dvd.iso"
+        },
+        {
+          "name": "9-latest (aarch64, Minimal)",
+          "url": "/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso"
+        },
+        {
+          "name": "9-latest (aarch64, Boot)",
+          "url": "/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-boot.iso"
+        }
+      ]
+    },
+    {
+      "distro": "TeX Live / TeXstudio",
+      "category": "app",
+      "urls": [
+        {
+          "name": "TeX Live 2026 (Windows & Linux, ISO)",
+          "url": "/CTAN/systems/texlive/Images/texlive2026-20260301.iso"
+        },
+        {
+          "name": "TeXstudio 4.9.10 (Windows/x86_64, exe)",
+          "url": "/github-release/texstudio-org/texstudio/LatestRelease/texstudio-4.9.10-win-qt6-signed.exe"
+        },
+        {
+          "name": "TeXstudio 4.9.10 (Windows/arm64, exe)",
+          "url": "/github-release/texstudio-org/texstudio/LatestRelease/texstudio-4.9.10-win-arm-qt6-signed.exe"
+        },
+        {
+          "name": "TeXstudio 4.9.10 (Linux/x86_64, AppImage)",
+          "url": "/github-release/texstudio-org/texstudio/LatestRelease/texstudio-4.9.10-x86_64.AppImage"
+        },
+        {
+          "name": "TeXstudio 4.9.10 (macOS/arm64, zip)",
+          "url": "/github-release/texstudio-org/texstudio/LatestRelease/texstudio-4.9.10-osx-m1.zip"
+        },
+        {
+          "name": "TeXstudio 4.9.10 (macOS/x86_64, zip)",
+          "url": "/github-release/texstudio-org/texstudio/LatestRelease/texstudio-4.9.10-osx.zip"
         }
       ]
     },
@@ -344,284 +894,476 @@
       "category": "os",
       "urls": [
         {
-          "name": "14.04.6 (amd64, Server)",
-          "url": "/ubuntu-releases/trusty/ubuntu-14.04.6-server-amd64.iso"
+          "name": "26.10 (amd64, Desktop)",
+          "url": "/ubuntu-releases/stonking/ubuntu-26.10-desktop-amd64.iso"
         },
         {
-          "name": "14.04.6 (i386, Server)",
-          "url": "/ubuntu-releases/trusty/ubuntu-14.04.6-server-i386.iso"
+          "name": "26.10 (amd64, Live Server)",
+          "url": "/ubuntu-releases/stonking/ubuntu-26.10-live-server-amd64.iso"
         },
         {
-          "name": "16.04.6 (i386, Server)",
-          "url": "/ubuntu-releases/xenial/ubuntu-16.04.6-server-i386.iso"
+          "name": "26.04.1 (amd64, Desktop)",
+          "url": "/ubuntu-releases/resolute/ubuntu-26.04.1-desktop-amd64.iso"
         },
         {
-          "name": "16.04.7 (amd64, Desktop LiveDVD)",
-          "url": "/ubuntu-releases/xenial/ubuntu-16.04.7-desktop-amd64.iso"
+          "name": "26.04.1 (amd64, Live Server)",
+          "url": "/ubuntu-releases/resolute/ubuntu-26.04.1-live-server-amd64.iso"
         },
         {
-          "name": "16.04.7 (amd64, Server)",
-          "url": "/ubuntu-releases/xenial/ubuntu-16.04.7-server-amd64.iso"
+          "name": "25.10 (amd64, Desktop)",
+          "url": "/ubuntu-releases/questing/ubuntu-25.10-desktop-amd64.iso"
         },
         {
-          "name": "18.04.6 (amd64, Desktop LiveDVD)",
-          "url": "/ubuntu-releases/bionic/ubuntu-18.04.6-desktop-amd64.iso"
+          "name": "25.10 (amd64, Live Server)",
+          "url": "/ubuntu-releases/questing/ubuntu-25.10-live-server-amd64.iso"
         },
         {
-          "name": "18.04.6 (amd64, Server)",
-          "url": "/ubuntu-releases/bionic/ubuntu-18.04.6-live-server-amd64.iso"
+          "name": "24.04.5.1 (amd64, Desktop)",
+          "url": "/ubuntu-releases/noble/ubuntu-24.04.5.1-desktop-amd64.iso"
         },
         {
-          "name": "20.04.5 (amd64, Desktop LiveDVD)",
-          "url": "/ubuntu-releases/focal/ubuntu-20.04.5-desktop-amd64.iso"
+          "name": "24.04.5 (amd64, Live Server)",
+          "url": "/ubuntu-releases/noble/ubuntu-24.04.5-live-server-amd64.iso"
         },
         {
-          "name": "20.04.5 (amd64, Server)",
-          "url": "/ubuntu-releases/focal/ubuntu-20.04.5-live-server-amd64.iso"
+          "name": "22.04.5 (amd64, Desktop)",
+          "url": "/ubuntu-releases/jammy/ubuntu-22.04.5-desktop-amd64.iso"
         },
         {
-          "name": "22.04.1 (amd64, Desktop LiveDVD)",
-          "url": "/ubuntu-releases/jammy/ubuntu-22.04.1-desktop-amd64.iso"
-        },
-        {
-          "name": "22.04.1 (amd64, Server)",
-          "url": "/ubuntu-releases/jammy/ubuntu-22.04.1-live-server-amd64.iso"
+          "name": "22.04.5 (amd64, Live Server)",
+          "url": "/ubuntu-releases/jammy/ubuntu-22.04.5-live-server-amd64.iso"
         }
       ]
     },
     {
-      "distro": "Ubuntu 衍生版",
-      "category": "os",
+      "distro": "VLC",
+      "category": "app",
       "urls": [
         {
-          "name": "Kubuntu 22.04.1 (amd64)",
-          "url": "/ubuntu-cdimage/kubuntu/releases/jammy/release/kubuntu-22.04.1-desktop-amd64.iso"
+          "name": "VLC 3.0.24 (Windows/x86_64, exe)",
+          "url": "/videolan-ftp/vlc/last/win64/vlc-3.0.24-win64.exe"
         },
         {
-          "name": "Lubuntu 22.04.1 (amd64)",
-          "url": "/ubuntu-cdimage/lubuntu/releases/jammy/release/lubuntu-22.04.1-desktop-amd64.iso"
+          "name": "VLC 3.0.24 (Windows/x86_64, msi)",
+          "url": "/videolan-ftp/vlc/last/win64/vlc-3.0.24-win64.msi"
         },
         {
-          "name": "Ubuntu Gnome 16.04.5 (amd64)",
-          "url": "/ubuntu-cdimage/ubuntu-gnome/releases/xenial/release/ubuntu-gnome-16.04.5-desktop-amd64.iso"
+          "name": "VLC 3.0.24 (macOS/arm64, dmg)",
+          "url": "/videolan-ftp/vlc/last/macosx/vlc-3.0.24-arm64.dmg"
         },
         {
-          "name": "Ubuntu Gnome 16.04.5 (i386)",
-          "url": "/ubuntu-cdimage/ubuntu-gnome/releases/xenial/release/ubuntu-gnome-16.04.5-desktop-i386.iso"
+          "name": "VLC 3.0.24 (macOS/x86_64, dmg)",
+          "url": "/videolan-ftp/vlc/last/macosx/vlc-3.0.24-intel64.dmg"
         },
         {
-          "name": "Ubuntu Kylin 22.04.1 (amd64)",
-          "url": "/ubuntu-cdimage/ubuntukylin/releases/jammy/release/ubuntukylin-22.04.1-desktop-amd64.iso"
+          "name": "VLC 3.0.24 (macOS Universal, dmg)",
+          "url": "/videolan-ftp/vlc/last/macosx/vlc-3.0.24-universal.dmg"
+        }
+      ]
+    },
+    {
+      "distro": "VS Codium",
+      "category": "app",
+      "urls": [
+        {
+          "name": "1.143.17232 (Windows/x86_64, UserSetup exe)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodiumUserSetup-x64-1.143.17232.exe"
         },
         {
-          "name": "Ubuntu Mate 22.04.1 (amd64)",
-          "url": "/ubuntu-cdimage/ubuntu-mate/releases/jammy/release/ubuntu-mate-22.04.1-desktop-amd64.iso"
+          "name": "1.143.17232 (Windows/arm64, UserSetup exe)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodiumUserSetup-arm64-1.143.17232.exe"
         },
         {
-          "name": "Xubuntu 22.04.1 (amd64)",
-          "url": "/ubuntu-cdimage/xubuntu/releases/jammy/release/xubuntu-22.04.1-desktop-amd64.iso"
+          "name": "1.143.17232 (Windows/x86_64, msi)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodium-x64-1.143.17232.msi"
+        },
+        {
+          "name": "1.143.17232 (Linux/amd64, deb)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/codium_1.143.17232_amd64.deb"
+        },
+        {
+          "name": "1.143.17232 (Linux/arm64, deb)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/codium_1.143.17232_arm64.deb"
+        },
+        {
+          "name": "1.143.17232 (Linux/x86_64, AppImage)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodium-1.143.17232-anylinux-x86_64.AppImage"
+        },
+        {
+          "name": "1.143.17232 (Linux/aarch64, AppImage)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodium-1.143.17232-anylinux-aarch64.AppImage"
+        },
+        {
+          "name": "1.143.17232 (macOS/arm64, dmg)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodium.arm64.1.143.17232.dmg"
+        },
+        {
+          "name": "1.143.17232 (macOS/x86_64, dmg)",
+          "url": "/github-release/VSCodium/vscodium/LatestRelease/VSCodium.x64.1.143.17232.dmg"
+        }
+      ]
+    },
+    {
+      "distro": "Wireshark",
+      "category": "app",
+      "urls": [
+        {
+          "name": "latest (Windows/x86_64, exe)",
+          "url": "/wireshark/win64/Wireshark-latest-x64.exe"
+        },
+        {
+          "name": "latest (Windows/x86_64, msi)",
+          "url": "/wireshark/win64/Wireshark-latest-x64.msi"
+        },
+        {
+          "name": "latest (Windows/arm64, exe)",
+          "url": "/wireshark/win64/Wireshark-latest-arm64.exe"
+        },
+        {
+          "name": "latest (Windows/x86_64, Portable exe)",
+          "url": "/wireshark/win64/WiresharkPortable64_latest.paf.exe"
+        },
+        {
+          "name": "latest (macOS Universal, dmg)",
+          "url": "/wireshark/osx/Wireshark%20Latest.dmg"
+        },
+        {
+          "name": "4.4.20 (macOS/arm64, dmg)",
+          "url": "/wireshark/osx/Wireshark%204.4.20%20Arm%2064.dmg"
+        },
+        {
+          "name": "4.4.20 (macOS/x86_64, dmg)",
+          "url": "/wireshark/osx/Wireshark%204.4.20%20Intel%2064.dmg"
+        }
+      ]
+    },
+    {
+      "distro": "思源黑体 / 思源宋体",
+      "category": "app",
+      "urls": [
+        {
+          "name": "思源黑体 Variable Super OTC (TTF.TTC 完整版)",
+          "url": "/adobe-fonts/source-han-sans/Variable/OTC/SourceHanSans-VF.ttf.ttc"
+        },
+        {
+          "name": "思源黑体 Variable Super OTC (OTF.TTC 完整版)",
+          "url": "/adobe-fonts/source-han-sans/Variable/OTC/SourceHanSans-VF.otf.ttc"
+        },
+        {
+          "name": "思源黑体 简体中文 Variable (TTF)",
+          "url": "/adobe-fonts/source-han-sans/Variable/TTF/SourceHanSansSC-VF.ttf"
+        },
+        {
+          "name": "思源黑体 繁体中文 Variable (TTF)",
+          "url": "/adobe-fonts/source-han-sans/Variable/TTF/SourceHanSansTC-VF.ttf"
+        },
+        {
+          "name": "思源宋体 Variable Super OTC (TTF.TTC 完整版)",
+          "url": "/adobe-fonts/source-han-serif/Variable/OTC/SourceHanSerif-VF.ttf.ttc"
+        },
+        {
+          "name": "思源宋体 Variable Super OTC (OTF.TTC 完整版)",
+          "url": "/adobe-fonts/source-han-serif/Variable/OTC/SourceHanSerif-VF.otf.ttc"
+        },
+        {
+          "name": "思源宋体 简体中文 Variable (TTF)",
+          "url": "/adobe-fonts/source-han-serif/Variable/TTF/SourceHanSerifSC-VF.ttf"
+        },
+        {
+          "name": "思源宋体 繁体中文 Variable (TTF)",
+          "url": "/adobe-fonts/source-han-serif/Variable/TTF/SourceHanSerifTC-VF.ttf"
+        }
+      ]
+    },
+    {
+      "distro": "更纱黑体 (Sarasa Gothic)",
+      "category": "app",
+      "urls": [
+        {
+          "name": "更纱黑体 1.0.44 - 全字族 SuperTTC (7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/Sarasa-SuperTTC-1.0.44.7z"
+        },
+        {
+          "name": "更纱黑体 1.0.44 - 全字族 TTC (7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/Sarasa-TTC-1.0.44.7z"
+        },
+        {
+          "name": "更纱黑体 1.0.44 - 简体等宽 Mono SC (TTF, 7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/SarasaMonoSC-TTF-1.0.44.7z"
+        },
+        {
+          "name": "更纱黑体 1.0.44 - 简体终端 Term SC (TTF, 7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/SarasaTermSC-TTF-1.0.44.7z"
+        },
+        {
+          "name": "更纱黑体 1.0.44 - 简体定宽 Fixed SC (TTF, 7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/SarasaFixedSC-TTF-1.0.44.7z"
+        },
+        {
+          "name": "更纱黑体 1.0.44 - 简体黑体 Gothic SC (TTF, 7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/SarasaGothicSC-TTF-1.0.44.7z"
+        },
+        {
+          "name": "更纱黑体 1.0.44 - 简体界面 UI SC (TTF, 7z)",
+          "url": "/github-release/be5invis/Sarasa-Gothic/LatestRelease/SarasaUiSC-TTF-1.0.44.7z"
         }
       ]
     }
   ],
   "mirrors": [
     {
+      "cname": "adobe-fonts",
+      "url": "/adobe-fonts",
+      "status": "S1798574818X1798618018",
+      "desc": "adobe-fonts 开源软件镜像",
+      "help": "/docs/adobe-fonts",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/adobe-fonts/",
+      "size": "69.27G"
+    },
+    {
       "cname": "anaconda",
-      "options_name": "anaconda",
       "url": "/anaconda",
-      "status": "S1798485449X1798507049",
-      "upstream": "https://mirrors.nju.edu.cn/anaconda/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Anaconda / Miniconda 科学计算与 Python 发行版仓库（校内教育网流式反代加速）",
+      "help": "/docs/anaconda",
+      "upstream": "https://mirrors.nju.edu.cn/anaconda/"
     },
     {
       "cname": "archlinux",
-      "options_name": "archlinux",
       "url": "/archlinux",
-      "status": "S1798492662X1798535862",
-      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinux/",
-      "size": "130.56G"
+      "status": "S1798529292X1798572492",
+      "desc": "Arch Linux 官方软件源与安装镜像",
+      "help": "/docs/archlinux",
+      "upstream": "rsync://mirrors.nju.edu.cn/archlinux/",
+      "size": "130.63G"
     },
     {
       "cname": "archlinuxarm",
-      "options_name": "archlinuxarm",
       "url": "/archlinuxarm",
-      "status": "S1798485407X1798507007",
-      "upstream": "https://mirrors.nju.edu.cn/archlinuxarm/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Arch Linux ARM 架构软件源与系统镜像（校内教育网流式反代加速）",
+      "help": "/docs/archlinuxarm",
+      "upstream": "https://mirrors.nju.edu.cn/archlinuxarm/"
     },
     {
       "cname": "archlinuxcn",
-      "options_name": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "U",
-      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/",
-      "size": "NJU-302"
+      "status": "S1798545186X1798588386",
+      "desc": "Arch Linux 中文社区软件源",
+      "help": "/docs/archlinuxcn",
+      "upstream": "rsync://mirrors.nju.edu.cn/archlinuxcn/",
+      "size": "170.13G"
+    },
+    {
+      "cname": "blender",
+      "url": "/blender",
+      "status": "Y1798574818",
+      "desc": "blender 开源软件镜像",
+      "help": "/docs/blender",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/blender/"
     },
     {
       "cname": "centos",
-      "options_name": "centos",
       "url": "/centos",
-      "status": "S1798485409X1798507009",
-      "upstream": "https://mirrors.nju.edu.cn/centos/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "CentOS 官方软件仓库（校内教育网流式反代加速）",
+      "help": "/docs/centos",
+      "upstream": "https://mirrors.nju.edu.cn/centos/"
     },
     {
       "cname": "centos-vault",
-      "options_name": "centos-vault",
       "url": "/centos-vault",
-      "status": "S1798485444X1798507044",
-      "upstream": "https://mirrors.nju.edu.cn/centos-vault/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "CentOS 历史归档版本软件仓库（校内教育网流式反代加速）",
+      "help": "/docs/centos-vault",
+      "upstream": "https://mirrors.nju.edu.cn/centos-vault/"
     },
     {
       "cname": "dart-pub",
-      "options_name": "dart-pub",
       "url": "/dart-pub",
-      "status": "S1798485414X1798507014",
-      "upstream": "https://mirrors.nju.edu.cn/dart-pub/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Dart / Flutter Pub 包管理镜像（校内教育网流式反代加速）",
+      "help": "/docs/dart-pub",
+      "upstream": "https://mirrors.nju.edu.cn/dart-pub/"
     },
     {
       "cname": "debian",
-      "options_name": "debian",
       "url": "/debian",
-      "status": "Y1798485445O1798485445",
+      "status": "S1798549038X1798592238",
+      "desc": "Debian GNU/Linux 官方软件源",
+      "help": "/docs/debian",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian/",
-      "size": "NJU-302"
+      "size": "2.35T"
     },
     {
       "cname": "debian-cd",
-      "options_name": "debian-cd",
       "url": "/debian-cd",
-      "status": "U",
-      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian-cd/",
-      "size": "NJU-302"
+      "status": "S1798557402X1798600602",
+      "desc": "Debian 官方安装光盘与 Live 镜像",
+      "help": "/docs/debian-cd",
+      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/debian-cd/",
+      "size": "256.39G"
     },
     {
       "cname": "debian-security",
-      "options_name": "debian-security",
       "url": "/debian-security",
-      "status": "U",
-      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian-security/",
-      "size": "NJU-302"
+      "status": "S1798546235X1798589435",
+      "desc": "Debian 官方安全更新软件源",
+      "help": "/docs/debian-security",
+      "upstream": "rsync://mirrors.bfsu.edu.cn/debian-security/",
+      "size": "159.86G"
     },
     {
       "cname": "deepin",
-      "options_name": "deepin",
       "url": "/deepin",
-      "status": "S1798485424X1798507024",
-      "upstream": "https://mirrors.nju.edu.cn/deepin/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Deepin 深度操作系统软件仓库（校内教育网流式反代加速）",
+      "help": "/docs/deepin",
+      "upstream": "https://mirrors.nju.edu.cn/deepin/"
     },
     {
       "cname": "deepin-cd",
-      "options_name": "deepin-cd",
       "url": "/deepin-cd",
-      "status": "S1798485454X1798507054",
-      "upstream": "https://mirrors.nju.edu.cn/deepin-cd/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Deepin 深度操作系统安装镜像（校内教育网流式反代加速）",
+      "help": "/docs/deepin-cd",
+      "upstream": "https://mirrors.nju.edu.cn/deepin-cd/"
     },
     {
       "cname": "docker-ce",
-      "options_name": "docker-ce",
       "url": "/docker-ce",
-      "status": "U",
-      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/docker-ce/",
-      "size": "NJU-302"
+      "status": "Y1798530850",
+      "desc": "Docker Community Edition 容器引擎软件源",
+      "help": "/docs/docker-ce",
+      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/docker-ce/"
     },
     {
       "cname": "flutter",
-      "options_name": "flutter",
       "url": "/flutter",
-      "status": "S1798485464X1798507064",
-      "upstream": "https://mirrors.nju.edu.cn/flutter/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Flutter 跨平台开发框架 SDK 与依赖镜像（校内教育网流式反代加速）",
+      "help": "/docs/flutter",
+      "upstream": "https://mirrors.nju.edu.cn/flutter/"
+    },
+    {
+      "cname": "github-release",
+      "url": "/github-release",
+      "status": "R",
+      "desc": "github-release 开源软件镜像（校内教育网流式反代加速）",
+      "help": "/docs/github-release",
+      "upstream": "https://mirrors.tuna.tsinghua.edu.cn/github-release/"
+    },
+    {
+      "cname": "golang",
+      "url": "/golang",
+      "status": "R",
+      "desc": "golang 开源软件镜像（校内教育网流式反代加速）",
+      "help": "/docs/golang",
+      "upstream": "https://mirrors.nju.edu.cn/golang/"
     },
     {
       "cname": "grafana",
-      "options_name": "grafana",
       "url": "/grafana",
-      "status": "S1798485399X1798506999",
-      "upstream": "https://mirrors.nju.edu.cn/grafana/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Grafana 监控与可视化平台软件源（校内教育网流式反代加速）",
+      "help": "/docs/grafana",
+      "upstream": "https://mirrors.nju.edu.cn/grafana/"
     },
     {
       "cname": "jenkins",
-      "options_name": "jenkins",
       "url": "/jenkins",
-      "status": "S1798485434X1798507034",
-      "upstream": "https://mirrors.nju.edu.cn/jenkins/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Jenkins 持续集成与交付平台软件源（校内教育网流式反代加速）",
+      "help": "/docs/jenkins",
+      "upstream": "https://mirrors.nju.edu.cn/jenkins/"
     },
     {
       "cname": "openeuler",
-      "options_name": "openeuler",
       "url": "/openeuler",
-      "status": "S1798485389X1798506989",
-      "upstream": "https://mirrors.nju.edu.cn/openeuler/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "openEuler 开源操作系统软件源与安装镜像（校内教育网流式反代加速）",
+      "help": "/docs/openeuler",
+      "upstream": "https://mirrors.nju.edu.cn/openeuler/"
+    },
+    {
+      "cname": "openwrt",
+      "url": "/openwrt",
+      "status": "D1798542687",
+      "desc": "OpenWrt 开源路由器固件与软件源",
+      "help": "/docs/openwrt",
+      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/openwrt/"
+    },
+    {
+      "cname": "proxmox",
+      "url": "/proxmox",
+      "status": "S1798568469X1798611669",
+      "desc": "Proxmox VE / PBS / PMG 虚拟化平台软件源与安装镜像",
+      "help": "/docs/proxmox",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/proxmox/",
+      "size": "655.46G"
     },
     {
       "cname": "pypi",
-      "options_name": "pypi",
       "url": "/pypi",
-      "status": "S1798485394X1798506994",
-      "upstream": "https://mirrors.nju.edu.cn/pypi/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Python PyPI 软件包索引镜像（校内教育网流式反代加速）",
+      "help": "/docs/pypi",
+      "upstream": "https://mirrors.nju.edu.cn/pypi/"
     },
     {
       "cname": "raspberry-pi-os-images",
-      "options_name": "raspberry-pi-os-images",
       "url": "/raspberry-pi-os-images",
-      "status": "S1798485439X1798507039",
-      "upstream": "https://mirrors.nju.edu.cn/raspberry-pi-os-images/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Raspberry Pi OS 树莓派官方系统镜像（校内教育网流式反代加速）",
+      "help": "/docs/raspberry-pi-os-images",
+      "upstream": "https://mirrors.nju.edu.cn/raspberry-pi-os-images/"
     },
     {
       "cname": "raspberrypi",
-      "options_name": "raspberrypi",
       "url": "/raspberrypi",
-      "status": "S1798485429X1798507029",
-      "upstream": "https://mirrors.nju.edu.cn/raspberrypi/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Raspberry Pi OS 官方软件源（校内教育网流式反代加速）",
+      "help": "/docs/raspberrypi",
+      "upstream": "https://mirrors.nju.edu.cn/raspberrypi/"
     },
     {
       "cname": "raspbian",
-      "options_name": "raspbian",
       "url": "/raspbian",
-      "status": "S1798485419X1798507019",
-      "upstream": "https://mirrors.nju.edu.cn/raspbian/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Raspbian 树莓派 Debian 衍生软件源（校内教育网流式反代加速）",
+      "help": "/docs/raspbian",
+      "upstream": "https://mirrors.nju.edu.cn/raspbian/"
     },
     {
       "cname": "rocky",
-      "options_name": "rocky",
       "url": "/rocky",
-      "status": "U",
-      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/rocky/",
-      "size": "NJU-302"
+      "status": "Y1798529447",
+      "desc": "Rocky Linux 企业级操作系统软件源与安装镜像",
+      "help": "/docs/rocky",
+      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/rocky/"
     },
     {
       "cname": "ubuntu",
-      "options_name": "ubuntu",
       "url": "/ubuntu",
-      "status": "U",
-      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
-      "size": "NJU-302"
+      "status": "Y1798536615",
+      "desc": "Ubuntu 官方软件源",
+      "help": "/docs/ubuntu",
+      "upstream": "rsync://mirrors.bfsu.edu.cn/ubuntu/"
     },
     {
       "cname": "ubuntu-cdimage",
-      "options_name": "ubuntu-cdimage",
       "url": "/ubuntu-cdimage",
-      "status": "S1798485459X1798507059",
-      "upstream": "https://mirrors.nju.edu.cn/ubuntu-cdimage/",
-      "size": "NJU-302"
+      "status": "R",
+      "desc": "Ubuntu 社区与衍生版光盘镜像（校内教育网流式反代加速）",
+      "help": "/docs/ubuntu-cdimage",
+      "upstream": "https://mirrors.nju.edu.cn/ubuntu-cdimage/"
     },
     {
       "cname": "ubuntu-releases",
-      "options_name": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798488311X1798531511",
+      "status": "S1798549040X1798592240",
+      "desc": "Ubuntu 官方发行版安装镜像",
+      "help": "/docs/ubuntu-releases",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/",
       "size": "100.27G"
     }

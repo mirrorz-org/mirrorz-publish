@@ -1,0 +1,229 @@
+{
+  "site": {
+    "url": "https://mirrors.jcut.edu.cn",
+    "logo": "https://mirrors.jcut.edu.cn/favicon.svg",
+    "abbr": "JCUT",
+    "name": "荆楚理工学院开源镜像站",
+    "homepage": "https://mirrors.jcut.edu.cn/",
+    "big": "/1GB.bin"
+  },
+  "info": [],
+  "mirrors": [
+    {
+      "cname": "Adoptium",
+      "options_name": "Adoptium",
+      "url": "/Adoptium",
+      "status": "F1797947209O1785750628X1798552009",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/Adoptium/",
+      "size": "225.88G"
+    },
+    {
+      "cname": "alpine",
+      "options_name": "alpine",
+      "url": "/alpine",
+      "status": "F1798540221O1785838974X1798569021",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/alpine/",
+      "size": "2.72T"
+    },
+    {
+      "cname": "apache",
+      "options_name": "apache",
+      "url": "/apache",
+      "status": "F1798488562O1785699035X1798531762",
+      "upstream": "rsync://rsync.apache.org/apache-dist/",
+      "size": "398.56G"
+    },
+    {
+      "cname": "archlinux",
+      "options_name": "archlinux",
+      "url": "/archlinux",
+      "status": "F1798554741O1785828529X1798583541",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinux/",
+      "size": "134.36G"
+    },
+    {
+      "cname": "archlinuxcn",
+      "options_name": "archlinuxcn",
+      "url": "/archlinuxcn",
+      "status": "F1798558056O1785803032X1798601256",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/",
+      "size": "159.67G"
+    },
+    {
+      "cname": "bmclapi",
+      "options_name": "bmclapi",
+      "url": "/bmclapi",
+      "status": "F1798476684O1793988274X1798519884",
+      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/bmclapi/",
+      "size": "116.21G"
+    },
+    {
+      "cname": "centos",
+      "options_name": "centos",
+      "url": "/centos",
+      "status": "F1798506876O1789377593X1798550076",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/centos/",
+      "size": "2.67M"
+    },
+    {
+      "cname": "centos-vault",
+      "options_name": "centos-vault",
+      "url": "/centos-vault",
+      "status": "S1798359590X1798532390",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/centos-vault/",
+      "size": "2.56T"
+    },
+    {
+      "cname": "debian",
+      "options_name": "debian",
+      "url": "/debian",
+      "status": "F1798504374O1785782555X1798525974",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian/",
+      "size": "1.4T"
+    },
+    {
+      "cname": "debian-cd",
+      "options_name": "debian-cd",
+      "url": "/debian-cd",
+      "status": "F1798484768O1788244834X1798787168",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian-cd/",
+      "size": "70.15G"
+    },
+    {
+      "cname": "debian-security",
+      "options_name": "debian-security",
+      "url": "/debian-security",
+      "status": "F1798548762O1785450034X1798577562",
+      "upstream": "rsync://rsync.security.debian.org/debian-security/",
+      "size": "283.02G"
+    },
+    {
+      "cname": "epel",
+      "options_name": "epel",
+      "url": "/epel",
+      "status": "F1798504367O1785881212X1798547567",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/epel/",
+      "size": "519.59G"
+    },
+    {
+      "cname": "github-release",
+      "options_name": "github-release",
+      "url": "/github-release",
+      "status": "S1798554741X1798641141",
+      "upstream": "https://api.github.com/repos/",
+      "size": "34.02G"
+    },
+    {
+      "cname": "GNU",
+      "options_name": "GNU",
+      "url": "/GNU",
+      "status": "Y1798554741O1786907679X1798456211",
+      "upstream": "rsync://ftp.gnu.org/gnu/",
+      "size": "238.47G"
+    },
+    {
+      "cname": "kali",
+      "options_name": "kali",
+      "url": "/kali",
+      "status": "F1798512545O1786049844X1798555745",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/kali/",
+      "size": "744.80G"
+    },
+    {
+      "cname": "kali-images",
+      "options_name": "kali-images",
+      "url": "/kali-images",
+      "status": "F1798484763O1786085597X1798527963",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/kali-images/",
+      "size": "120.17G"
+    },
+    {
+      "cname": "kubernetes",
+      "options_name": "kubernetes",
+      "url": "/kubernetes",
+      "status": "F1798545507O0000000001X1798588707",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/kubernetes/",
+      "size": ""
+    },
+    {
+      "cname": "mysql",
+      "options_name": "mysql",
+      "url": "/mysql",
+      "status": "F1798360709O1786046666X1798533509",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/mysql/",
+      "size": "142.67G"
+    },
+    {
+      "cname": "nginx",
+      "options_name": "nginx",
+      "url": "/nginx",
+      "status": "S1798314447X1798919247",
+      "upstream": "http://nginx.org/packages/",
+      "size": "225G"
+    },
+    {
+      "cname": "nginx-src",
+      "options_name": "nginx-src",
+      "url": "/nginx-src",
+      "status": "S1798041254X1798646055",
+      "upstream": "https://nginx.org/download/",
+      "size": "835M"
+    },
+    {
+      "cname": "nodejs-release",
+      "options_name": "nodejs-release",
+      "url": "/nodejs-release",
+      "status": "F1798383823O1792292845X1798556623",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
+      "size": "512.16G"
+    },
+    {
+      "cname": "openeuler",
+      "options_name": "openeuler",
+      "url": "/openeuler",
+      "status": "Y1798512545O1785858882X1798417183",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/openeuler/",
+      "size": "7.71T"
+    },
+    {
+      "cname": "openjdk",
+      "options_name": "openjdk",
+      "url": "/openjdk",
+      "status": "S1798153251X1798758051",
+      "upstream": "http://repo.huaweicloud.com/openjdk/",
+      "size": "43G"
+    },
+    {
+      "cname": "python",
+      "options_name": "python",
+      "url": "/python",
+      "status": "F1798032148O1788245274X1798636948",
+      "upstream": "rsync://mirrors.nju.edu.cn/python/",
+      "size": "179.65G"
+    },
+    {
+      "cname": "rocky",
+      "options_name": "rocky",
+      "url": "/rocky",
+      "status": "Y1798231699O1785819674X1798196340",
+      "upstream": "rsync://msync.rockylinux.org/rocky-linux/",
+      "size": "4.60T"
+    },
+    {
+      "cname": "ubuntu",
+      "options_name": "ubuntu",
+      "url": "/ubuntu",
+      "status": "Y1798558056O1785825496X1798491329",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
+      "size": "5.08T"
+    },
+    {
+      "cname": "ubuntu-releases",
+      "options_name": "ubuntu-releases",
+      "url": "/ubuntu-releases",
+      "status": "F1798506872O1786047867X1798809272",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/",
+      "size": "59.36G"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
     "email": "lug@ustc.edu.cn",
     "group": "See https://lug.ustc.edu.cn/wiki/lug/contact/ for more information",
     "big": "/ustclug/1GB.bin",
-    "disk": "61.44 TiB / 72.69 TiB"
+    "disk": "61.46 TiB / 72.68 TiB"
   },
   "info": [
     {
@@ -1078,6 +1078,66 @@
       "distro": "Julia",
       "category": "app",
       "urls": [
+        {
+          "name": "1.13.6 (linux/x86, tar.gz)",
+          "url": "/julia-releases/bin/linux/x86/1.13/julia-1.13.6-linux-i686.tar.gz",
+          "size": 238079242
+        },
+        {
+          "name": "1.13.6 (linux/aarch64, tar.gz)",
+          "url": "/julia-releases/bin/linux/aarch64/1.13/julia-1.13.6-linux-aarch64.tar.gz",
+          "size": 293671473
+        },
+        {
+          "name": "1.13.6 (linux/x64, tar.gz)",
+          "url": "/julia-releases/bin/linux/x64/1.13/julia-1.13.6-linux-x86_64.tar.gz",
+          "size": 302907214
+        },
+        {
+          "name": "1.13.6 (win/x64, tar.gz)",
+          "url": "/julia-releases/bin/winnt/x64/1.13/julia-1.13.6-win64.tar.gz",
+          "size": 303934122
+        },
+        {
+          "name": "1.13.6 (win/x86, tar.gz)",
+          "url": "/julia-releases/bin/winnt/x86/1.13/julia-1.13.6-win32.tar.gz",
+          "size": 230747490
+        },
+        {
+          "name": "1.13.6 (win/x64, exe)",
+          "url": "/julia-releases/bin/winnt/x64/1.13/julia-1.13.6-win64.exe",
+          "size": 171326128
+        },
+        {
+          "name": "1.13.6 (win/x86, exe)",
+          "url": "/julia-releases/bin/winnt/x86/1.13/julia-1.13.6-win32.exe",
+          "size": 129134704
+        },
+        {
+          "name": "1.13.6 (mac/aarch64, tar.gz)",
+          "url": "/julia-releases/bin/mac/aarch64/1.13/julia-1.13.6-macaarch64.tar.gz",
+          "size": 226068016
+        },
+        {
+          "name": "1.13.6 (mac/x64, tar.gz)",
+          "url": "/julia-releases/bin/mac/x64/1.13/julia-1.13.6-mac64.tar.gz",
+          "size": 276410788
+        },
+        {
+          "name": "1.13.6 (mac/aarch64, dmg)",
+          "url": "/julia-releases/bin/mac/aarch64/1.13/julia-1.13.6-macaarch64.dmg",
+          "size": 212280707
+        },
+        {
+          "name": "1.13.6 (mac/x64, dmg)",
+          "url": "/julia-releases/bin/mac/x64/1.13/julia-1.13.6-mac64.dmg",
+          "size": 267149488
+        },
+        {
+          "name": "1.13.6 (freebsd/x64, tar.gz)",
+          "url": "/julia-releases/bin/freebsd/x64/1.13/julia-1.13.6-freebsd-x86_64.tar.gz",
+          "size": 269426969
+        },
         {
           "name": "1.13.5 (linux/x86, tar.gz)",
           "url": "/julia-releases/bin/linux/x86/1.13/julia-1.13.5-linux-i686.tar.gz",
@@ -7466,12 +7526,12 @@
         {
           "name": "devel (Windows，不稳定版)",
           "url": "/CRAN/bin/windows/base/R-devel-win.exe",
-          "size": 92145181
+          "size": 92156350
         },
         {
           "name": "4.6.2patched (Windows，不稳定版)",
           "url": "/CRAN/bin/windows/base/R-4.6.2patched-win.exe",
-          "size": 93828157
+          "size": 93827696
         },
         {
           "name": "4.6.2 (Windows)",
@@ -7511,19 +7571,34 @@
       "category": "os",
       "urls": [
         {
-          "name": "2026-12-28 (lite, bookworm-arm64)",
-          "url": "/raspberry-pi-os-images/raspios_oldstable_lite_arm64/images/raspios_oldstable_lite_arm64-2026-12-28/2026-12-28-raspios-bookworm-arm64-lite.img.xz",
-          "size": 442942124
+          "name": "2026-12-29 (lite, bookworm-armhf)",
+          "url": "/raspberry-pi-os-images/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2026-12-29/2026-12-29-raspios-bookworm-armhf-lite.img.xz",
+          "size": 525131152
         },
         {
-          "name": "2026-12-28 (arm64, bookworm)",
-          "url": "/raspberry-pi-os-images/raspios_oldstable_arm64/images/raspios_oldstable_arm64-2026-12-28/2026-12-28-raspios-bookworm-arm64.img.xz",
-          "size": 1232836808
+          "name": "2026-12-29 (arm64, bookworm)",
+          "url": "/raspberry-pi-os-images/raspios_oldstable_arm64/images/raspios_oldstable_arm64-2026-12-29/2026-12-29-raspios-bookworm-arm64.img.xz",
+          "size": 1233869512
         },
         {
-          "name": "2026-12-28 (full, bookworm-arm64)",
-          "url": "/raspberry-pi-os-images/raspios_oldstable_full_arm64/images/raspios_oldstable_full_arm64-2026-12-28/2026-12-28-raspios-bookworm-arm64-full.img.xz",
-          "size": 3645644924
+          "name": "2026-12-29 (armhf, bookworm)",
+          "url": "/raspberry-pi-os-images/raspios_oldstable_armhf/images/raspios_oldstable_armhf-2026-12-29/2026-12-29-raspios-bookworm-armhf.img.xz",
+          "size": 1286801144
+        },
+        {
+          "name": "2026-12-29 (full, trixie-arm64)",
+          "url": "/raspberry-pi-os-images/raspios_full_arm64/images/raspios_full_arm64-2026-12-29/2026-12-29-raspios-trixie-arm64-full.img.xz",
+          "size": 3654664968
+        },
+        {
+          "name": "2026-12-29 (full, bookworm-armhf)",
+          "url": "/raspberry-pi-os-images/raspios_oldstable_full_armhf/images/raspios_oldstable_full_armhf-2026-12-29/2026-12-29-raspios-bookworm-armhf-full.img.xz",
+          "size": 2958219168
+        },
+        {
+          "name": "2026-12-29 (full, bookworm-arm64)",
+          "url": "/raspberry-pi-os-images/raspios_oldstable_full_arm64/images/raspios_oldstable_full_arm64-2026-12-29/2026-12-29-raspios-bookworm-arm64-full.img.xz",
+          "size": 3639464916
         }
       ]
     },
@@ -8374,31 +8449,31 @@
       "status": "C",
       "help": "/help/anaconda.html",
       "upstream": "",
-      "size": "719.28 GiB"
+      "size": "719.38 GiB"
     },
     {
       "cname": "anthon",
       "desc": "Anthon Linux（安同 Linux）的安装镜像和官方软件包仓库",
       "url": "/anthon",
-      "status": "S1798481782X1798567980",
+      "status": "S1798568358X1798654380",
       "help": "/help/anthon.html",
       "upstream": "rsync://repo-us.aosc.io/anthon-nodbg/",
-      "size": "1.00 TiB"
+      "size": "1.02 TiB"
     },
     {
       "cname": "AOSP",
       "desc": "Android 操作系统源代码",
       "url": "/aosp",
-      "status": "Y1798489808O1798416528X1798576200",
+      "status": "Y1798576208O1798506485X1798662600",
       "help": "/help/aosp.html",
       "upstream": "https://android.googlesource.com/mirror/manifest",
-      "size": "2.67 TiB"
+      "size": "2.69 TiB"
     },
     {
       "cname": "aosp-monthly",
       "desc": "AOSP（Android 系统源码）镜像每月打包",
       "url": "/aosp-monthly",
-      "status": "S1798488911X1798575300",
+      "status": "S1798575310X1798661700",
       "help": "",
       "upstream": "rsync://mirrors.bfsu.edu.cn/aosp-monthly/",
       "size": "101.78 GiB"
@@ -8407,43 +8482,43 @@
       "cname": "apache",
       "desc": "Apache 基金会赞助的各个项目",
       "url": "/apache",
-      "status": "S1798483060X1798569300",
+      "status": "S1798569349X1798655700",
       "help": "",
       "upstream": "rsync://rsync.apache.org/apache-dist/",
-      "size": "409.58 GiB"
+      "size": "409.59 GiB"
     },
     {
       "cname": "archlinux",
       "desc": "Arch Linux 的安装镜像和官方软件包仓库",
       "url": "/archlinux",
-      "status": "S1798497684X1798501260",
+      "status": "S1798573287X1798576860",
       "help": "/help/archlinux.html",
       "upstream": "rsync://rsync.archlinux.org/ftp_tier1",
-      "size": "126.58 GiB"
+      "size": "126.73 GiB"
     },
     {
       "cname": "archlinuxarm",
       "desc": "用于 ARM 平台的 Arch Linux 镜像和软件包仓库",
       "url": "/archlinuxarm",
-      "status": "S1798496376X1798516980",
+      "status": "S1798560455X1798581780",
       "help": "/help/archlinuxarm.html",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/archlinux-arm/",
-      "size": "130.70 GiB"
+      "size": "130.78 GiB"
     },
     {
       "cname": "archlinuxcn",
       "desc": "由 Arch Linux 中文社区驱动的非官方用户仓库，包含中文用户常用软件、工具、字体/美化包等",
       "url": "/archlinuxcn",
-      "status": "S1798496837X1798511220",
+      "status": "S1798576764X1798583220",
       "help": "/help/archlinuxcn.html",
       "upstream": "rsync://sync.repo.archlinuxcn.org/repo/",
-      "size": "169.72 GiB"
+      "size": "169.36 GiB"
     },
     {
       "cname": "armbian",
       "desc": "Armbian（面向 ARM 单板机的发行版）的软件源",
       "url": "/armbian",
-      "status": "S1798457462X1798543800",
+      "status": "S1798544225X1798630200",
       "help": "/help/armbian.html",
       "upstream": "rsync://rsync.armbian.com/apt",
       "size": "143.41 GiB"
@@ -8452,25 +8527,25 @@
       "cname": "armbian-releases",
       "desc": "Armbian 的安装镜像",
       "url": "/armbian-dl",
-      "status": "S1798468216X1798554600",
+      "status": "S1798564615X1798641000",
       "help": "",
       "upstream": "rsync://rsync.armbian.com/dl/",
-      "size": "851.07 GiB"
+      "size": "852.91 GiB"
     },
     {
       "cname": "bioconductor",
       "desc": "开源的基因数据分析处理工具",
       "url": "/bioc",
-      "status": "F1798484108O1796067902X1798570500",
+      "status": "F1798570508O1796067902X1798656900",
       "help": "",
       "upstream": "rsync://master.bioconductor.org//",
-      "size": "520.20 GiB"
+      "size": "520.22 GiB"
     },
     {
       "cname": "bjlx",
       "desc": "北京龙芯 & Debian 俱乐部的公开软件源",
       "url": "/bjlx",
-      "status": "S1798486510X1798572900",
+      "status": "S1798572911X1798659300",
       "help": "",
       "upstream": "rsync://rsync.anheng.com.cn/bjlx/",
       "size": "4.86 GiB"
@@ -8479,7 +8554,7 @@
       "cname": "blackarch",
       "desc": "用于安全评估的基于 Arch Linux 的轻量级发行版",
       "url": "/blackarch",
-      "status": "S1798485335X1798571700",
+      "status": "S1798571734X1798658100",
       "help": "/help/blackarch.html",
       "upstream": "rsync://www.blackarch.org/blackarch/",
       "size": "44.94 GiB"
@@ -8488,25 +8563,25 @@
       "cname": "bmclapi",
       "desc": "BMCLAPI 提供的 Minecraft Maven 依赖文件",
       "url": "/bmclapi",
-      "status": "S1798486525X1798500900",
+      "status": "S1798572927X1798587300",
       "help": "",
       "upstream": "rsync://s3p.933.moe/bmclapi/maven/",
-      "size": "131.31 GiB"
+      "size": "131.46 GiB"
     },
     {
       "cname": "cachyos",
       "desc": "CachyOS 的安装镜像和官方软件包仓库",
       "url": "/cachyos",
-      "status": "S1798498306X1798501860",
+      "status": "S1798573913X1798577460",
       "help": "/help/cachyos.html",
       "upstream": "rsync://cachyos-upstream/cachyos",
-      "size": "200.53 GiB"
+      "size": "200.62 GiB"
     },
     {
       "cname": "centos-stream",
       "desc": "CentOS Stream 的安装镜像和官方软件包仓库",
       "url": "/centos-stream",
-      "status": "S1798487354X1798501560",
+      "status": "S1798573591X1798587960",
       "help": "/help/centos-stream.html",
       "upstream": "rsync://rsync.stream.centos.org/CentOS-Stream-All",
       "size": "1.31 TiB"
@@ -8524,7 +8599,7 @@
       "cname": "ceph",
       "desc": "高性能对象存储和文件系统",
       "url": "/ceph",
-      "status": "S1798486116X1798568100",
+      "status": "S1798568188X1798654500",
       "help": "/help/ceph.html",
       "upstream": "rsync://download.ceph.com/ceph/",
       "size": "317.00 GiB"
@@ -8533,43 +8608,43 @@
       "cname": "CPAN",
       "desc": "Perl 语言软件库",
       "url": "/CPAN",
-      "status": "S1798486680X1798573020",
+      "status": "S1798573074X1798659420",
       "help": "/help/CPAN.html",
       "upstream": "rsync://cpan-rsync.perl.org/CPAN/",
-      "size": "39.62 GiB"
+      "size": "39.72 GiB"
     },
     {
       "cname": "CRAN",
       "desc": "R 语言的可执行文件、源代码和说明文件，也收录了各种用户撰写的软件包",
       "url": "/CRAN",
-      "status": "S1798495714X1798573620",
+      "status": "S1798576104X1798660020",
       "help": "/help/CRAN.html",
       "upstream": "rsync://cran.r-project.org//",
-      "size": "712.70 GiB"
+      "size": "712.64 GiB"
     },
     {
       "cname": "crates.io-index",
       "desc": "Rust 软件包注册表 crates.io 的索引",
       "url": "/crates.io-index",
-      "status": "S1798498221X1798501500",
+      "status": "S1798573951X1798577100",
       "help": "/help/crates.io-index.html",
       "upstream": "https://crates.io",
-      "size": "1.00 TiB"
+      "size": "1.01 TiB"
     },
     {
       "cname": "CTAN",
       "desc": "TeX 的各种发行版、软件包和文档",
       "url": "/CTAN",
-      "status": "S1798498050X1798501620",
+      "status": "S1798573653X1798577220",
       "help": "",
       "upstream": "rsync://rsync.dante.ctan.org/CTAN",
-      "size": "68.95 GiB"
+      "size": "68.99 GiB"
     },
     {
       "cname": "ctex",
       "desc": "CTEX 安装镜像存档",
       "url": "/ctex",
-      "status": "S1798489569X1798575960",
+      "status": "S1798575969X1798662360",
       "help": "",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ctex/",
       "size": "15.46 GiB"
@@ -8578,7 +8653,7 @@
       "cname": "cygwin",
       "desc": "Cygwin 官方软件包仓库",
       "url": "/cygwin",
-      "status": "S1798487784X1798573980",
+      "status": "S1798574049X1798660380",
       "help": "",
       "upstream": "rsync://cygwin.com/cygwin-ftp/",
       "size": "130.28 GiB"
@@ -8587,25 +8662,25 @@
       "cname": "deb-multimedia",
       "desc": "面向 Debian 的第三方多媒体软件包仓库",
       "url": "/deb-multimedia",
-      "status": "S1798483526X1798569900",
+      "status": "S1798569953X1798656300",
       "help": "/help/deb-multimedia.html",
       "upstream": "rsync://www.deb-multimedia.org/deb/",
-      "size": "21.42 GiB"
+      "size": "21.70 GiB"
     },
     {
       "cname": "debian",
       "desc": "Debian Linux 的官方软件包仓库",
       "url": "/debian",
-      "status": "S1798491000X1798509480",
+      "status": "S1798574401X1798595880",
       "help": "/help/debian.html",
       "upstream": "rsync://syncproxy2.wna.debian.org/debian/",
-      "size": "2.23 TiB"
+      "size": "2.22 TiB"
     },
     {
       "cname": "debian-cd",
       "desc": "Debian Linux 的安装镜像",
       "url": "/debian-cd",
-      "status": "S1798474016X1798559700",
+      "status": "S1798560428X1798646100",
       "help": "/help/debian-cd.html",
       "upstream": "rsync://cdimage.debian.org/debian-cd/",
       "size": "239.01 GiB"
@@ -8623,16 +8698,16 @@
       "cname": "debian-security",
       "desc": "Debian Linux 的安全更新",
       "url": "/debian-security",
-      "status": "S1798483942X1798505520",
+      "status": "S1798570341X1798591920",
       "help": "/help/debian-security.html",
       "upstream": "rsync://rsync.security.debian.org/debian-security",
-      "size": "154.12 GiB"
+      "size": "154.81 GiB"
     },
     {
       "cname": "debiancn",
       "desc": "Debian 中文社区维护的软件包仓库",
       "url": "/debiancn",
-      "status": "S1798480031X1798566420",
+      "status": "S1798566432X1798652820",
       "help": "/help/debiancn.html",
       "upstream": "rsync://repo.debiancn.org/debiancn/",
       "size": "2.54 GiB"
@@ -8650,7 +8725,7 @@
       "cname": "deepin",
       "desc": "Deepin Linux 的官方软件包仓库",
       "url": "/deepin",
-      "status": "S1798465301X1798551600",
+      "status": "F1798551608O1798465301X1798638000",
       "help": "",
       "upstream": "rsync://rsync.deepin.com/deepin/",
       "size": "1.27 TiB"
@@ -8659,7 +8734,7 @@
       "cname": "deepin-cd",
       "desc": "Deepin Linux 的安装镜像",
       "url": "/deepin-cd",
-      "status": "S1798478114X1798564500",
+      "status": "S1798564513X1798650900",
       "help": "",
       "upstream": "rsync://rsync.deepin.com/cdimage/",
       "size": "224.39 GiB"
@@ -8668,7 +8743,7 @@
       "cname": "docker-ce",
       "desc": "Docker Community Edition 的安装包",
       "url": "/docker-ce",
-      "status": "S1798491013X1798575000",
+      "status": "Y1798575008O1798491013X1798661400",
       "help": "/help/docker-ce.html",
       "upstream": "https://download.docker.com/",
       "size": "490.85 GiB"
@@ -8677,16 +8752,16 @@
       "cname": "elpa",
       "desc": "Emacs 内建包管理器 package.el 的软件源",
       "url": "/elpa",
-      "status": "S1798489000X1798574700",
+      "status": "S1798575421X1798661100",
       "help": "/help/elpa.html",
       "upstream": "rsync://mirrors.bfsu.edu.cn/elpa/",
-      "size": "8.92 GiB"
+      "size": "9.35 GiB"
     },
     {
       "cname": "elrepo",
       "desc": "RHEL 及其变体的 RPM 软件包仓库",
       "url": "/elrepo",
-      "status": "S1798413924X1798500300",
+      "status": "S1798500326X1798586700",
       "help": "",
       "upstream": "rsync://ftp.yz.yamagata-u.ac.jp/pub/linux/RPMS/elrepo/",
       "size": "92.72 GiB"
@@ -8695,16 +8770,16 @@
       "cname": "emacs.git",
       "desc": "GNU Emacs 的源码 Git 仓库",
       "url": "/emacs.git",
-      "status": "S1798486235X1798572600",
+      "status": "S1798572635X1798659000",
       "help": "",
       "upstream": "git://git.savannah.gnu.org/emacs.git",
-      "size": "612.99 MiB"
+      "size": "613.60 MiB"
     },
     {
       "cname": "entware",
       "desc": "",
       "url": "/entware",
-      "status": "S1798482173X1798568520",
+      "status": "S1798568925X1798654920",
       "help": "",
       "upstream": "rsync://bin.entware.net/entware/",
       "size": "201.94 GiB"
@@ -8713,16 +8788,16 @@
       "cname": "epel",
       "desc": "企业版 Linux 附加软件包",
       "url": "/epel",
-      "status": "S1798498168X1798516140",
+      "status": "S1798566567X1798584540",
       "help": "/help/epel.html",
       "upstream": "rsync://ftp-stud.hs-esslingen.de/fedora-epel",
-      "size": "737.60 GiB"
+      "size": "736.99 GiB"
     },
     {
       "cname": "epel-archive",
       "desc": "历史版本的企业版 Linux 附加软件包",
       "url": "/epel-archive",
-      "status": "S1798498159X1798516140",
+      "status": "S1798566561X1798584540",
       "help": "",
       "upstream": "rsync://ftp-stud.hs-esslingen.de/fedora-archive/epel/7",
       "size": "79.78 GiB"
@@ -8731,18 +8806,18 @@
       "cname": "fedora",
       "desc": "Fedora Linux 的安装镜像和官方软件包仓库",
       "url": "/fedora",
-      "status": "S1798492726X1798510500",
+      "status": "S1798561155X1798578900",
       "help": "/help/fedora.html",
       "upstream": "rsync://dl.fedoraproject.org/fedora-enchilada/linux/",
-      "size": "2.07 TiB"
+      "size": "2.08 TiB"
     },
     {
       "cname": "fedora-altarch",
       "desc": "Fedora Linux 额外平台的安装镜像和官方软件包仓库",
       "url": "/fedora-altarch",
-      "status": "F1798497488O1797583096X1798515480",
+      "status": "S1798565896X1798583880",
       "help": "",
-      "upstream": "rsync://fr2.rpmfind.net/fedora-secondary",
+      "upstream": "rsync://dl.fedoraproject.org/fedora-secondary",
       "size": "288.22 MiB"
     },
     {
@@ -8752,13 +8827,13 @@
       "status": "C",
       "help": "/help/flathub.html",
       "upstream": "https://dl.flathub.org/repo/",
-      "size": "505.23 GiB"
+      "size": "504.91 GiB"
     },
     {
       "cname": "FreeBSD",
       "desc": "FreeBSD 的安装镜像和系统发布文件",
       "url": "/freebsd",
-      "status": "S1798492994X1798514580",
+      "status": "S1798557797X1798579380",
       "help": "/help/freebsd.html",
       "upstream": "rsync://ftp.kr.freebsd.org/FreeBSD/",
       "size": "301.89 GiB"
@@ -8770,58 +8845,58 @@
       "status": "C",
       "help": "/help/freebsd-pkg.html",
       "upstream": "",
-      "size": "516.01 GiB"
+      "size": "515.83 GiB"
     },
     {
       "cname": "FreeBSD-ports",
       "desc": "FreeBSD Ports 软件集合",
       "url": "/freebsd-ports",
-      "status": "S1798483514X1798568580",
+      "status": "S1798570167X1798654980",
       "help": "/help/freebsd-ports.html",
       "upstream": "http://distcache.freebsd.org/ports-distfiles",
-      "size": "336.39 GiB"
+      "size": "337.45 GiB"
     },
     {
       "cname": "gentoo",
       "desc": "Gentoo Linux 的 Stage 3 镜像",
       "url": "/gentoo",
-      "status": "S1798498677X1798512840",
+      "status": "F1798570448O1798565167X1798584840",
       "help": "/help/gentoo.html",
       "upstream": "rsync://masterdistfiles.gentoo.org/gentoo/",
-      "size": "1.56 TiB"
+      "size": "1.55 TiB"
     },
     {
       "cname": "gentoo-portage",
       "desc": "Gentoo Linux 的 Portage 包管理器镜像源（HTTP / rsync 访问）",
       "url": "/gentoo-portage",
-      "status": "S1798478507X1798499880",
+      "status": "S1798565056X1798586280",
       "help": "/help/gentoo-portage.html",
       "upstream": "rsync://mirror.yandex.ru/gentoo-portage/",
-      "size": "379.92 MiB"
+      "size": "379.59 MiB"
     },
     {
       "cname": "gentoo.git",
       "desc": "Gentoo Linux 源代码镜像的 Git 仓库",
       "url": "/gentoo.git",
-      "status": "S1798496218X1798517220",
+      "status": "S1798561902X1798582020",
       "help": "/help/gentoo.git.html",
       "upstream": "https://github.com/gentoo-mirror/gentoo.git",
-      "size": "10.27 GiB"
+      "size": "11.02 GiB"
     },
     {
       "cname": "ghcup",
       "desc": "GHCup 提供的 Haskell 工具链安装元数据与二进制文件",
       "url": "/ghcup",
-      "status": "F1798453208O1798366829X1798539600",
+      "status": "S1798539631X1798626000",
       "help": "/help/ghcup.html",
       "upstream": "https://www.haskell.org/ghcup/",
-      "size": "540.51 GiB"
+      "size": "540.53 GiB"
     },
     {
       "cname": "gimp",
       "desc": "GIMP 图像处理软件的源码与发布文件",
       "url": "/gimp",
-      "status": "S1798414395X1798500780",
+      "status": "S1798500818X1798587180",
       "help": "",
       "upstream": "rsync://rsync.mirrorservice.org/ftp.gimp.org/pub/gimp/",
       "size": "77.13 GiB"
@@ -8830,7 +8905,7 @@
       "cname": "github-release",
       "desc": "一些项目的 Github Release 镜像",
       "url": "/github-release",
-      "status": "S1798484504X1798570860",
+      "status": "S1798570915X1798657260",
       "help": "/help/github-release.html",
       "upstream": "https://github.com/",
       "size": "100.12 GiB"
@@ -8848,7 +8923,7 @@
       "cname": "gmtdata",
       "desc": "GMT 使用的全球地理与地球科学数据集",
       "url": "/gmtdata",
-      "status": "S1798483186X1798569540",
+      "status": "S1798569565X1798655940",
       "help": "",
       "upstream": "rsync://oceania.generic-mapping-tools.org/gmtdata/",
       "size": "81.60 GiB"
@@ -8857,7 +8932,7 @@
       "cname": "gnu",
       "desc": "GNU 项目的软件包（源代码、文档和部分平台的二进制文件）",
       "url": "/gnu",
-      "status": "S1798487122X1798573500",
+      "status": "S1798573545X1798659900",
       "help": "",
       "upstream": "rsync://ftp.jaist.ac.jp/pub/GNU/",
       "size": "228.84 GiB"
@@ -8866,34 +8941,34 @@
       "cname": "hackage",
       "desc": "Haskell 社区的中心软件包仓库",
       "url": "/hackage",
-      "status": "S1798420321X1798506660",
+      "status": "S1798506718X1798593060",
       "help": "/help/hackage.html",
       "upstream": "https://hackage.haskell.org",
-      "size": "21.41 GiB"
+      "size": "21.46 GiB"
     },
     {
       "cname": "homebrew",
       "desc": "Homebrew 包管理器的源码 Git 仓库",
       "url": "/brew.git",
-      "status": "S1798498391X1798501980",
+      "status": "S1798573997X1798577580",
       "help": "/help/brew.git.html",
       "upstream": "https://github.com/Homebrew/brew.git",
-      "size": "157.10 MiB"
+      "size": "173.05 MiB"
     },
     {
       "cname": "homebrew-bottles",
       "desc": "预编译的 Homebrew 软件包",
       "url": "/homebrew-bottles",
-      "status": "S1798499190X1798502100",
+      "status": "S1798574617X1798577700",
       "help": "/help/homebrew-bottles.html",
       "upstream": "https://ghcr.io/v2/homebrew/",
-      "size": "518.36 GiB"
+      "size": "514.63 GiB"
     },
     {
       "cname": "immortalwrt",
       "desc": "面向路由器和嵌入式设备的 ImmortalWrt 固件与软件包",
       "url": "/immortalwrt",
-      "status": "S1798472311X1798557180",
+      "status": "S1798557442X1798643580",
       "help": "/help/immortalwrt.html",
       "upstream": "rsync://rsync-mirror-china.infra.immortalwrt.org/releases-mirror-default",
       "size": "2.18 TiB"
@@ -8902,7 +8977,7 @@
       "cname": "incus",
       "desc": "Incus 系统容器与虚拟机管理器的软件包",
       "url": "/incus",
-      "status": "S1798480615X1798566900",
+      "status": "S1798567010X1798653300",
       "help": "",
       "upstream": "https://pkgs.zabbly.com/incus/",
       "size": "3.49 GiB"
@@ -8911,7 +8986,7 @@
       "cname": "influxdata",
       "desc": "时间序列数据平台",
       "url": "/influxdata",
-      "status": "S1798489398X1798575780",
+      "status": "S1798492994X1798579380",
       "help": "/help/influxdata.html",
       "upstream": "",
       "size": "67.44 GiB"
@@ -8920,34 +8995,34 @@
       "cname": "jenkins",
       "desc": "用 Java 编写的持续集成框架",
       "url": "/jenkins",
-      "status": "S1798485166X1798571460",
+      "status": "S1798571520X1798657860",
       "help": "",
       "upstream": "rsync://rsync.osuosl.org/jenkins/",
-      "size": "180.03 GiB"
+      "size": "180.06 GiB"
     },
     {
       "cname": "julia-releases",
       "desc": "Julia 二进制程序镜像",
       "url": "/julia-releases",
-      "status": "S1798487290X1798573500",
+      "status": "S1798573670X1798659900",
       "help": "",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/julia-releases/",
-      "size": "476.52 GiB"
+      "size": "478.76 GiB"
     },
     {
       "cname": "kali",
       "desc": "Kali Linux 的官方软件包仓库",
       "url": "/kali",
-      "status": "S1798472626X1798557180",
+      "status": "S1798557799X1798643580",
       "help": "/help/kali.html",
       "upstream": "rsync://archive.kali.org/kali/",
-      "size": "696.68 GiB"
+      "size": "701.46 GiB"
     },
     {
       "cname": "kali-images",
       "desc": "Kali Linux 的安装镜像",
       "url": "/kali-images",
-      "status": "S1798485197X1798571580",
+      "status": "S1798571597X1798657980",
       "help": "",
       "upstream": "rsync://archive.kali.org/kali-images/",
       "size": "114.62 GiB"
@@ -8956,16 +9031,16 @@
       "cname": "kde-application",
       "desc": "KDE 应用程序源码镜像",
       "url": "/kde-application",
-      "status": "S1798484535X1798570620",
+      "status": "S1798570940X1798657020",
       "help": "",
       "upstream": "rsync://rsync.kde.org/applicationdata/",
-      "size": "602.69 GiB"
+      "size": "599.42 GiB"
     },
     {
       "cname": "kernel.org",
       "desc": "kernel.org 托管的 Linux 内核及相关项目发布文件",
       "url": "/kernel.org",
-      "status": "S1798483175X1798504740",
+      "status": "S1798569898X1798591140",
       "help": "",
       "upstream": "rsync://rsync.kernel.org/pub/",
       "size": "1.85 TiB"
@@ -8992,16 +9067,16 @@
       "cname": "kodi",
       "desc": "开源的多媒体播放器，原名 XBMC",
       "url": "/xbmc",
-      "status": "S1798484407X1798568820",
+      "status": "S1798570535X1798655220",
       "help": "/help/xbmc.html",
       "upstream": "rsync://mirror.yandex.ru/mirrors/xbmc/",
-      "size": "412.26 GiB"
+      "size": "416.58 GiB"
     },
     {
       "cname": "kubernetes",
       "desc": "Kubernetes 是用于集群自动部署和管理的开源系统",
       "url": "/kubernetes",
-      "status": "S1798485917X1798572300",
+      "status": "S1798572315X1798658700",
       "help": "/help/kubernetes.html",
       "upstream": "rsync://stage.opensuse.org/buildservice-repos-main/isv:/kubernetes:/",
       "size": "69.79 GiB"
@@ -9010,7 +9085,7 @@
       "cname": "lfs",
       "desc": "Linux From Scratch 构建系统所需的源码包",
       "url": "/lfs",
-      "status": "S1798478714X1798565100",
+      "status": "S1798565114X1798651500",
       "help": "",
       "upstream": "rsync://ftp.osuosl.org/lfs/",
       "size": "46.74 GiB"
@@ -9019,7 +9094,7 @@
       "cname": "libnvidia-container",
       "desc": "NVIDIA Container Toolkit 的软件包",
       "url": "/libnvidia-container",
-      "status": "S1798414812X1798501200",
+      "status": "S1798501213X1798587600",
       "help": "/help/libnvidia-container.html",
       "upstream": "https://github.com/NVIDIA/libnvidia-container.git",
       "size": "6.98 GiB"
@@ -9028,7 +9103,7 @@
       "cname": "libreelec",
       "desc": "面向家庭影院设备的 LibreELEC 系统镜像",
       "url": "/libreelec",
-      "status": "S1798485915X1798572300",
+      "status": "S1798572315X1798658700",
       "help": "",
       "upstream": "rsync://releases.libreelec.tv/releases/",
       "size": "84.73 GiB"
@@ -9037,19 +9112,19 @@
       "cname": "libreoffice",
       "desc": "自由的办公软件套件",
       "url": "/tdf",
-      "status": "S1798487039X1798573380",
+      "status": "S1798573396X1798659780",
       "help": "",
       "upstream": "rsync://rsync.documentfoundation.org/tdf-pub/",
-      "size": "152.54 GiB"
+      "size": "152.01 GiB"
     },
     {
       "cname": "lineage-rom",
       "desc": "最大的社区 Android 发行版之一 Lineage 的 ROM",
       "url": "/lineageos",
-      "status": "S1798479018X1798564380",
+      "status": "S1798565844X1798650780",
       "help": "",
       "upstream": "rsync://mirror.accum.se/mirror/lineageos/",
-      "size": "1.52 TiB"
+      "size": "1.53 TiB"
     },
     {
       "cname": "linux-stable.git",
@@ -9064,7 +9139,7 @@
       "cname": "linuxmint",
       "desc": "Linux Mint 的官方软件源",
       "url": "/linuxmint",
-      "status": "S1798480424X1798501980",
+      "status": "S1798566804X1798588380",
       "help": "/help/linuxmint.html",
       "upstream": "rsync://rsync-packages.linuxmint.com/packages/",
       "size": "42.87 GiB"
@@ -9073,7 +9148,7 @@
       "cname": "linuxmint-cd",
       "desc": "Linux Mint 的安装镜像",
       "url": "/linuxmint-cd",
-      "status": "S1798480516X1798566900",
+      "status": "S1798566914X1798653300",
       "help": "",
       "upstream": "rsync://pub.linuxmint.com/pub/",
       "size": "163.65 GiB"
@@ -9091,16 +9166,16 @@
       "cname": "manjaro",
       "desc": "Manjaro Linux 的官方软件源",
       "url": "/manjaro",
-      "status": "S1798489732X1798511220",
+      "status": "S1798576097X1798597620",
       "help": "/help/manjaro.html",
       "upstream": "rsync://ftp.tsukuba.wide.ad.jp/manjaro/",
-      "size": "250.55 GiB"
+      "size": "251.19 GiB"
     },
     {
       "cname": "mariadb",
       "desc": "衍生于 MySQL 的开源关系数据库",
       "url": "/mariadb",
-      "status": "S1798486395X1798572780",
+      "status": "S1798572795X1798659180",
       "help": "/help/mariadb.html",
       "upstream": "rsync://mirror.xtom.com/mariadb/",
       "size": "171.42 GiB"
@@ -9109,7 +9184,7 @@
       "cname": "monitoring-plugins",
       "desc": "Nagios 等监控系统使用的检查插件",
       "url": "/monitoring-plugins",
-      "status": "S1798487594X1798573980",
+      "status": "S1798573994X1798660380",
       "help": "",
       "upstream": "rsync://rsync.monitoring-plugins.org/plugins/",
       "size": "129.72 MiB"
@@ -9145,10 +9220,10 @@
       "cname": "msys2",
       "desc": "用于编译原生 Windows 程序的类 Linux 开发环境",
       "url": "/msys2",
-      "status": "S1798487755X1798574100",
+      "status": "S1798574428X1798660500",
       "help": "/help/msys2.html",
       "upstream": "rsync://repo.msys2.org/builds/",
-      "size": "1019.19 GiB"
+      "size": "1022.23 GiB"
     },
     {
       "cname": "mysql",
@@ -9184,13 +9259,13 @@
       "status": "C",
       "help": "/help/nix-channels.html",
       "upstream": "",
-      "size": "937.44 GiB"
+      "size": "938.86 GiB"
     },
     {
       "cname": "nodejs-release",
       "desc": "预编译的 Node.js 二进制程序",
       "url": "/node",
-      "status": "Y1798499228O1798413647X1798585620",
+      "status": "S1798500074X1798585620",
       "help": "/help/node.html",
       "upstream": "http://nodejs.org/dist/",
       "size": "708.87 GiB"
@@ -9199,7 +9274,7 @@
       "cname": "openeuler",
       "desc": "openEuler Linux 的安装镜像和官方软件包仓库",
       "url": "/openeuler",
-      "status": "S1798483737X1798569900",
+      "status": "S1798570170X1798656300",
       "help": "/help/openeuler.html",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/openeuler/",
       "size": "13.20 TiB"
@@ -9217,19 +9292,19 @@
       "cname": "opensuse",
       "desc": "openSUSE 的安装镜像和官方软件包仓库",
       "url": "/opensuse",
-      "status": "S1798413620X1798499880",
+      "status": "S1798496436X1798582620",
       "help": "/help/opensuse.html",
       "upstream": "",
-      "size": "1.23 TiB"
+      "size": "1.24 TiB"
     },
     {
       "cname": "openwrt",
       "desc": "OpenWrt/LEDE 软件包镜像源",
       "url": "/openwrt",
-      "status": "Y1798496888O1798455925X1798511280",
+      "status": "S1798571556X1798583280",
       "help": "/help/openwrt.html",
       "upstream": "rsync://rsync.openwrt.org/releases-mirror-default",
-      "size": "1.68 TiB"
+      "size": "1.66 TiB"
     },
     {
       "cname": "packaging-gitea",
@@ -9316,7 +9391,7 @@
       "cname": "qt",
       "desc": "跨平台软件开发库 Qt 的源码、开发工具、文档等",
       "url": "/qtproject",
-      "status": "S1798481929X1798568220",
+      "status": "S1798568776X1798654620",
       "help": "/help/qtproject.html",
       "upstream": "rsync://master.qt-project.org/qt-all/",
       "size": "2.01 TiB"
@@ -9325,10 +9400,10 @@
       "cname": "raspberry-pi-os-images",
       "desc": "Raspberry Pi OS（原 Raspbian）的安装镜像",
       "url": "/raspberry-pi-os-images",
-      "status": "S1798485155X1798571220",
+      "status": "S1798571567X1798657620",
       "help": "/help/raspberry-pi-os-images.html",
       "upstream": "https://downloads.raspberrypi.org//./",
-      "size": "540.72 GiB"
+      "size": "548.12 GiB"
     },
     {
       "cname": "raspberrypi",
@@ -9352,7 +9427,7 @@
       "cname": "raspbian-addons",
       "desc": "面向 Raspbian 的第三方附加软件包",
       "url": "/raspbian-addons",
-      "status": "S1798461439X1798547820",
+      "status": "S1798547842X1798634220",
       "help": "/help/raspbian-addons.html",
       "upstream": "rsync://ftp.iij.ad.jp/pub/osdn.jp/storage/g/r/ra/raspbian-addons/",
       "size": "35.59 GiB"
@@ -9361,25 +9436,25 @@
       "cname": "remi",
       "desc": "包含最新版本 PHP 和 MySQL 的第三方 yum 源",
       "url": "/remi",
-      "status": "F1798487709O1797969983X1798574100",
+      "status": "F1798574109O1797969983X1798660500",
       "help": "",
       "upstream": "rsync://remi.mirror.karneval.cz/remi",
-      "size": "306.61 GiB"
+      "size": "309.53 GiB"
     },
     {
       "cname": "rfc",
       "desc": "IETF 发布的 RFC 标准文档",
       "url": "/rfc",
-      "status": "S1798480518X1798566900",
+      "status": "S1798566917X1798653300",
       "help": "",
       "upstream": "rsync://ftp.rfc-editor.org/rfcs/",
-      "size": "4.83 GiB"
+      "size": "4.85 GiB"
     },
     {
       "cname": "rocky",
       "desc": "Rocky Linux 的安装镜像和官方软件包仓库",
       "url": "/rocky",
-      "status": "S1798483864X1798569780",
+      "status": "S1798570358X1798656180",
       "help": "/help/rocky.html",
       "upstream": "rsync://msync.rockylinux.org/rocky-linux/",
       "size": "1.83 TiB"
@@ -9397,7 +9472,7 @@
       "cname": "ros2",
       "desc": "ROS (Robot Operating System) 2.0 版本",
       "url": "/ros2",
-      "status": "S1798416393X1798502700",
+      "status": "S1798502799X1798589100",
       "help": "/help/ros2.html",
       "upstream": "http://packages.ros.org/ros2/",
       "size": "169.69 GiB"
@@ -9415,7 +9490,7 @@
       "cname": "rpmfusion",
       "desc": "RPM Fusion 提供了一些 Fedora Project 和 Red Hat 不包含的软件",
       "url": "/rpmfusion",
-      "status": "S1798415537X1798501920",
+      "status": "S1798501938X1798588320",
       "help": "/help/rpmfusion.html",
       "upstream": "rsync://download1.rpmfusion.org/rpmfusion",
       "size": "146.28 GiB"
@@ -9424,10 +9499,10 @@
       "cname": "ruby",
       "desc": "Ruby 编程语言的源码与发布文件",
       "url": "/ruby",
-      "status": "S1798485138X1798571520",
+      "status": "S1798571540X1798657920",
       "help": "",
       "upstream": "ftp.r-l.o/pub/ruby/",
-      "size": "18.05 GiB"
+      "size": "18.22 GiB"
     },
     {
       "cname": "rubygems",
@@ -9451,7 +9526,7 @@
       "cname": "sagemath",
       "desc": "构建在 NumPy, SciPy 等工具之上的开源数学软件系统",
       "url": "/sagemath",
-      "status": "S1798489563X1798575900",
+      "status": "S1798576126X1798662300",
       "help": "/help/sagemath.html",
       "upstream": "rsync://rsync.mirrorservice.org/www.sagemath.org/",
       "size": "266.16 GiB"
@@ -9460,7 +9535,7 @@
       "cname": "saltstack",
       "desc": "基于 Python 的配置管理与运维自动化工具",
       "url": "/salt",
-      "status": "S1798489513X1798575900",
+      "status": "S1798490717X1798577100",
       "help": "",
       "upstream": "",
       "size": "77.36 GiB"
@@ -9469,7 +9544,7 @@
       "cname": "sb",
       "desc": "为 Debian 和 Ubuntu 构建、支持新特性的 Nginx 第三方软件包",
       "url": "/sb",
-      "status": "S1798466173X1798552560",
+      "status": "S1798552574X1798638960",
       "help": "/help/sb.html",
       "upstream": "rsync://mirror.xtom.com/repo/sb/",
       "size": "210.46 MiB"
@@ -9478,16 +9553,16 @@
       "cname": "slackware",
       "desc": "Linux 发行版 Slackware 的源代码和官方软件包仓库",
       "url": "/slackware",
-      "status": "S1798488277X1798574580",
+      "status": "S1798574626X1798660980",
       "help": "",
       "upstream": "rsync://rsync.osuosl.org/slackware/",
-      "size": "113.38 GiB"
+      "size": "113.37 GiB"
     },
     {
       "cname": "stackage",
       "desc": "Haskell 项目管理器 stack 所需的元数据与 ghc 安装包的镜像",
       "url": "/stackage",
-      "status": "S1798475141X1798549860",
+      "status": "S1798555985X1798636260",
       "help": "/help/stackage.html",
       "upstream": "https://github.com/commercialhaskell/",
       "size": "181.90 GiB"
@@ -9505,7 +9580,7 @@
       "cname": "tailscale",
       "desc": "Tailscale 组网工具的 Linux 软件包",
       "url": "/tailscale",
-      "status": "S1798413520X1798499820",
+      "status": "S1798499934X1798586220",
       "help": "/help/tailscale.html",
       "upstream": "https://pkgs.tailscale.com/stable/",
       "size": "37.77 GiB"
@@ -9514,34 +9589,34 @@
       "cname": "termux",
       "desc": "运行在 Android 上的终端模拟器 Termux 的官方软件包仓库",
       "url": "/termux",
-      "status": "S1798487346X1798573500",
+      "status": "S1798573697X1798659900",
       "help": "/help/termux.html",
       "upstream": "rsync://packages.termux.dev/termux",
-      "size": "58.88 GiB"
+      "size": "58.38 GiB"
     },
     {
       "cname": "termux-its-pointless",
       "desc": "Termux 的 its-pointless 第三方软件包仓库",
       "url": "/termux-its-pointless",
-      "status": "S1798487276X1798573620",
+      "status": "S1798573672X1798660020",
       "help": "/help/termux-its-pointless.html",
       "upstream": "https://its-pointless.github.io/files/",
-      "size": "4.62 GiB"
+      "size": "4.61 GiB"
     },
     {
       "cname": "trisquel",
       "desc": "完全由自由软件组成的 Trisquel GNU/Linux 软件包仓库",
       "url": "/trisquel",
-      "status": "Y1798392907O1797706236X1798565700",
+      "status": "F1798565707O1797706236X1798652100",
       "help": "/help/trisquel.html",
       "upstream": "rsync://rsync.trisquel.info/trisquel.packages",
-      "size": "2.39 TiB"
+      "size": "2.42 TiB"
     },
     {
       "cname": "trisquel-images",
       "desc": "完全由自由软件组成的 Trisquel GNU/Linux 安装镜像",
       "url": "/trisquel-images",
-      "status": "F1798484708O1793127906X1798571100",
+      "status": "F1798571109O1793127906X1798657500",
       "help": "",
       "upstream": "rsync://rsync.trisquel.info/trisquel.iso",
       "size": "36.18 GiB"
@@ -9559,16 +9634,16 @@
       "cname": "ubuntu",
       "desc": "流行的 Linux 发行版 Ubuntu 的安装镜像和官方软件包仓库",
       "url": "/ubuntu",
-      "status": "S1798488156X1798509420",
+      "status": "Y1798574228O1798555431X1798595820",
       "help": "/help/ubuntu.html",
       "upstream": "rsync://us.rsync.archive.ubuntu.com/ubuntu",
-      "size": "6.01 TiB"
+      "size": "6.06 TiB"
     },
     {
       "cname": "ubuntu-cdimage",
       "desc": "Ubuntu 及 Ubuntu 衍生版各版本安装镜像",
       "url": "/ubuntu-cdimage",
-      "status": "S1798479016X1798500600",
+      "status": "S1798565415X1798587000",
       "help": "/help/ubuntu-cdimage.html",
       "upstream": "rsync://cdimage.ubuntu.com/cdimage/",
       "size": "1.69 TiB"
@@ -9595,16 +9670,16 @@
       "cname": "ubuntu-ports",
       "desc": "Ubuntu 面向 ARM、PowerPC 等非 x86 平台的软件包仓库",
       "url": "/ubuntu-ports",
-      "status": "S1798467583X1798552380",
+      "status": "S1798555615X1798638780",
       "help": "/help/ubuntu-ports.html",
       "upstream": "rsync://us.rsync.ports.ubuntu.com/ubuntu-ports/",
-      "size": "6.65 TiB"
+      "size": "6.69 TiB"
     },
     {
       "cname": "ubuntu-releases",
       "desc": "包含近几年发行的 Ubuntu 的镜像",
       "url": "/ubuntu-releases",
-      "status": "S1798486216X1798572600",
+      "status": "S1798572616X1798659000",
       "help": "/help/ubuntu-releases.html",
       "upstream": "rsync://us.rsync.releases.ubuntu.com/releases/",
       "size": "93.49 GiB"
@@ -9613,7 +9688,7 @@
       "cname": "videolan-ftp",
       "desc": "简称 VLC，是一款自由、开源的跨平台多媒体播放器及框架，可播放大多数多媒体文件",
       "url": "/videolan-ftp",
-      "status": "S1798485798X1798572180",
+      "status": "S1798572197X1798658580",
       "help": "",
       "upstream": "rsync://rsync.videolan.org/videolan-ftp/",
       "size": "115.08 GiB"
@@ -9622,7 +9697,7 @@
       "cname": "vim",
       "desc": "Vim 文本编辑器的源码与发布文件",
       "url": "/vim",
-      "status": "S1798488318X1798574700",
+      "status": "S1798574721X1798661100",
       "help": "",
       "upstream": "rsync://ftp.ca.vim.org/vim/",
       "size": "5.78 GiB"
@@ -9640,7 +9715,7 @@
       "cname": "winget-fonts",
       "desc": "Windows Package Manager 使用的字体软件包索引",
       "url": "/winget-fonts",
-      "status": "S1798487713X1798516500",
+      "status": "S1798574112X1798602900",
       "help": "/help/winget-fonts.html",
       "upstream": "https://cdn.winget.microsoft.com/fonts",
       "size": "0.11 MiB"
@@ -9649,28 +9724,28 @@
       "cname": "winget-source",
       "desc": "Windows Package Manager 的社区软件包索引",
       "url": "/winget-source",
-      "status": "S1798484832X1798513500",
+      "status": "S1798571190X1798599900",
       "help": "/help/winget-source.html",
       "upstream": "https://cdn.winget.microsoft.com/cache",
-      "size": "7.20 GiB"
+      "size": "7.21 GiB"
     },
     {
       "cname": "xtom",
       "desc": "由 xTom 维护的开源软件集合",
       "url": "/xtom",
-      "status": "S1798416497X1798502880",
+      "status": "S1798502902X1798589280",
       "help": "",
       "upstream": "rsync://rsync.repo.xtom.com/repo/",
-      "size": "6.26 GiB"
+      "size": "6.58 GiB"
     },
     {
       "cname": "zerotier",
       "desc": "ZeroTier 虚拟组网工具的软件包",
       "url": "/zerotier",
-      "status": "S1798482838X1798569180",
+      "status": "S1798569308X1798655580",
       "help": "",
       "upstream": "https://download.zerotier.com/",
-      "size": "10.26 GiB"
+      "size": "9.61 GiB"
     }
   ]
 }
