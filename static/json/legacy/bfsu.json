@@ -10,7 +10,7 @@
     "email": "support at tuna dot tsinghua dot edu dot cn",
     "group": "#tuna at freenode; https://groups.google.com/forum/#!forum/tuna-general",
     "big": "/speedtest/1000mb.bin",
-    "disk": "82.07TiB/85.50TiB + 3.15TiB/3.38TiB"
+    "disk": "81.85TiB/85.50TiB + 3.15TiB/3.38TiB"
   },
   "info": [
     {
@@ -11509,9 +11509,9 @@
       "cname": "anthon",
       "options_name": "anthon",
       "url": "/anthon",
-      "status": "S1798664050X1798678450",
+      "status": "S1798737429X1798751829",
       "upstream": "rsync://repo-us.aosc.io/anthon-nodbg/",
-      "size": "1013G",
+      "size": "1.10T",
       "desc": "Anthon Linux（安同 Linux）的安装镜像和官方软件包仓库",
       "help": "/help/anthon/"
     },
@@ -11519,7 +11519,7 @@
       "cname": "AOSP",
       "options_name": "AOSP",
       "url": "/git/AOSP",
-      "status": "S1798634979X1798678179",
+      "status": "S1798736583X1798779783",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/AOSP/mirror/manifest",
       "size": "1.8T",
       "desc": "Android 操作系统源代码",
@@ -11529,7 +11529,7 @@
       "cname": "aosp-monthly",
       "options_name": "aosp-monthly",
       "url": "/aosp-monthly",
-      "status": "S1798664623X1798679023",
+      "status": "S1798736648X1798751048",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/aosp-monthly/",
       "size": "434.56G",
       "desc": "AOSP （Android 系统源码）镜像每月打包",
@@ -11539,18 +11539,18 @@
       "cname": "apache",
       "options_name": "apache",
       "url": "/apache",
-      "status": "S1798672412X1798686813",
+      "status": "S1798747290X1798761690",
       "upstream": "rsync://rsync.apache.org/apache-dist/",
-      "size": "427.77G",
+      "size": "428.63G",
       "desc": "Apache 基金会赞助的各个项目"
     },
     {
       "cname": "arch4edu",
       "options_name": "arch4edu",
       "url": "/arch4edu",
-      "status": "S1798666774X1798681174",
+      "status": "S1798738816X1798753216",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/arch4edu/",
-      "size": "42.32G",
+      "size": "42.50G",
       "desc": "用于 Arch Linux 和 Arch Linux ARM 的非官方软件仓库，主要包含科研、教学所需的各种常用软件",
       "help": "/help/arch4edu/"
     },
@@ -11558,9 +11558,9 @@
       "cname": "archlinux",
       "options_name": "archlinux",
       "url": "/archlinux",
-      "status": "S1798672647X1798676247",
+      "status": "S1798746094X1798749695",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinux/",
-      "size": "131.61G",
+      "size": "131.63G",
       "desc": "Arch Linux 的安装镜像和官方软件包仓库",
       "help": "/help/archlinux/"
     },
@@ -11568,7 +11568,7 @@
       "cname": "archlinuxarm",
       "options_name": "archlinuxarm",
       "url": "/archlinuxarm",
-      "status": "S1798670206X1798684606",
+      "status": "S1798745327X1798759727",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/archlinux-arm/",
       "size": "133.19G",
       "desc": "用于 ARM 平台的 Arch Linux 镜像和软件包仓库",
@@ -11578,9 +11578,9 @@
       "cname": "archlinuxcn",
       "options_name": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "S1798666615X1798681015",
+      "status": "S1798741876X1798756276",
       "upstream": "rsync://repo@sync.repo.archlinuxcn.org/repo/",
-      "size": "175.90G",
+      "size": "171.64G",
       "desc": "由 Arch Linux 中文社区驱动的非官方用户仓库，包含中文用户常用软件、工具、字体/美化包等",
       "help": "/help/archlinuxcn/"
     },
@@ -11588,7 +11588,7 @@
       "cname": "armbian",
       "options_name": "armbian",
       "url": "/armbian",
-      "status": "S1798660254X1798674654",
+      "status": "S1798734788X1798749188",
       "upstream": "rsync://rsync.armbian.com/apt/",
       "size": "138G",
       "desc": "Armbian（面向 ARM 单板机的发行版）的软件源",
@@ -11600,14 +11600,14 @@
       "url": "/armbian-releases",
       "status": "Y1798629061O1798614659",
       "upstream": "rsync://rsync.armbian.com/dl/",
-      "size": "861G",
+      "size": "880G",
       "desc": "Armbian 的安装镜像"
     },
     {
       "cname": "binutils-gdb.git",
       "options_name": "binutils-gdb.git",
       "url": "/git/binutils-gdb.git",
-      "status": "S1798659642X1798702842",
+      "status": "S1798746223X1798789423",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/binutils-gdb.git",
       "size": "666M",
       "desc": "Binutils 和 GDB 等开发工具的源码 Git 仓库",
@@ -11617,7 +11617,7 @@
       "cname": "bjlx",
       "options_name": "bjlx",
       "url": "/bjlx",
-      "status": "S1798665964X1798680364",
+      "status": "S1798737988X1798752388",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/bjlx/",
       "size": "5.10G",
       "desc": "北京龙芯 & Debian 俱乐部 的公开软件源"
@@ -11626,7 +11626,7 @@
       "cname": "blackarch",
       "options_name": "blackarch",
       "url": "/blackarch",
-      "status": "S1798669296X1798683696",
+      "status": "S1798741438X1798755838",
       "upstream": "rsync://www.blackarch.org/blackarch/",
       "size": "46.28G",
       "desc": "用于安全评估的基于 Arch Linux 的轻量级发行版",
@@ -11636,7 +11636,7 @@
       "cname": "centos",
       "options_name": "centos",
       "url": "/centos",
-      "status": "S1798665833X1798680233",
+      "status": "S1798737858X1798752258",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/centos/",
       "size": "2.67M",
       "desc": "CentOS 的安装镜像和官方软件包仓库",
@@ -11646,7 +11646,7 @@
       "cname": "centos-altarch",
       "options_name": "centos-altarch",
       "url": "/centos-altarch",
-      "status": "S1798666058X1798680458",
+      "status": "S1798738084X1798752484",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/centos-altarch/",
       "size": "4.06K",
       "desc": "CentOS 额外平台的安装镜像和官方软件包仓库"
@@ -11655,21 +11655,21 @@
       "cname": "centos-stream",
       "options_name": "centos-stream",
       "url": "/centos-stream",
-      "status": "S1798660509X1798674909",
+      "status": "S1798747371X1798761772",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/centos-stream/",
-      "size": "2.53T",
+      "size": "2.96T",
       "help": "/help/centos-stream/"
     },
     {
       "cname": "cmder",
       "url": "/github-release/cmderdev/cmder",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "CocoaPods",
       "options_name": "CocoaPods",
       "url": "/git/CocoaPods",
-      "status": "S1798668174X1798711374",
+      "status": "S1798711404X1798754604",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods",
       "size": "1.4G",
       "desc": "Objective-C 和 Swift 的依赖管理器",
@@ -11679,9 +11679,9 @@
       "cname": "CPAN",
       "options_name": "CPAN",
       "url": "/CPAN",
-      "status": "S1798663190X1798677591",
+      "status": "S1798738754X1798753154",
       "upstream": "rsync://cpan-rsync.perl.org/CPAN/",
-      "size": "39.0G",
+      "size": "40.14G",
       "desc": "Perl 语言软件库",
       "help": "/help/CPAN/"
     },
@@ -11689,9 +11689,9 @@
       "cname": "CRAN",
       "options_name": "CRAN",
       "url": "/CRAN",
-      "status": "S1798660004X1798674404",
+      "status": "S1798748798X1798763198",
       "upstream": "cran-rsync@cran.r-project.org:./",
-      "size": "669G",
+      "size": "701.74G",
       "desc": "R 语言的可执行文件、源代码和说明文件，也收录了各种用户撰写的软件包",
       "help": "/help/CRAN/"
     },
@@ -11699,7 +11699,7 @@
       "cname": "crates.io-index",
       "options_name": "crates.io-index",
       "url": "/crates.io-index",
-      "status": "S1798668760X1798683160",
+      "status": "S1798742821X1798757221",
       "upstream": "https://mirrors.bfsu.edu.cn/git/crates.io-index.git",
       "size": "14G",
       "desc": "面向 Rust 语言的软件包稀疏索引 crates.io",
@@ -11709,7 +11709,7 @@
       "cname": "crates.io-index.git",
       "options_name": "crates.io-index.git",
       "url": "/git/crates.io-index.git",
-      "status": "S1798634256X1798677456",
+      "status": "S1798720990X1798764190",
       "upstream": "https://github.com/rust-lang/crates.io-index.git",
       "size": "1.6G",
       "desc": "面向 Rust 语言的软件包索引 crates.io",
@@ -11719,9 +11719,9 @@
       "cname": "CTAN",
       "options_name": "CTAN",
       "url": "/CTAN",
-      "status": "S1798671504X1798685904",
+      "status": "S1798744090X1798758490",
       "upstream": "rsync://rsync.dante.ctan.org/CTAN/",
-      "size": "70.47G",
+      "size": "70.50G",
       "desc": "TeX 的各种发行版、软件包和文档",
       "help": "/help/CTAN/"
     },
@@ -11729,7 +11729,7 @@
       "cname": "ctex",
       "options_name": "ctex",
       "url": "/ctex",
-      "status": "S1798665873X1798680273",
+      "status": "S1798737900X1798752300",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ctex/",
       "size": "16.60G",
       "desc": "CTEX 安装镜像存档"
@@ -11738,7 +11738,7 @@
       "cname": "cygwin",
       "options_name": "cygwin",
       "url": "/cygwin",
-      "status": "S1798661620X1798676020",
+      "status": "S1798735285X1798749685",
       "upstream": "rsync://mirrors.kernel.org/sourceware/cygwin/",
       "size": "128G",
       "desc": "Cygwin 官方软件包仓库",
@@ -11748,7 +11748,7 @@
       "cname": "debian",
       "options_name": "debian",
       "url": "/debian",
-      "status": "S1798671527X1798678727",
+      "status": "S1798743221X1798750421",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian/",
       "size": "2.2T",
       "desc": "Debian Linux 的官方软件包仓库",
@@ -11758,7 +11758,7 @@
       "cname": "debian-cd",
       "options_name": "debian-cd",
       "url": "/debian-cd",
-      "status": "S1798665250X1798679650",
+      "status": "S1798737679X1798752079",
       "upstream": "rsync://mirrors.kernel.org/debian-cd/",
       "size": "256.39G",
       "desc": "Debian Linux 的安装镜像"
@@ -11767,9 +11767,9 @@
       "cname": "debian-security",
       "options_name": "debian-security",
       "url": "/debian-security",
-      "status": "S1798668274X1798682674",
+      "status": "S1798736372X1798750772",
       "upstream": "rsync://rsync.security.debian.org/debian-security/",
-      "size": "183.53G",
+      "size": "195.47G",
       "desc": "Debian Linux 的安全更新",
       "help": "/help/debian-security/"
     },
@@ -11777,16 +11777,16 @@
       "cname": "deepin",
       "options_name": "deepin",
       "url": "/deepin",
-      "status": "S1798661843X1798676243",
+      "status": "S1798740335X1798754735",
       "upstream": "rsync://rsync.deepin.com/deepin/",
-      "size": "1.19T",
+      "size": "1.30T",
       "desc": "Deepin Linux 的官方软件包仓库"
     },
     {
       "cname": "deepin-cd",
       "options_name": "deepin-cd",
       "url": "/deepin-cd",
-      "status": "S1798671324X1798685724",
+      "status": "S1798743354X1798757754",
       "upstream": "rsync://rsync.deepin.com/releases/",
       "size": "150.51G",
       "desc": "Deepin Linux 的安装镜像"
@@ -11795,7 +11795,7 @@
       "cname": "elpa",
       "options_name": "elpa",
       "url": "/elpa",
-      "status": "S1798673923X1798688323",
+      "status": "S1798746818X1798761218",
       "upstream": "rsync://elpa.gnu.org/elpa/",
       "size": "7.79G",
       "desc": "Emacs 内建包管理器 package.el 的软件源",
@@ -11805,9 +11805,9 @@
       "cname": "elrepo",
       "options_name": "elrepo",
       "url": "/elrepo",
-      "status": "S1798666758X1798681158",
+      "status": "S1798738793X1798753193",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/elrepo/",
-      "size": "139.17G",
+      "size": "139.05G",
       "desc": "RHEL 及其变体的 RPM 软件包仓库",
       "help": "/help/elrepo/"
     },
@@ -11815,7 +11815,7 @@
       "cname": "elvish",
       "options_name": "elvish",
       "url": "/elvish",
-      "status": "S1798666114X1798680514",
+      "status": "S1798738144X1798752544",
       "upstream": "rsync://rsync.elv.sh/elvish/",
       "size": "2.50G",
       "desc": "TUNA 前会长 xiaq 开发的革命性 Shell"
@@ -11824,9 +11824,9 @@
       "cname": "entware",
       "options_name": "entware",
       "url": "/entware",
-      "status": "S1798667240X1798681640",
-      "upstream": "https://bin.entware.net/",
-      "size": "unknown",
+      "status": "S1798738524X1798752924",
+      "upstream": "rsync://bin.entware.net/entware/",
+      "size": "19.84G",
       "desc": "适用于嵌入式系统的软件包库",
       "help": "/help/entware/"
     },
@@ -11834,9 +11834,9 @@
       "cname": "epel",
       "options_name": "epel",
       "url": "/epel",
-      "status": "S1798670556X1798684956",
+      "status": "S1798746924X1798761324",
       "upstream": "rsync://download-ib01.fedoraproject.org/fedora-epel/",
-      "size": "940.32G",
+      "size": "934.58G",
       "desc": "企业版 Linux 附加软件包",
       "help": "/help/epel/"
     },
@@ -11844,7 +11844,7 @@
       "cname": "erlang-solutions",
       "options_name": "erlang-solutions",
       "url": "/erlang-solutions",
-      "status": "S1798621311X1798707711",
+      "status": "S1798708848X1798795248",
       "upstream": "https://binaries2.erlang-solutions.com",
       "size": "11.3G",
       "desc": "为各大 Linux 发行版提供的 Erlang 软件包",
@@ -11854,7 +11854,7 @@
       "cname": "fedora",
       "options_name": "fedora",
       "url": "/fedora",
-      "status": "S1798671304X1798685704",
+      "status": "S1798743631X1798758031",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/fedora/",
       "size": "2.41T",
       "desc": "Fedora Linux 的安装镜像和官方软件包仓库",
@@ -11864,7 +11864,7 @@
       "cname": "fedora-altarch",
       "options_name": "fedora-altarch",
       "url": "/fedora-altarch",
-      "status": "S1798666805X1798681205",
+      "status": "S1798738928X1798753328",
       "upstream": "rsync://download-ib01.fedoraproject.org/fedora-secondary/",
       "size": "16.35K",
       "desc": "Fedora Linux 额外平台的安装镜像和官方软件包仓库"
@@ -11873,7 +11873,7 @@
       "cname": "flutter-sdk.git",
       "options_name": "flutter-sdk.git",
       "url": "/git/flutter-sdk.git",
-      "status": "S1798666274X1798709474",
+      "status": "S1798709710X1798752910",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/flutter-sdk.git",
       "size": "2.8G",
       "desc": "Flutter 框架源码镜像",
@@ -11882,13 +11882,13 @@
     {
       "cname": "FreeCAD",
       "url": "/github-release/FreeCAD/FreeCAD",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "fzug",
       "options_name": "fzug",
       "url": "/fzug",
-      "status": "S1798666019X1798680419",
+      "status": "S1798738045X1798752445",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/fzug/",
       "size": "119.52K",
       "desc": "Fedora 中文用户组的软件包仓库"
@@ -11896,13 +11896,13 @@
     {
       "cname": "garuda-linux",
       "url": "/osdn/storage/g/g/ga/garuda-linux",
-      "status": "S1798672341X1798675941"
+      "status": "S1798748084X1798751684"
     },
     {
       "cname": "gcc.git",
       "options_name": "gcc.git",
       "url": "/git/gcc.git",
-      "status": "S1798652077X1798695277",
+      "status": "S1798739188X1798782388",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/gcc.git",
       "size": "2.9G",
       "desc": "GCC 的源码仓库",
@@ -11912,9 +11912,9 @@
       "cname": "gentoo-portage",
       "options_name": "gentoo-portage",
       "url": "/gentoo-portage",
-      "status": "S1798669739X1798684139",
+      "status": "S1798743044X1798757444",
       "upstream": "rsync://rsync.jp.gentoo.org/gentoo-portage/",
-      "size": "246.80M",
+      "size": "246.96M",
       "desc": "Gentoo Linux 的 Portage 包管理器镜像源（HTTP / rsync 访问）",
       "help": "/help/gentoo-portage/"
     },
@@ -11922,9 +11922,9 @@
       "cname": "gentoo-portage-prefix",
       "options_name": "gentoo-portage-prefix",
       "url": "/gentoo-portage-prefix",
-      "status": "S1798662951X1798677351",
+      "status": "S1798738622X1798753022",
       "upstream": "rsync://rsync.prefix.bitzolder.nl/gentoo-portage-prefix/",
-      "size": "469M",
+      "size": "243.06M",
       "desc": "Gentoo/Prefix 的 Portage 包管理器镜像源（仅适用于 macOS）",
       "help": "/help/gentoo-portage-prefix/"
     },
@@ -11932,7 +11932,7 @@
       "cname": "gentoo-portage.git",
       "options_name": "gentoo-portage.git",
       "url": "/git/gentoo-portage.git",
-      "status": "S1798634973X1798678173",
+      "status": "S1798722563X1798765763",
       "upstream": "https://github.com/gentoo-mirror/gentoo.git",
       "size": "8.4G",
       "desc": "Gentoo Linux 的 Portage 包管理器镜像源（Git 访问）",
@@ -11941,13 +11941,13 @@
     {
       "cname": "git-for-windows",
       "url": "/github-release/git-for-windows/git",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "git-repo",
       "options_name": "git-repo",
       "url": "/git/git-repo",
-      "status": "S1798654185X1798697385",
+      "status": "S1798740624X1798783824",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/git-repo",
       "size": "24M",
       "desc": "Google 开发的项目依赖下载工具 repo 的镜像",
@@ -11957,7 +11957,7 @@
       "cname": "github-raw",
       "options_name": "github-raw",
       "url": "/github-raw",
-      "status": "S1798665847X1798680247",
+      "status": "S1798737982X1798752382",
       "upstream": "https://api.github.com/repos/",
       "size": "6.59M",
       "desc": "一些 Github 项目的部分文件镜像（被其他镜像所使用）",
@@ -11967,7 +11967,7 @@
       "cname": "github-release",
       "options_name": "github-release",
       "url": "/github-release",
-      "status": "S1798666949X1798681349",
+      "status": "S1798738974X1798753374",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/github-release/",
       "size": "201.92G",
       "desc": "一些项目的 Github Release 镜像",
@@ -11977,9 +11977,9 @@
       "cname": "glibc.git",
       "options_name": "glibc.git",
       "url": "/git/glibc.git",
-      "status": "S1798659278X1798702478",
+      "status": "S1798745878X1798789078",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/glibc.git",
-      "size": "277M",
+      "size": "278M",
       "desc": "GNU C Library 的源码 Git 仓库",
       "help": "/help/glibc.git/"
     },
@@ -11987,7 +11987,7 @@
       "cname": "gnu-alpha",
       "options_name": "gnu-alpha",
       "url": "/gnu-alpha",
-      "status": "S1798666479X1798680879",
+      "status": "S1798738587X1798752987",
       "upstream": "rsync://ftp.gnu.org/alpha/",
       "size": "121.71G",
       "desc": "一些尚未达到生产质量的 GNU 项目的软件包"
@@ -11995,13 +11995,13 @@
     {
       "cname": "googlefonts",
       "url": "/github-release/googlefonts",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "homebrew",
       "options_name": "homebrew",
       "url": "/git/homebrew",
-      "status": "S1798654051X1798697251",
+      "status": "S1798743785X1798786985",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew",
       "size": "3.1G",
       "desc": "Homebrew/Linuxbrew 的 taps（软件包描述文件 Git 仓库）",
@@ -12011,9 +12011,9 @@
       "cname": "homebrew-bottles",
       "options_name": "homebrew-bottles",
       "url": "/homebrew-bottles",
-      "status": "S1798670912X1798685312",
+      "status": "S1798743268X1798757668",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/",
-      "size": "572.92G",
+      "size": "572.62G",
       "desc": "预编译的 Homebrew 软件包",
       "help": "/help/homebrew-bottles/"
     },
@@ -12021,7 +12021,7 @@
       "cname": "iina",
       "options_name": "iina",
       "url": "/iina",
-      "status": "S1798665953X1798680353",
+      "status": "S1798737995X1798752395",
       "upstream": "rsync://link-start.iina.io/iina/",
       "size": "8.26G",
       "desc": "macOS 上的现代化开源视频播放器"
@@ -12029,13 +12029,13 @@
     {
       "cname": "iina",
       "url": "/github-release/iina/iina",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "ius",
       "options_name": "ius",
       "url": "/ius",
-      "status": "S1798665271X1798679671",
+      "status": "S1798737340X1798751740",
       "upstream": "rsync://origin.repo.ius.io/ius/",
       "size": "114",
       "desc": "为企业版 Linux 提供最新软件包的镜像源"
@@ -12044,7 +12044,7 @@
       "cname": "julia-releases",
       "options_name": "julia-releases",
       "url": "/julia-releases",
-      "status": "U",
+      "status": "S1798674338X1798760738",
       "upstream": "s3://julialang2/",
       "size": "471G",
       "desc": "Julia 二进制程序镜像",
@@ -12054,9 +12054,9 @@
       "cname": "kali",
       "options_name": "kali",
       "url": "/kali",
-      "status": "S1798670805X1798685205",
+      "status": "S1798745291X1798759691",
       "upstream": "rsync://archive-4.kali.org/kali/",
-      "size": "729.09G",
+      "size": "730.22G",
       "desc": "Kali Linux 的官方软件包仓库",
       "help": "/help/kali/"
     },
@@ -12064,7 +12064,7 @@
       "cname": "kali-images",
       "options_name": "kali-images",
       "url": "/kali-images",
-      "status": "S1798673876X1798688276",
+      "status": "S1798746200X1798760600",
       "upstream": "rsync://ftp.nluug.nl/kali-images/",
       "size": "123.01G",
       "desc": "Kali Linux 的安装镜像"
@@ -12073,7 +12073,7 @@
       "cname": "KaOS",
       "options_name": "KaOS",
       "url": "/KaOS",
-      "status": "S1798666143X1798680543",
+      "status": "S1798738170X1798752570",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/KaOS/",
       "size": "22.01G",
       "desc": "一个基于 KDE 的独立发行版"
@@ -12082,7 +12082,7 @@
       "cname": "kde",
       "options_name": "kde",
       "url": "/kde",
-      "status": "S1798672340X1798686740",
+      "status": "S1798745951X1798760351",
       "upstream": "rsync://rsync.kde.org/kdeftp/",
       "size": "1.14T",
       "desc": "KDE主源码镜像"
@@ -12091,16 +12091,16 @@
       "cname": "kde-application",
       "options_name": "kde-application",
       "url": "/kde-application",
-      "status": "S1798670228X1798684629",
+      "status": "S1798744751X1798759151",
       "upstream": "rsync://rsync.kde.org/applicationdata/",
-      "size": "627.26G",
+      "size": "540.81G",
       "desc": "KDE应用程序源码镜像"
     },
     {
       "cname": "libreoffice",
       "options_name": "libreoffice",
       "url": "/libreoffice",
-      "status": "S1798666381X1798680781",
+      "status": "S1798738748X1798753148",
       "upstream": "rsync://rsync.documentfoundation.org/tdf-pub/",
       "size": "161.65G",
       "desc": "自由的办公软件套件"
@@ -12109,7 +12109,7 @@
       "cname": "lineageOS",
       "options_name": "lineageOS",
       "url": "/git/lineageOS",
-      "status": "S1798639206X1798682406",
+      "status": "S1798731011X1798774211",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/lineageOS/LineageOS/mirror",
       "size": "632G",
       "desc": "最大的社区Android发行版之一Lineage的源代码",
@@ -12119,7 +12119,7 @@
       "cname": "linux-firmware.git",
       "options_name": "linux-firmware.git",
       "url": "/git/linux-firmware.git",
-      "status": "S1798654451X1798697651",
+      "status": "S1798740879X1798784079",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/linux-firmware.git",
       "size": "1.7G",
       "desc": "Linux 内核附带的固件 Git 仓库",
@@ -12129,7 +12129,7 @@
       "cname": "linux-next.git",
       "options_name": "linux-next.git",
       "url": "/git/linux-next.git",
-      "status": "S1798656870X1798700070",
+      "status": "S1798743300X1798786500",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/linux-next.git",
       "size": "3.3G",
       "desc": "Linux 内核源代码的 Git 仓库，开发分支（包含为下一个 merge windows 开发的 patch）",
@@ -12139,7 +12139,7 @@
       "cname": "linux-stable.git",
       "options_name": "linux-stable.git",
       "url": "/git/linux-stable.git",
-      "status": "S1798659294X1798702494",
+      "status": "S1798745725X1798788925",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/linux-stable.git",
       "size": "4.2G",
       "desc": "Linux 内核源代码的 Git 仓库, 稳定版分支",
@@ -12149,7 +12149,7 @@
       "cname": "linux.git",
       "options_name": "linux.git",
       "url": "/git/linux.git",
-      "status": "S1798669353X1798712553",
+      "status": "S1798712568X1798755768",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/linux.git",
       "size": "3.0G",
       "desc": "Linux 内核源代码的 Git 仓库",
@@ -12158,13 +12158,13 @@
     {
       "cname": "linuxlite-cd",
       "url": "/osdn/storage/g/l/li/linuxlite",
-      "status": "S1798672341X1798675941"
+      "status": "S1798748084X1798751684"
     },
     {
       "cname": "linuxmint",
       "options_name": "linuxmint",
       "url": "/linuxmint",
-      "status": "S1798662443X1798676843",
+      "status": "S1798735654X1798750054",
       "upstream": "rsync://mirrors.kernel.org/linuxmint-packages/",
       "size": "42.6G",
       "desc": "Linux Mint 的官方软件源",
@@ -12174,7 +12174,7 @@
       "cname": "linuxmint-cd",
       "options_name": "linuxmint-cd",
       "url": "/linuxmint-cd",
-      "status": "S1798664695X1798679095",
+      "status": "S1798737115X1798751515",
       "upstream": "rsync://mirrors.kernel.org/linuxmint/",
       "size": "175.70G",
       "desc": "Linux Mint 的安装镜像"
@@ -12182,13 +12182,13 @@
     {
       "cname": "llvm-binary",
       "url": "/github-release/llvm/llvm-project",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "llvm-project.git",
       "options_name": "llvm-project.git",
       "url": "/git/llvm-project.git",
-      "status": "S1798661344X1798704544",
+      "status": "S1798705768X1798748968",
       "upstream": "https://github.com/llvm/llvm-project.git",
       "size": "9.3G",
       "desc": "LLVM 编译器套件的新源码仓库（monorepo）",
@@ -12198,7 +12198,7 @@
       "cname": "mageia",
       "options_name": "mageia",
       "url": "/mageia",
-      "status": "S1798670704X1798685105",
+      "status": "F1798743770O1798700533X1798758170",
       "upstream": "rsync://mirrors.kernel.org/mageia/",
       "size": "856.94G",
       "desc": "Mageia Linux（衍生于 Mandriva Linux）的安装镜像和官方软件包仓库"
@@ -12206,20 +12206,20 @@
     {
       "cname": "miniforge",
       "url": "/github-release/conda-forge/miniforge",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "minikube",
       "url": "/github-release/kubernetes/minikube",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "msys2",
       "options_name": "msys2",
       "url": "/msys2",
-      "status": "S1798664138X1798678538",
+      "status": "S1798741011X1798755411",
       "upstream": "rsync://repo.msys2.org/builds/",
-      "size": "1.84T",
+      "size": "1.83T",
       "desc": "用于编译原生 Windows 程序的类 Linux 开发环境",
       "help": "/help/msys2/"
     },
@@ -12227,7 +12227,7 @@
       "cname": "mxlinux-isos",
       "options_name": "mxlinux-isos",
       "url": "/mxlinux-isos",
-      "status": "S1798666068X1798680468",
+      "status": "S1798738096X1798752496",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/mxlinux-isos/",
       "size": "36.26G",
       "desc": "MX Linux 的安装镜像",
@@ -12236,13 +12236,13 @@
     {
       "cname": "mxlinux-isos",
       "url": "/osdn/storage/g/m/mx/mx-linux/ISOs",
-      "status": "S1798672341X1798675941"
+      "status": "S1798748084X1798751684"
     },
     {
       "cname": "NetBSD",
       "options_name": "NetBSD",
       "url": "/NetBSD",
-      "status": "S1798673207X1798687607",
+      "status": "S1798746470X1798760870",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/NetBSD/",
       "size": "608.26G",
       "desc": "NetBSD 的安装镜像和部分系统源码",
@@ -12251,15 +12251,15 @@
     {
       "cname": "obs-studio",
       "url": "/github-release/obsproject/obs-studio",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "OpenMediaVault",
       "options_name": "OpenMediaVault",
       "url": "/OpenMediaVault",
-      "status": "S1798612345X1798698745",
+      "status": "S1798699250X1798785650",
       "upstream": "https://packages.openmediavault.org/public",
-      "size": "303M",
+      "size": "304M",
       "desc": "基于 Debian Linux 的网络附加存储(NAS)解决方案",
       "help": "/help/OpenMediaVault/"
     },
@@ -12267,7 +12267,7 @@
       "cname": "opensuse",
       "options_name": "opensuse",
       "url": "/opensuse",
-      "status": "Y1798670551O1798656147",
+      "status": "F1798747399O1798656147X1798761799",
       "upstream": "rsync://ftp.gwdg.de/pub/opensuse/",
       "size": "6.12T",
       "desc": "openSUSE 的安装镜像和官方软件包仓库",
@@ -12277,22 +12277,22 @@
       "cname": "opnsense",
       "options_name": "opnsense",
       "url": "/opnsense",
-      "status": "S1798672716X1798687116",
+      "status": "S1798735251X1798749651",
       "upstream": "rsync://rsync.opnsense.org/opnsense-dist/",
-      "size": "263.55G",
+      "size": "248G",
       "desc": "OPNsense 是基于 FreeBSD 的防火墙和路由软件",
       "help": "/help/opnsense/"
     },
     {
       "cname": "orchestrator",
       "url": "/github-release/openark/orchestrator",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "osdn",
       "options_name": "osdn",
       "url": "/osdn",
-      "status": "S1798672341X1798675941",
+      "status": "S1798748084X1798751684",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/osdn/",
       "size": "0",
       "desc": "OSDN 网站提供的开源软件下载"
@@ -12300,13 +12300,13 @@
     {
       "cname": "prometheus",
       "url": "/github-release/prometheus/prometheus",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "proxmox",
       "options_name": "proxmox",
       "url": "/proxmox",
-      "status": "S1798656296X1798742696",
+      "status": "S1798743063X1798829463",
       "upstream": "http://download.proxmox.com",
       "size": "476G",
       "desc": "服务器虚拟化环境 Linux 发行版 Proxmox VE",
@@ -12316,7 +12316,7 @@
       "cname": "puppy",
       "options_name": "puppy",
       "url": "/puppy",
-      "status": "F1798662054O1789468754X1798676454",
+      "status": "F1798734905O1789468754X1798749305",
       "upstream": "rsync://rsync.ibiblio.org/puppylinux/",
       "size": "132G",
       "desc": "为家用电脑设计的轻量级 Linux 发行版"
@@ -12325,7 +12325,7 @@
       "cname": "putty",
       "options_name": "putty",
       "url": "/putty",
-      "status": "S1798665241X1798679641",
+      "status": "S1798737295X1798751695",
       "upstream": "rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/",
       "size": "80.48M",
       "help": "/help/putty/"
@@ -12334,7 +12334,7 @@
       "cname": "pypi",
       "options_name": "pypi",
       "url": "/pypi",
-      "status": "S1798674247X1798674547",
+      "status": "S1798748607X1798748907",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/",
       "size": "38.5T",
       "desc": "Python 软件包索引源",
@@ -12344,7 +12344,7 @@
       "cname": "python",
       "options_name": "python",
       "url": "/python",
-      "status": "S1798598213X1798684613N",
+      "status": "S1798684923X1798771323N",
       "upstream": "https://www.python.org/ftp/python/",
       "size": "94.2G",
       "desc": "Python 官方源码、软件、文档仓库",
@@ -12354,7 +12354,7 @@
       "cname": "qemu.git",
       "options_name": "qemu.git",
       "url": "/git/qemu.git",
-      "status": "S1798655832X1798699032",
+      "status": "S1798742267X1798785467",
       "upstream": "https://mirrors.tuna.tsinghua.edu.cn/git/qemu.git",
       "size": "475M",
       "desc": "处理器模拟器 QEMU 的源码 Git 仓库",
@@ -12373,7 +12373,7 @@
       "cname": "remi",
       "options_name": "remi",
       "url": "/remi",
-      "status": "S1798662152X1798676552",
+      "status": "S1798735360X1798749760",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/remi/",
       "size": "255G",
       "desc": "包含最新版本 PHP 和 MySQL 的第三方 yum 源"
@@ -12382,7 +12382,7 @@
       "cname": "rosdistro",
       "options_name": "rosdistro",
       "url": "/rosdistro",
-      "status": "S1798665557X1798679957",
+      "status": "S1798737658X1798752058",
       "upstream": "https://github.com/ros/rosdistro",
       "size": "262M",
       "desc": "rosdep 所使用的依赖关系数据库",
@@ -12391,41 +12391,41 @@
     {
       "cname": "rust-analyzer",
       "url": "/github-release/rust-analyzer/rust-analyzer",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "slackware",
       "options_name": "slackware",
       "url": "/slackware",
-      "status": "S1798670642X1798685042",
+      "status": "S1798739904X1798754304",
       "upstream": "rsync://ftp.slackware.com/slackware/",
-      "size": "196.86G",
+      "size": "196.99G",
       "desc": "Linux 发行版 Slackware 的源代码和官方软件包仓库"
     },
     {
       "cname": "stellarium",
       "url": "/github-release/Stellarium/stellarium",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "termux",
       "options_name": "termux",
       "url": "/termux",
-      "status": "S1798592399X1798678799",
+      "status": "S1798678853X1798765253",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/termux/",
-      "size": "46.4G",
+      "size": "46.5G",
       "desc": "运行在 Android 上的终端模拟器 Termux 的官方软件包仓库",
       "help": "/help/termux/"
     },
     {
       "cname": "texstudio",
       "url": "/github-release/texstudio-org/texstudio",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "thuthesis",
       "url": "/github-release/tuna/thuthesis",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "tuna",
@@ -12437,7 +12437,7 @@
       "cname": "u.sb",
       "options_name": "u.sb",
       "url": "/u.sb",
-      "status": "S1798665248X1798679648",
+      "status": "S1798737296X1798751696",
       "upstream": "rsync://mirrors.xtom.com/repo/sb/nginx/",
       "size": "203.45M",
       "desc": "为 Debian / Ubuntu 编译的最新版 nginx"
@@ -12446,9 +12446,9 @@
       "cname": "ubuntu",
       "options_name": "ubuntu",
       "url": "/ubuntu",
-      "status": "S1798662202X1798676602",
+      "status": "S1798741902X1798756302",
       "upstream": "rsync://rsync.archive.ubuntu.com/ubuntu/",
-      "size": "5.82T",
+      "size": "6.38T",
       "desc": "流行的 Linux 发行版 Ubuntu 的安装镜像和官方软件包仓库",
       "help": "/help/ubuntu/"
     },
@@ -12456,7 +12456,7 @@
       "cname": "ubuntu-cdimage",
       "options_name": "ubuntu-cdimage",
       "url": "/ubuntu-cdimage",
-      "status": "S1798667167X1798681567",
+      "status": "Y1798747951O1798733548",
       "upstream": "rsync://cdimage.ubuntu.com/cdimage/",
       "size": "2.06T",
       "desc": "Ubuntu 及 Ubuntu 衍生版各版本安装镜像",
@@ -12466,7 +12466,7 @@
       "cname": "ubuntu-releases",
       "options_name": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798665419X1798679819",
+      "status": "S1798737493X1798751893",
       "upstream": "rsync://rsync.releases.ubuntu.com/releases/",
       "size": "100.27G",
       "desc": "包含近几年发行的 Ubuntu 的镜像",
@@ -12476,7 +12476,7 @@
       "cname": "ubuntukylin",
       "options_name": "ubuntukylin",
       "url": "/ubuntukylin",
-      "status": "S1798666039X1798680439",
+      "status": "S1798738070X1798752470",
       "upstream": "rsync://archive.ubuntukylin.com/ubuntukylin/",
       "size": "5.23G"
     },
@@ -12484,20 +12484,20 @@
       "cname": "ubuntukylin-cdimage",
       "options_name": "ubuntukylin-cdimage",
       "url": "/ubuntukylin-cdimage",
-      "status": "F1798664620O1722225844X1798679020",
+      "status": "F1798736645O1722225844X1798751045",
       "upstream": "rsync://cdimage.ubuntukylin.com/releases/basic/",
       "size": "8.24G"
     },
     {
       "cname": "Vanilla-OS",
       "url": "/github-release/Vanilla-OS/live-iso",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     },
     {
       "cname": "voidlinux",
       "options_name": "voidlinux",
       "url": "/voidlinux",
-      "status": "S1798616294X1798702694",
+      "status": "S1798703187X1798789587",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/voidlinux/",
       "size": "590G",
       "desc": "基于 xbps 包管理器的独立 Linux 发行版",
@@ -12506,7 +12506,7 @@
     {
       "cname": "VSCodium",
       "url": "/github-release/VSCodium/vscodium",
-      "status": "S1798666949X1798681349"
+      "status": "S1798738974X1798753374"
     }
   ]
 }
