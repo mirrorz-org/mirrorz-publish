@@ -200,8 +200,8 @@
       "category": "os",
       "urls": [
         {
-          "name": "2026.12.01 (x86_64, CLI-only)",
-          "url": "/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso"
+          "name": "2027.01.01 (x86_64, CLI-only)",
+          "url": "/archlinux/iso/latest/archlinux-2027.01.01-x86_64.iso"
         }
       ]
     },
@@ -501,70 +501,70 @@
       "cname": "alpine",
       "desc": "Alpine",
       "url": "/alpine",
-      "status": "S1798046774",
+      "status": "S1798833516",
       "help": "https://help.mirrors.cernet.edu.cn/alpine/?mirror=SDU",
       "upstream": "rsync://rsync.alpinelinux.org/alpine/",
-      "size": "6554610M"
+      "size": "6554881M"
     },
     {
       "cname": "anthon",
       "desc": "AOSC OS",
       "url": "/anthon",
-      "status": "S1798049239",
+      "status": "S1798833516",
       "help": "https://help.mirrors.cernet.edu.cn/anthon/?mirror=SDU",
       "upstream": "rsync://repo-hk.aosc.io/anthon",
-      "size": "2293805M"
+      "size": "2569074M"
     },
     {
       "cname": "archlinux",
       "desc": "Arch Linux",
       "url": "/archlinux",
-      "status": "S1798042034",
+      "status": "S1798829751",
       "help": "/help/archlinux",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/archlinux/",
-      "size": "128322M"
+      "size": "125382M"
     },
     {
       "cname": "bioarchlinux",
       "desc": "BioArchLinux",
       "url": "/bioarchlinux",
-      "status": "S1798040138",
+      "status": "S1798824476",
       "help": "",
       "upstream": "bioarchlinux.org::sync",
-      "size": "37657M"
+      "size": "37999M"
     },
     {
       "cname": "CRAN",
       "desc": "The Comprehensive R Archive Network",
       "url": "/CRAN",
-      "status": "S1798044949",
+      "status": "S1798832296",
       "help": "https://help.mirrors.cernet.edu.cn/CRAN/?mirror=SDU",
       "upstream": "rsync://cran.r-project.org/CRAN/",
-      "size": "693010M"
+      "size": "692862M"
     },
     {
       "cname": "CTAN",
       "desc": "Comprehensive TEX Archive Network",
       "url": "/CTAN",
-      "status": "S1798052847",
+      "status": "S1798822662",
       "help": "https://help.mirrorz.org/CTAN/?mirror=SDU",
       "upstream": "rsync://rsync.dante.ctan.org/CTAN/",
-      "size": "68029M"
+      "size": "68186M"
     },
     {
       "cname": "debian",
       "desc": "Debian",
       "url": "/debian",
-      "status": "S1798041174",
+      "status": "S1798828883",
       "help": "/help/debian",
       "upstream": "rsync://mirrors4.tuna.tsinghua.edu.cn/debian",
-      "size": "1729710M"
+      "size": "1720144M"
     },
     {
       "cname": "debian-iso",
       "desc": "Debian - CD Images",
       "url": "/debian-iso",
-      "status": "S1798046249",
+      "status": "S1798834115",
       "help": "",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/debian-cd/",
       "size": "244519M"
@@ -573,124 +573,124 @@
       "cname": "debian-security",
       "desc": "Debian - Security Updates",
       "url": "/debian-security",
-      "status": "S1798053457",
+      "status": "S1798826478",
       "help": "/help/debian",
       "upstream": "rsync://mirrors4.tuna.tsinghua.edu.cn/debian-security",
-      "size": "324897M"
+      "size": "358902M"
     },
     {
       "cname": "gentoo",
       "desc": "Gentoo",
       "url": "/gentoo",
-      "status": "S1798046774",
+      "status": "S1798826280",
       "help": "https://help.mirrors.cernet.edu.cn/gentoo/?mirror=SDU",
       "upstream": "rsync://mirrors.nju.edu.cn/gentoo/",
-      "size": "1592610M"
+      "size": "1581572M"
     },
     {
       "cname": "github-release",
       "desc": "常用 GitHub 软件",
       "url": "/github-release",
-      "status": "S1798047382",
+      "status": "S1798832296",
       "help": "https://github.com/SDU-Mirrors/wonderful-github-releases",
       "upstream": "",
-      "size": "31534M"
+      "size": "31690M"
     },
     {
       "cname": "GXDE",
       "desc": "GXDE-OS",
       "url": "/GXDE",
-      "status": "S1798051045",
+      "status": "S1798824476",
       "help": "https://www.gxde.top/",
       "upstream": "rsync://gxde-rsync@rbq3.spark-app.store/repo",
-      "size": "143929M"
+      "size": "156076M"
     },
     {
       "cname": "kali",
       "desc": "Kali Linux",
       "url": "/kali",
-      "status": "S1798042541",
+      "status": "S1798833516",
       "help": "https://help.mirrors.cernet.edu.cn/kali/?mirror=SDU",
       "upstream": "rsync://archive-4.kali.org/kali/",
-      "size": "640322M"
+      "size": "695030M"
     },
     {
       "cname": "kali-images",
       "desc": "Kali Linux  - CD Images",
       "url": "/kali-images",
-      "status": "S1798052847",
+      "status": "S1798828692",
       "help": "",
       "upstream": "rsync://archive-4.kali.org/kali-images/",
-      "size": "117321M"
+      "size": "117311M"
     },
     {
       "cname": "lxc-images-auto",
       "desc": "LXC Images",
       "url": "/lxc-images-auto",
-      "status": "S1798040739",
+      "status": "S1798825079",
       "help": "/help/lxc-images",
       "upstream": "",
-      "size": "370695M"
+      "size": "436070M"
     },
     {
       "cname": "manjaro",
       "desc": "Manjaro Linux",
       "url": "/manjaro",
-      "status": "S1798053448",
+      "status": "S1798823263",
       "help": "https://help.mirrors.cernet.edu.cn/manjaro/?mirror=SDU",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/manjaro/",
-      "size": "239285M"
+      "size": "245380M"
     },
     {
       "cname": "radxa-deb",
       "desc": "Radxa-deb",
       "url": "/radxa-deb",
-      "status": "Y1798039227",
+      "status": "S1798827655",
       "help": "",
       "upstream": "rsync://[2001:df1:801:a022::221:a]/radxa/radxa-deb/",
-      "size": "36008M"
+      "size": "43197M"
     },
     {
       "cname": "rocky",
       "desc": "Rocky Linux",
       "url": "/rocky",
-      "status": "Y1798038619",
+      "status": "S1798827041",
       "help": "https://help.mirrors.cernet.edu.cn/rocky/?mirror=SDU",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/rocky/",
-      "size": "1913174M"
+      "size": "1929098M"
     },
     {
       "cname": "termux",
       "desc": "Termux",
       "url": "/termux",
-      "status": "S1798045572",
+      "status": "S1798831094",
       "help": "https://help.mirrorz.org/termux/?mirror=SDU",
       "upstream": "rsync://packages.termux.dev/termux",
-      "size": "52646M"
+      "size": "52883M"
     },
     {
       "cname": "ubuntu",
       "desc": "Ubuntu",
       "url": "/ubuntu",
-      "status": "S1798041174",
+      "status": "S1798828883",
       "help": "https://help.mirrors.cernet.edu.cn/ubuntu/?mirror=SDU",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
-      "size": "6040341M"
+      "size": "6058129M"
     },
     {
       "cname": "ubuntu-ports",
       "desc": "Ubuntu Ports",
       "url": "/ubuntu-ports",
-      "status": "S1798052497",
+      "status": "S1798826363",
       "help": "",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/",
-      "size": "6661511M"
+      "size": "6685750M"
     },
     {
       "cname": "ubuntu-releases",
       "desc": "Ubuntu - CD Images",
       "url": "/ubuntu-releases",
-      "status": "S1798041174",
+      "status": "S1798828883",
       "help": "",
       "upstream": "rsync://mirrors.nyist.edu.cn/ubuntu-releases/",
       "size": "95628M"

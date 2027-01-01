@@ -49,8 +49,8 @@
       "category": "os",
       "urls": [
         {
-          "name": "2026.12.01 (x86_64, CLI-only)",
-          "url": "/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso"
+          "name": "2027.01.01 (x86_64, CLI-only)",
+          "url": "/archlinux/iso/latest/archlinux-2027.01.01-x86_64.iso"
         }
       ]
     },
@@ -606,7 +606,7 @@
       "cname": "alpine",
       "options_name": "alpine",
       "url": "/alpine",
-      "status": "S1798665753X1798687353",
+      "status": "S1798818002X1798839602",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/alpine/",
       "size": "5.48T"
     },
@@ -614,31 +614,31 @@
       "cname": "archlinux",
       "options_name": "archlinux",
       "url": "/archlinux",
-      "status": "S1798664380X1798685980",
+      "status": "S1798817150X1798838750",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinux/",
-      "size": "131.42G"
+      "size": "131.56G"
     },
     {
       "cname": "archlinuxarm",
       "options_name": "archlinuxarm",
       "url": "/archlinuxarm",
-      "status": "S1798668375X1798689975",
+      "status": "S1798817973X1798839573",
       "upstream": "rsync://ftp.halifax.rwth-aachen.de/archlinux-arm/",
-      "size": "133.19G"
+      "size": "133.20G"
     },
     {
       "cname": "archlinuxcn",
       "options_name": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "S1798664270X1798685870",
+      "status": "S1798818104X1798839704",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/",
-      "size": "174.23G"
+      "size": "174.00G"
     },
     {
       "cname": "blackarch",
       "options_name": "blackarch",
       "url": "/blackarch",
-      "status": "S1798665347X1798686947",
+      "status": "S1798816902X1798838502",
       "upstream": "rsync://www.blackarch.org/blackarch/",
       "size": "46.28G"
     },
@@ -646,7 +646,7 @@
       "cname": "centos",
       "options_name": "centos",
       "url": "/centos",
-      "status": "S1798664305X1798685905",
+      "status": "S1798816765X1798838365",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/centos/",
       "size": "2.67M"
     },
@@ -654,7 +654,7 @@
       "cname": "centos-vault",
       "options_name": "centos-vault",
       "url": "/centos-vault",
-      "status": "S1798667953X1798689553",
+      "status": "S1798825373X1798846973",
       "upstream": "rsync://rsync-linuxsoft.cern.ch/centos-vault/",
       "size": "6.08T"
     },
@@ -662,7 +662,7 @@
       "cname": "ceph",
       "options_name": "ceph",
       "url": "/ceph",
-      "status": "S1798664285X1798685885",
+      "status": "S1798816794X1798838394",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/ceph/",
       "size": "330.15G"
     },
@@ -670,31 +670,31 @@
       "cname": "CPAN",
       "options_name": "cpan",
       "url": "/cpan",
-      "status": "S1798664352X1798685952",
+      "status": "S1798817039X1798838639",
       "upstream": "rsync://cpan-rsync.perl.org/CPAN/",
-      "size": "40.11G"
+      "size": "40.15G"
     },
     {
       "cname": "CRAN",
       "options_name": "cran",
       "url": "/cran",
-      "status": "F1798662632O0000000001X1798684232",
+      "status": "S1798825417X1798847017",
       "upstream": "rsync://cran.r-project.org/CRAN/",
-      "size": "unknown"
+      "size": "701.46G"
     },
     {
       "cname": "CTAN",
       "options_name": "ctan",
       "url": "/ctan",
-      "status": "S1798664370X1798685970",
+      "status": "S1798817031X1798838631",
       "upstream": "rsync://mirrors.rit.edu/CTAN/",
-      "size": "70.47G"
+      "size": "70.52G"
     },
     {
       "cname": "cygwin",
       "options_name": "cygwin",
       "url": "/cygwin",
-      "status": "S1798664285X1798685885",
+      "status": "S1798816956X1798838556",
       "upstream": "rsync://mirrors.kernel.org/sourceware/cygwin/",
       "size": "135.74G"
     },
@@ -702,15 +702,15 @@
       "cname": "debian",
       "options_name": "debian",
       "url": "/debian",
-      "status": "S1798668937X1798690537",
+      "status": "S1798835926X1798857526",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/debian/",
-      "size": "2.34T"
+      "size": "2.35T"
     },
     {
       "cname": "debian-cd",
       "options_name": "debian-cd",
       "url": "/debian-cd",
-      "status": "S1798664263X1798685863",
+      "status": "S1798816770X1798838370",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian-cd/",
       "size": "256.39G"
     },
@@ -718,23 +718,23 @@
       "cname": "debian-security",
       "options_name": "debian-security",
       "url": "/debian-security",
-      "status": "S1798666254X1798687854",
+      "status": "S1798819126X1798840726",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian-security/",
-      "size": "169.66G"
+      "size": "209.70G"
     },
     {
       "cname": "docker-ce",
       "options_name": "docker-ce",
       "url": "/docker-ce",
-      "status": "Y1798642697",
+      "status": "S1798815852X1798837452",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/docker-ce/",
-      "size": "unknown"
+      "size": "1.96T"
     },
     {
       "cname": "emacs.git",
       "options_name": "emacs.git",
       "url": "/emacs.git",
-      "status": "S1798674184X1798677784",
+      "status": "S1798833381X1798836981",
       "upstream": "git://git.savannah.gnu.org/emacs.git",
       "size": "564M"
     },
@@ -742,7 +742,7 @@
       "cname": "fedora",
       "options_name": "fedora",
       "url": "/fedora",
-      "status": "S1798664376X1798685976",
+      "status": "S1798817226X1798838826",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/fedora/",
       "size": "2.41T"
     },
@@ -750,15 +750,15 @@
       "cname": "gentoo-portage",
       "options_name": "gentoo-portage",
       "url": "/gentoo-portage",
-      "status": "S1798665360X1798686960",
+      "status": "S1798819508X1798841108",
       "upstream": "rsync://mirror.yandex.ru/gentoo-portage/",
-      "size": "246.79M"
+      "size": "247.07M"
     },
     {
       "cname": "gnu",
       "options_name": "gnu",
       "url": "/gnu",
-      "status": "S1798664314X1798685914",
+      "status": "S1798816963X1798838563",
       "upstream": "rsync://mirrors.ocf.berkeley.edu/gnu/",
       "size": "243.26G"
     },
@@ -766,15 +766,15 @@
       "cname": "homebrew",
       "options_name": "brew.git",
       "url": "/brew.git",
-      "status": "S1798673884X1798677484",
+      "status": "S1798834990X1798838590",
       "upstream": "https://github.com/Homebrew/brew.git",
-      "size": "201M"
+      "size": "202M"
     },
     {
       "cname": "homebrew-bundle.git",
       "options_name": "homebrew-bundle.git",
       "url": "/homebrew-bundle.git",
-      "status": "S1798671600X1798675200",
+      "status": "S1798835492X1798839092",
       "upstream": "https://github.com/Homebrew/homebrew-bundle.git",
       "size": "3.1M"
     },
@@ -782,23 +782,23 @@
       "cname": "homebrew-cask.git",
       "options_name": "homebrew-cask.git",
       "url": "/homebrew-cask.git",
-      "status": "Y1798671911",
+      "status": "S1798836101X1798839701",
       "upstream": "https://github.com/Homebrew/homebrew-cask.git",
-      "size": "unknown"
+      "size": "1.3G"
     },
     {
       "cname": "homebrew-core.git",
       "options_name": "homebrew-core.git",
       "url": "/homebrew-core.git",
-      "status": "Y1798671526",
+      "status": "Y1798835043O1798831440",
       "upstream": "https://github.com/Homebrew/homebrew-core.git",
-      "size": "unknown"
+      "size": "2.1G"
     },
     {
       "cname": "homebrew-linux-fonts.git",
       "options_name": "homebrew-linux-fonts.git",
       "url": "/homebrew-linux-fonts.git",
-      "status": "S1798671518X1798675118",
+      "status": "S1798835410X1798839010",
       "upstream": "https://github.com/Homebrew/homebrew-linux-fonts.git",
       "size": "42M"
     },
@@ -806,7 +806,7 @@
       "cname": "homebrew-services.git",
       "options_name": "homebrew-services.git",
       "url": "/homebrew-services.git",
-      "status": "S1798672365X1798675965",
+      "status": "S1798835396X1798838996",
       "upstream": "https://github.com/Homebrew/homebrew-services.git",
       "size": "1.6M"
     },
@@ -814,7 +814,7 @@
       "cname": "iina",
       "options_name": "iina",
       "url": "/iina",
-      "status": "S1798666495X1798688095",
+      "status": "S1798816886X1798838486",
       "upstream": "rsync://link-start.iina.io/iina/",
       "size": "8.26G"
     },
@@ -822,15 +822,15 @@
       "cname": "jenkins",
       "options_name": "jenkins",
       "url": "/jenkins",
-      "status": "S1798664356X1798685956",
+      "status": "S1798817123X1798838723",
       "upstream": "rsync://rsync.osuosl.org/jenkins/",
-      "size": "188.21G"
+      "size": "187.86G"
     },
     {
       "cname": "kali-images",
       "options_name": "kali-images",
       "url": "/kali-images",
-      "status": "S1798664272X1798685872",
+      "status": "S1798816865X1798838465",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/kali-images/",
       "size": "123.01G"
     },
@@ -838,7 +838,7 @@
       "cname": "linux.git",
       "options_name": "linux.git",
       "url": "/linux.git",
-      "status": "S1798670938X1798674538",
+      "status": "S1798833249X1798836849",
       "upstream": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git",
       "size": "3.7G"
     },
@@ -846,23 +846,23 @@
       "cname": "llvm-project.git",
       "options_name": "llvm-project.git",
       "url": "/llvm-project.git",
-      "status": "Y1798671506",
+      "status": "S1798834670X1798838270",
       "upstream": "https://github.com/llvm/llvm-project.git",
-      "size": "unknown"
+      "size": "8.6G"
     },
     {
       "cname": "manjaro",
       "options_name": "manjaro",
       "url": "/manjaro",
-      "status": "S1798665957X1798687557",
+      "status": "S1798817499X1798839099",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/manjaro/",
-      "size": "261.28G"
+      "size": "256.32G"
     },
     {
       "cname": "monitoring-plugins",
       "options_name": "monitoring-plugins",
       "url": "/monitoring-plugins",
-      "status": "S1798666501X1798688101",
+      "status": "S1798817022X1798838622",
       "upstream": "rsync://rsync.monitoring-plugins.org/plugins/",
       "size": "134.10M"
     },
@@ -870,7 +870,7 @@
       "cname": "ohmyzsh.git",
       "options_name": "ohmyzsh.git",
       "url": "/ohmyzsh.git",
-      "status": "S1798672573X1798676173",
+      "status": "S1798836366X1798839966",
       "upstream": "https://github.com/ohmyzsh/ohmyzsh.git",
       "size": "168M"
     },
@@ -878,7 +878,7 @@
       "cname": "openeuler",
       "options_name": "openeuler",
       "url": "/openeuler",
-      "status": "Y1798642724",
+      "status": "Y1798792378",
       "upstream": "rsync://repo.openeuler.openatom.cn/openeuler/",
       "size": "unknown"
     },
@@ -886,7 +886,7 @@
       "cname": "openwrt",
       "options_name": "openwrt",
       "url": "/openwrt",
-      "status": "Y1798642652",
+      "status": "Y1798708745",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/openwrt/",
       "size": "unknown"
     },
@@ -894,7 +894,7 @@
       "cname": "raspberry-pi-os-images",
       "options_name": "raspberry-pi-os-images",
       "url": "/raspberry-pi-os-images",
-      "status": "S1798664378X1798685978",
+      "status": "S1798816981X1798838581",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/raspberry-pi-os-images/",
       "size": "711.66G"
     },
@@ -902,7 +902,7 @@
       "cname": "raspberrypi",
       "options_name": "raspberrypi",
       "url": "/raspberrypi",
-      "status": "S1798664276X1798685876",
+      "status": "S1798817077X1798838677",
       "upstream": "rsync://apt-repo.raspberrypi.org/archive/debian/",
       "size": "905.32G"
     },
@@ -910,15 +910,15 @@
       "cname": "raspbian",
       "options_name": "raspbian",
       "url": "/raspbian",
-      "status": "S1798664834X1798686434",
+      "status": "S1798817492X1798839092",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/raspbian/",
-      "size": "730.40G"
+      "size": "731.16G"
     },
     {
       "cname": "rfc",
       "options_name": "rfc",
       "url": "/rfc",
-      "status": "S1798664298X1798685898",
+      "status": "S1798817085X1798838685",
       "upstream": "rsync://ftp.rfc-editor.org/rfcs/",
       "size": "4.85G"
     },
@@ -926,15 +926,15 @@
       "cname": "rocky",
       "options_name": "rocky",
       "url": "/rocky",
-      "status": "Y1798642657",
-      "upstream": "rsync://msync.rockylinux.org/rocky/mirror/pub/rocky/",
-      "size": "unknown"
+      "status": "S1798833319X1798854919",
+      "upstream": "rsync://rsync.mirrors.ustc.edu.cn/rocky/",
+      "size": "3.60T"
     },
     {
       "cname": "ros",
       "options_name": "ros",
       "url": "/ros",
-      "status": "S1798664326X1798685926",
+      "status": "S1798817127X1798838727",
       "upstream": "rsync://packages.ros.org/ros-main/",
       "size": "128.50G"
     },
@@ -942,7 +942,7 @@
       "cname": "ros2",
       "options_name": "ros2",
       "url": "/ros2",
-      "status": "S1798665347X1798686947",
+      "status": "S1798817148X1798838748",
       "upstream": "rsync://packages.ros.org/ros2-main/",
       "size": "221.73G"
     },
@@ -950,7 +950,7 @@
       "cname": "ros2-rhel",
       "options_name": "ros2-rhel",
       "url": "/ros2-rhel",
-      "status": "S1798664314X1798685914",
+      "status": "S1798817130X1798838730",
       "upstream": "rsync://packages.ros.org/ros2-rhel-main/",
       "size": "42.39G"
     },
@@ -958,15 +958,15 @@
       "cname": "rosdistro.git",
       "options_name": "rosdistro.git",
       "url": "/rosdistro.git",
-      "status": "S1798671654X1798675254",
+      "status": "S1798833175X1798836775",
       "upstream": "https://github.com/ros/rosdistro.git",
-      "size": "426M"
+      "size": "427M"
     },
     {
       "cname": "rpmfusion",
       "options_name": "rpmfusion",
       "url": "/rpmfusion",
-      "status": "S1798664303X1798685903",
+      "status": "S1798817016X1798838616",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/rpmfusion/",
       "size": "169.50G"
     },
@@ -974,7 +974,7 @@
       "cname": "sb",
       "options_name": "sb",
       "url": "/sb",
-      "status": "S1798664330X1798685930",
+      "status": "S1798817091X1798838691",
       "upstream": "rsync://mirror.xtom.com/repo/sb/",
       "size": "204.46M"
     },
@@ -982,15 +982,15 @@
       "cname": "ubuntu",
       "options_name": "ubuntu",
       "url": "/ubuntu",
-      "status": "S1798673594X1798695194",
+      "status": "S1798821287X1798842887",
       "upstream": "rsync://rsync.archive.ubuntu.com/ubuntu/",
-      "size": "6.37T"
+      "size": "6.35T"
     },
     {
       "cname": "ubuntu-releases",
       "options_name": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798671521X1798685921",
+      "status": "S1798829987X1798844387",
       "upstream": "rsync://rsync.releases.ubuntu.com/releases/",
       "size": "100.27G"
     },
@@ -998,7 +998,7 @@
       "cname": "vim",
       "options_name": "vim",
       "url": "/vim",
-      "status": "S1798664336X1798685936",
+      "status": "S1798817135X1798838735",
       "upstream": "rsync://ftp.ca.vim.org/vim/",
       "size": "6.14G"
     },
@@ -1006,15 +1006,15 @@
       "cname": "winget-source",
       "options_name": "winget-source",
       "url": "/winget-source",
-      "status": "S1798664797X1798686397",
+      "status": "S1798819122X1798840722",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/winget-source/",
-      "size": "6.35G"
+      "size": "6.36G"
     },
     {
       "cname": "zsh-autocomplete.git",
       "options_name": "zsh-autocomplete.git",
       "url": "/zsh-autocomplete.git",
-      "status": "S1798671539X1798675139",
+      "status": "S1798835415X1798839015",
       "upstream": "https://github.com/marlonrichert/zsh-autocomplete.git",
       "size": "4.9M"
     },
@@ -1022,7 +1022,7 @@
       "cname": "zsh-autosuggestions.git",
       "options_name": "zsh-autosuggestions.git",
       "url": "/zsh-autosuggestions.git",
-      "status": "S1798672363X1798675963",
+      "status": "S1798835401X1798839001",
       "upstream": "https://github.com/zsh-users/zsh-autosuggestions.git",
       "size": "996K"
     },
@@ -1030,7 +1030,7 @@
       "cname": "zsh-fast-syntax-highlighting.git",
       "options_name": "zsh-fast-syntax-highlighting.git",
       "url": "/zsh-fast-syntax-highlighting.git",
-      "status": "S1798672343X1798675943",
+      "status": "S1798834231X1798837831",
       "upstream": "https://github.com/zdharma-continuum/fast-syntax-highlighting.git",
       "size": "1.6M"
     },
@@ -1038,7 +1038,7 @@
       "cname": "zsh-syntax-highlighting.git",
       "options_name": "zsh-syntax-highlighting.git",
       "url": "/zsh-syntax-highlighting.git",
-      "status": "S1798672368X1798675968",
+      "status": "S1798835407X1798839007",
       "upstream": "https://github.com/zsh-users/zsh-syntax-highlighting.git",
       "size": "2.5M"
     }
