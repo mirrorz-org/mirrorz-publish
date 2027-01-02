@@ -13,247 +13,247 @@
     {
       "cname": "afrinic",
       "url": "/afrinic",
-      "status": "S1798782020X1798867980",
+      "status": "S1798868416X1798954380",
       "upstream": "ftp.afrinic.net//"
     },
     {
       "cname": "almalinux",
       "url": "/almalinux",
-      "status": "S1798826612X1798837380",
+      "status": "S1798913009X1798923780",
       "upstream": "rsync://rsync.repo.almalinux.org/almalinux/"
     },
     {
       "cname": "alpine",
       "url": "/alpine",
-      "status": "S1798775544X1798860900",
+      "status": "S1798861668X1798947300",
       "upstream": "rsync://rsync.alpinelinux.org/alpine/"
     },
     {
       "cname": "apache",
       "url": "/apache",
-      "status": "S1798793985X1798880100",
+      "status": "S1798880419X1798966500",
       "upstream": "rsync://rsync.apache.org/apache-dist/"
     },
     {
       "cname": "arch4edu",
       "url": "/arch4edu",
-      "status": "S1798790968X1798877280",
+      "status": "S1798877382X1798963680",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/arch4edu/"
     },
     {
       "cname": "archlinux",
       "url": "/archlinux",
-      "status": "S1798835413X1798839000",
+      "status": "S1798914637X1798918200",
       "upstream": "rsync://rsync.archlinux.org/ftp_tier1/"
     },
     {
       "cname": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "S1798826921X1798841220",
+      "status": "S1798913327X1798927620",
       "upstream": "rsync://sync.repo.archlinuxcn.org/repo/"
     },
     {
       "cname": "armbian",
       "url": "/armbian",
-      "status": "S1798776662X1798856580",
+      "status": "S1798857974X1798942980",
       "upstream": "rsync://rsync.armbian.com/apt/"
     },
     {
       "cname": "bioarchlinux",
       "url": "/bioarchlinux",
-      "status": "S1798791738X1798878120",
+      "status": "S1798878134X1798964520",
       "upstream": "rsync://bioarchlinux.org/sync/"
     },
     {
       "cname": "centos",
       "url": "/centos",
-      "status": "S1798831026X1798845420",
+      "status": "S1798903027X1798917420",
       "upstream": "rsync://msync.centos.org/CentOS/"
     },
     {
       "cname": "centos-altarch",
       "url": "/centos-altarch",
-      "status": "S1798833426X1798847820",
+      "status": "S1798905425X1798919820",
       "upstream": "rsync://msync.centos.org/altarch/"
     },
     {
       "cname": "centos-stream",
       "url": "/centos-stream",
-      "status": "S1798773659X1798860000",
+      "status": "S1798860041X1798946400",
       "upstream": "rsync://rsync.stream.centos.org/CentOS-Stream-All/"
     },
     {
       "cname": "circle",
       "url": "/circle",
-      "status": "S1798784413X1798869300",
+      "status": "S1798870806X1798955700",
       "upstream": "rsync://msync.cclinux.org/circle/pub/circle/"
     },
     {
       "cname": "debian",
       "url": "/debian",
-      "status": "Y1798836304O1798829717X1798843500",
+      "status": "Y1798915504O1798908937X1798922700",
       "upstream": "rsync://syncproxy2.wna.debian.org/debian/"
     },
     {
       "cname": "debian-cd",
       "url": "/debian-cd",
-      "status": "S1798775706X1798862100",
+      "status": "S1798862111X1798948500",
       "upstream": "rsync://cdimage.debian.org/debian-cd/"
     },
     {
       "cname": "debian-security",
       "url": "/debian-security",
-      "status": "S1798836137X1798839720",
+      "status": "S1798915343X1798918920",
       "upstream": "rsync://rsync.security.debian.org/debian-security/"
     },
     {
       "cname": "deepin",
       "url": "/deepin",
-      "status": "S1798777986X1798863600",
+      "status": "S1798864320X1798950000",
       "upstream": "rsync://rsync.deepin.com/deepin/"
     },
     {
       "cname": "devuan",
       "url": "/devuan",
-      "status": "S1798806124X1798892520",
+      "status": "S1798892526X1798978920",
       "upstream": "rsync://mirror.ams1.nl.leaseweb.net/devuan/"
     },
     {
       "cname": "docker-ce",
       "url": "/docker-ce",
-      "status": "S1798816846X1798871400",
+      "status": "S1798871496X1798957800",
       "upstream": "https://download.docker.com/"
     },
     {
       "cname": "epel",
       "url": "/epel",
-      "status": "S1798784362X1798870320",
+      "status": "S1798870923X1798956720",
       "upstream": "rsync://dl.fedoraproject.org/fedora-epel/"
     },
     {
       "cname": "extrepo-data",
       "url": "/extrepo-data",
-      "status": "S1798782967X1798869300",
+      "status": "S1798869367X1798955700",
       "upstream": "https://extrepo-team.pages.debian.net/extrepo-data//"
     },
     {
       "cname": "fedora",
       "url": "/fedora",
-      "status": "S1798783813X1798869360",
+      "status": "S1798870317X1798955760",
       "upstream": "rsync://dl.fedoraproject.org/fedora-enchilada/linux/"
     },
     {
       "cname": "internic",
       "url": "/internic",
-      "status": "S1798785197X1798871580",
+      "status": "S1798871595X1798957980",
       "upstream": "ftp.internic.net//"
     },
     {
       "cname": "kde",
       "url": "/kde",
-      "status": "S1798834948X1798842120",
+      "status": "S1798914155X1798921320",
       "upstream": "rsync://rsync.kde.org/kdeftp/"
     },
     {
       "cname": "kde-application",
       "url": "/kde-application",
-      "status": "S1798836265X1798843440",
+      "status": "S1798915495X1798922640",
       "upstream": "rsync://rsync.kde.org/applicationdata/"
     },
     {
       "cname": "m.ac",
       "url": "/m.ac",
-      "status": "S1798834809X1798838400",
+      "status": "S1798914010X1798917600",
       "upstream": "rsync://rsync.m.ac/repo/"
     },
     {
       "cname": "mariadb",
       "url": "/mariadb",
-      "status": "S1798782012X1798868400",
+      "status": "S1798868414X1798954800",
       "upstream": "rsync://rsync.osuosl.org/mariadb/"
     },
     {
       "cname": "nginx",
       "url": "/nginx",
-      "status": "S1798815339X1798848600",
+      "status": "S1798848709X1798935000",
       "upstream": "https://nginx.org/packages/"
     },
     {
       "cname": "openeuler",
       "url": "/openeuler",
-      "status": "Y1798813303O1791147224X1798919700",
-      "upstream": "rsync://mirrors.dotsrc.org/openeuler/"
+      "status": "S1798908286X1798919700",
+      "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/openeuler/"
     },
     {
       "cname": "postgresql",
       "url": "/postgresql",
-      "status": "S1798812101X1798877580",
+      "status": "F1798877584O1798812101X1798963980",
       "upstream": "https://apt.postgresql.org/pub/"
     },
     {
       "cname": "powerdns",
       "url": "/powerdns",
-      "status": "S1798810592X1798860780",
+      "status": "S1798860842X1798947180",
       "upstream": "http://repo.powerdns.com/"
     },
     {
       "cname": "proxmox",
       "url": "/proxmox",
-      "status": "S1798773527X1798859520",
+      "status": "S1798859898X1798945920",
       "upstream": "http://download.proxmox.com/"
     },
     {
       "cname": "putty",
       "url": "/putty",
-      "status": "S1798774084X1798860480",
+      "status": "S1798860485X1798946880",
       "upstream": "rsync://rsync.chiark.greenend.org.uk/ftp/users/sgtatham/putty-website-mirror/"
     },
     {
       "cname": "rfc",
       "url": "/rfc",
-      "status": "S1798774392X1798860780",
+      "status": "S1798860793X1798947180",
       "upstream": "rsync://ftp.rfc-editor.org/rfcs/"
     },
     {
       "cname": "ripe",
       "url": "/ripe",
-      "status": "S1798819981X1798860780",
+      "status": "S1798861961X1798947180",
       "upstream": "https://ftp.ripe.net/"
     },
     {
       "cname": "rocky",
       "url": "/rocky",
-      "status": "S1798833036X1798846980",
+      "status": "S1798905050X1798918980",
       "upstream": "rsync://msync.rockylinux.org/rocky-linux/"
     },
     {
       "cname": "sb",
       "url": "/sb",
-      "status": "S1798767906X1798854300",
+      "status": "S1798854308X1798940700",
       "upstream": "rsync://mirrors.xtom.com/repo/sb/"
     },
     {
       "cname": "sury",
       "url": "/sury",
-      "status": "S1798782958X1798865700",
+      "status": "S1798865723X1798952100",
       "upstream": "rsync://rsync.sury.org/repositories/"
     },
     {
       "cname": "ubuntu",
       "url": "/ubuntu",
-      "status": "Y1798835284O1798816054X1798856880",
+      "status": "S1798902622X1798921680",
       "upstream": "rsync://rsync.archive.ubuntu.com/ubuntu"
     },
     {
       "cname": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798828625X1798850220",
+      "status": "S1798915027X1798936620",
       "upstream": "rsync://rsync.releases.ubuntu.com/releases/"
     },
     {
       "cname": "xtom",
       "url": "/xtom",
-      "status": "S1798773007X1798859400",
+      "status": "S1798859408X1798945800",
       "upstream": "rsync://rsync.repo.xtom.com/repo/"
     }
   ]

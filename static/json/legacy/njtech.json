@@ -7,7 +7,7 @@
     "name": "南京工业大学开源软件镜像站",
     "homepage": "https://mirrors.njtech.edu.cn",
     "email": "mars@njtech.edu.cn",
-    "disk": "13.79 TiB / 59.00 TiB",
+    "disk": "14.27 TiB / 59.00 TiB",
     "version": 1.7,
     "note": "南京工业大学开源软件镜像站（校内教育网高速本地镜像 + 扩展仓库校内无缓存流式反代 / 校外 302 分流；MirrorZ 302 仅面向南工大校内教育网段开放）。",
     "big": "/archlinux/iso/latest/archlinux-x86_64.iso"
@@ -776,8 +776,8 @@
           "url": "/raspberry-pi-os-images/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64-lite.img.xz"
         },
         {
-          "name": "2026-12-30 (armhf, Desktop, trixie)",
-          "url": "/raspberry-pi-os-images/raspios_armhf/images/raspios_armhf-2026-12-30/2026-12-30-raspios-trixie-armhf.img.xz"
+          "name": "2027-01-01 (armhf, Desktop, trixie)",
+          "url": "/raspberry-pi-os-images/raspios_armhf/images/raspios_armhf-2027-01-01/2027-01-01-raspios-trixie-armhf.img.xz"
         }
       ]
     },
@@ -1090,7 +1090,7 @@
     {
       "cname": "adobe-fonts",
       "url": "/adobe-fonts",
-      "status": "S1798808721X1798851921",
+      "status": "S1798895263X1798938463",
       "desc": "adobe-fonts 开源软件镜像",
       "help": "/docs/adobe-fonts",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/adobe-fonts/",
@@ -1099,7 +1099,7 @@
     {
       "cname": "Adoptium",
       "url": "/Adoptium",
-      "status": "S1798815688X1798858888",
+      "status": "S1798902108X1798945308",
       "desc": "Adoptium 开源软件镜像",
       "help": "/docs/Adoptium",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/Adoptium/",
@@ -1116,11 +1116,11 @@
     {
       "cname": "archlinux",
       "url": "/archlinux",
-      "status": "S1798821549X1798864749",
+      "status": "S1798908028X1798951228",
       "desc": "Arch Linux 官方软件源与安装镜像",
       "help": "/docs/archlinux",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/archlinux/",
-      "size": "131.23G"
+      "size": "130.99G"
     },
     {
       "cname": "archlinuxarm",
@@ -1133,16 +1133,16 @@
     {
       "cname": "archlinuxcn",
       "url": "/archlinuxcn",
-      "status": "S1798816212X1798859412",
+      "status": "S1798902955X1798946155",
       "desc": "Arch Linux 中文社区软件源",
       "help": "/docs/archlinuxcn",
       "upstream": "rsync://mirrors.nju.edu.cn/archlinuxcn/",
-      "size": "173.20G"
+      "size": "174.71G"
     },
     {
       "cname": "blender",
       "url": "/blender",
-      "status": "S1798808479X1798851679",
+      "status": "S1798894893X1798938093",
       "desc": "blender 开源软件镜像",
       "help": "/docs/blender",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/blender/",
@@ -1167,11 +1167,11 @@
     {
       "cname": "CTAN",
       "url": "/CTAN",
-      "status": "S1798816098X1798859298",
+      "status": "S1798902687X1798945887",
       "desc": "CTAN 开源软件镜像",
       "help": "/docs/CTAN",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/CTAN/",
-      "size": "70.51G"
+      "size": "70.53G"
     },
     {
       "cname": "dart-pub",
@@ -1184,7 +1184,7 @@
     {
       "cname": "debian",
       "url": "/debian",
-      "status": "S1798804130X1798847330",
+      "status": "S1798892535X1798935735",
       "desc": "Debian GNU/Linux 官方软件源",
       "help": "/docs/debian",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/debian/",
@@ -1193,7 +1193,7 @@
     {
       "cname": "debian-cd",
       "url": "/debian-cd",
-      "status": "S1798815827X1798859027",
+      "status": "S1798902241X1798945441",
       "desc": "Debian 官方安装光盘与 Live 镜像",
       "help": "/docs/debian-cd",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/debian-cd/",
@@ -1202,11 +1202,11 @@
     {
       "cname": "debian-security",
       "url": "/debian-security",
-      "status": "S1798801376X1798844576",
+      "status": "S1798887895X1798931095",
       "desc": "Debian 官方安全更新软件源",
       "help": "/docs/debian-security",
       "upstream": "rsync://mirrors.bfsu.edu.cn/debian-security/",
-      "size": "208.82G"
+      "size": "209.78G"
     },
     {
       "cname": "deepin",
@@ -1227,11 +1227,11 @@
     {
       "cname": "docker-ce",
       "url": "/docker-ce",
-      "status": "S1798813749X1798856949",
+      "status": "S1798900190X1798943390",
       "desc": "Docker Community Edition 容器引擎软件源",
       "help": "/docs/docker-ce",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/docker-ce/",
-      "size": "472.01G"
+      "size": "472.00G"
     },
     {
       "cname": "flutter",
@@ -1276,16 +1276,16 @@
     {
       "cname": "kicad",
       "url": "/kicad",
-      "status": "S1798832814X1798876014",
+      "status": "S1798876054X1798919254",
       "desc": "kicad 开源软件镜像",
       "help": "/docs/kicad",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/kicad/",
-      "size": "719.18G"
+      "size": "717.19G"
     },
     {
       "cname": "nodejs-release",
       "url": "/nodejs-release",
-      "status": "S1798819858X1798863058",
+      "status": "S1798906400X1798949600",
       "desc": "nodejs-release 开源软件镜像",
       "help": "/docs/nodejs-release",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
@@ -1310,7 +1310,7 @@
     {
       "cname": "proxmox",
       "url": "/proxmox",
-      "status": "S1798808499X1798851699",
+      "status": "S1798894940X1798938140",
       "desc": "Proxmox VE / PBS / PMG 虚拟化平台软件源与安装镜像",
       "help": "/docs/proxmox",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/proxmox/",
@@ -1327,7 +1327,7 @@
     {
       "cname": "python",
       "url": "/python",
-      "status": "S1798793814X1798837014",
+      "status": "S1798880295X1798923495",
       "desc": "python 开源软件镜像",
       "help": "/docs/python",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/python/",
@@ -1360,7 +1360,7 @@
     {
       "cname": "rocky",
       "url": "/rocky",
-      "status": "S1798822067X1798865267",
+      "status": "S1798908738X1798951938",
       "desc": "Rocky Linux 企业级操作系统软件源与安装镜像",
       "help": "/docs/rocky",
       "upstream": "rsync://rsync.mirrors.ustc.edu.cn/rocky/",
@@ -1369,11 +1369,11 @@
     {
       "cname": "ubuntu",
       "url": "/ubuntu",
-      "status": "S1798804574X1798847774",
+      "status": "S1798893568X1798936768",
       "desc": "Ubuntu 官方软件源",
       "help": "/docs/ubuntu",
       "upstream": "rsync://mirrors.bfsu.edu.cn/ubuntu/",
-      "size": "6.35T"
+      "size": "6.34T"
     },
     {
       "cname": "ubuntu-cdimage",
@@ -1386,7 +1386,7 @@
     {
       "cname": "ubuntu-releases",
       "url": "/ubuntu-releases",
-      "status": "S1798808440X1798851640",
+      "status": "S1798894850X1798938050",
       "desc": "Ubuntu 官方发行版安装镜像",
       "help": "/docs/ubuntu-releases",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/",
@@ -1395,7 +1395,7 @@
     {
       "cname": "videolan-ftp",
       "url": "/videolan-ftp",
-      "status": "S1798815751X1798858951",
+      "status": "S1798902189X1798945389",
       "desc": "videolan-ftp 开源软件镜像",
       "help": "/docs/videolan-ftp",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/videolan-ftp/",
@@ -1404,7 +1404,7 @@
     {
       "cname": "wireshark",
       "url": "/wireshark",
-      "status": "S1798802758X1798845958",
+      "status": "S1798889167X1798932367",
       "desc": "wireshark 开源软件镜像",
       "help": "/docs/wireshark",
       "upstream": "rsync://mirrors.tuna.tsinghua.edu.cn/wireshark/",
